@@ -1,0 +1,20 @@
+{
+    "format_version": "1.26.0",
+    "minecraft:item": {
+        "components": {
+            "minecraft:max_stack_size": 1,
+            "minecraft:using_converts_to": "minecraft:bucket",
+            "minecraft:icon": {
+                "textures": {
+                    "default": "braziliandelight:salt_bucket"
+                }
+            }
+        },
+        "description": {
+            "identifier": "braziliandelight:salt_bucket",
+            "menu_category": {
+                "category": "equipment"
+            }
+        }
+    }
+}

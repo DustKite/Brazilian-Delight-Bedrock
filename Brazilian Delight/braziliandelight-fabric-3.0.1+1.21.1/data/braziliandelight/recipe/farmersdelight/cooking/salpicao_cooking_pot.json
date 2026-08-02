@@ -1,0 +1,33 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:bowl"
+  },
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "deltaboxlib:cooked_chicken"
+    },
+    {
+      "tag": "deltaboxlib:vegetables/carrot"
+    },
+    {
+      "item": "braziliandelight:kernels"
+    },
+    {
+      "item": "braziliandelight:bean_pod"
+    },
+    {
+      "item": "minecraft:apple"
+    },
+    {
+      "item": "braziliandelight:heavy_cream_bucket"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "braziliandelight:salpicao"
+  }
+}

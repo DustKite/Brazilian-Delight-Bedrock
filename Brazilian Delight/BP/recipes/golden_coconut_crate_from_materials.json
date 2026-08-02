@@ -1,0 +1,25 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "braziliandelight:golden_coconut_crate_from_materials"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:golden_coconut_crate",
+      "count": 1
+    },
+    "pattern": [
+      "III",
+      "III",
+      "III"
+    ],
+    "key": {
+      "I": {
+        "item": "braziliandelight:golden_coconut"
+      }
+    }
+  }
+}

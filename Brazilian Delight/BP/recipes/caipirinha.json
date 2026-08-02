@@ -1,0 +1,32 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "braziliandelight:caipirinha"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:caipirinha",
+      "count": 1
+    },
+    "ingredients": [
+      {
+        "item": "minecraft:sugar_cane"
+      },
+      {
+        "item": "braziliandelight:lemon_slice"
+      },
+      {
+        "item": "minecraft:sugar"
+      },
+      {
+        "item": "minecraft:ice"
+      },
+      {
+        "item": "minecraft:glass_bottle"
+      }
+    ]
+  }
+}

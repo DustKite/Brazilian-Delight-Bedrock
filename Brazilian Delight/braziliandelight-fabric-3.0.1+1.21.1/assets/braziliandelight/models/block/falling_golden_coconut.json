@@ -1,0 +1,7 @@
+{
+  "parent": "braziliandelight:block/coconut_block",
+  "textures": {
+    "particle": "braziliandelight:block/golden_coconut",
+    "texture": "braziliandelight:block/golden_coconut"
+  }
+}

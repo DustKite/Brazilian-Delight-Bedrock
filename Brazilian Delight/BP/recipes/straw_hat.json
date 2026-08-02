@@ -1,0 +1,25 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "braziliandelight:straw_hat"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:straw_hat",
+      "count": 1
+    },
+    "pattern": [
+      "SSS",
+      "S S",
+      "   "
+    ],
+    "key": {
+      "S": {
+        "item": "farmersdelight:straw"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "parent": "braziliandelight:beans_crop",
+  "criteria": {
+    "has_block.braziliandelight.green_soup_pot": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:green_soup_pot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.braziliandelight.green_soup_craft.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "braziliandelight:green_soup_pot"
+    },
+    "title": {
+      "translate": "advancements.braziliandelight.green_soup_craft.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_block.braziliandelight.green_soup_pot"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

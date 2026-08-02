@@ -1,0 +1,60 @@
+{
+    "format_version": "1.12.0",
+    "minecraft:geometry": [
+        {
+            "description": {
+                "identifier": "geometry.braziliandelight_crop_with_rope",
+                "texture_width": 16,
+                "texture_height": 16
+            },
+            "bones": [
+                {
+                    "name": "bone",
+                    "pivot": [
+                        8,
+                        0,
+                        -8
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -1,
+                                0,
+                                -1
+                            ],
+                            "size": [
+                                2,
+                                16,
+                                2
+                            ],
+                            "uv": {
+                                "north": {
+                                    "uv": [
+                                        9,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        -2,
+                                        16
+                                    ],
+                                    "material_instance": "rope_side"
+                                },
+                                "up": {
+                                    "uv": [
+                                        9,
+                                        9
+                                    ],
+                                    "uv_size": [
+                                        -2,
+                                        -2
+                                    ],
+                                    "material_instance": "rope_top"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

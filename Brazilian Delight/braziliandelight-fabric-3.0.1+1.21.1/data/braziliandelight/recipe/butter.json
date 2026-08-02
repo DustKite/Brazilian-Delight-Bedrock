@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "deltaboxlib:salt"
+    },
+    {
+      "item": "braziliandelight:heavy_cream_bucket"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "braziliandelight:butter"
+  }
+}

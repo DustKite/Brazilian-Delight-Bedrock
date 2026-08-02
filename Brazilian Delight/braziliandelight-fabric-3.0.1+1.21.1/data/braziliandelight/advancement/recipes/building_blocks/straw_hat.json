@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_deltaboxlib_straw": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#deltaboxlib:straw"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "braziliandelight:straw_hat"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_deltaboxlib_straw"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "braziliandelight:straw_hat"
+    ]
+  }
+}

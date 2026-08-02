@@ -1,0 +1,15 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "braziliandelight:cassava_fritters_furnace_raw_cassava_fritters"
+    },
+    "tags": [
+      "campfire",
+      "furnace",
+      "smoker"
+    ],
+    "input": "braziliandelight:raw_cassava_fritters",
+    "output": "braziliandelight:cassava_fritters"
+  }
+}

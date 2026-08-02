@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "braziliandelight:cassava_root"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "braziliandelight:cassava_flour"
+  }
+}

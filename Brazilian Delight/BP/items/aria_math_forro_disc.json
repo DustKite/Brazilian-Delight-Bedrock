@@ -1,0 +1,19 @@
+{
+    "format_version": "1.26.0",
+    "minecraft:item": {
+        "components": {
+            "minecraft:max_stack_size": 1,
+            "minecraft:icon": {
+                "textures": {
+                    "default": "braziliandelight:aria_math_forro_disc"
+                }
+            }
+        },
+        "description": {
+            "identifier": "braziliandelight:aria_math_forro_disc",
+            "menu_category": {
+                "category": "equipment"
+            }
+        }
+    }
+}

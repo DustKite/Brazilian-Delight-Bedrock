@@ -1,0 +1,33 @@
+{
+  "parent": "braziliandelight:tropical_seeds",
+  "criteria": {
+    "has_item.braziliandelight.white_kernels": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:white_kernels"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.braziliandelight.white_kernels_crop.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "braziliandelight:white_kernels"
+    },
+    "title": {
+      "translate": "advancements.braziliandelight.white_kernels_crop.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_item.braziliandelight.white_kernels"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

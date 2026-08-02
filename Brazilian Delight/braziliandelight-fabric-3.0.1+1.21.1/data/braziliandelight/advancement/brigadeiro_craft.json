@@ -1,0 +1,33 @@
+{
+  "parent": "braziliandelight:condensed_milk_craft",
+  "criteria": {
+    "has_item.braziliandelight.brigadeiro_cream": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:brigadeiro_cream"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.braziliandelight.brigadeiro_craft.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "braziliandelight:brigadeiro_cream"
+    },
+    "title": {
+      "translate": "advancements.braziliandelight.brigadeiro_craft.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_item.braziliandelight.brigadeiro_cream"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

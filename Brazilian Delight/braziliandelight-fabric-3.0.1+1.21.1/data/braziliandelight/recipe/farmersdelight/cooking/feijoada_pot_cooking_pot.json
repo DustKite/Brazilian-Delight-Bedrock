@@ -1,0 +1,33 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "farmersdelight:cooking_pot"
+  },
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "braziliandelight:black_beans"
+    },
+    {
+      "item": "braziliandelight:garlic_clove"
+    },
+    {
+      "item": "braziliandelight:garlic_bulb"
+    },
+    {
+      "item": "braziliandelight:collard_greens"
+    },
+    {
+      "tag": "deltaboxlib:bacon"
+    },
+    {
+      "tag": "deltaboxlib:bacon"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "braziliandelight:feijoada_pot"
+  }
+}

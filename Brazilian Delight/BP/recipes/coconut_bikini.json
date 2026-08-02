@@ -1,0 +1,28 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "braziliandelight:coconut_bikini"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:coconut_bikini",
+      "count": 1
+    },
+    "pattern": [
+      "S S",
+      "CSC",
+      "   "
+    ],
+    "key": {
+      "C": {
+        "item": "braziliandelight:coconut"
+      },
+      "S": {
+        "item": "minecraft:string"
+      }
+    }
+  }
+}

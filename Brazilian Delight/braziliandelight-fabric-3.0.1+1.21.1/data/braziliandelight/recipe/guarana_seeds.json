@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "braziliandelight:guarana_fruit"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "braziliandelight:guarana_seeds"
+  }
+}

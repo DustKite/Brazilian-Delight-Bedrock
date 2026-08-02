@@ -1,0 +1,49 @@
+{
+  "values": [
+    {
+      "id": "#c:milk",
+      "required": false
+    },
+    {
+      "id": "#forge:milk",
+      "required": false
+    },
+    {
+      "id": "#neoforge:milk",
+      "required": false
+    },
+    {
+      "id": "#c:milks",
+      "required": false
+    },
+    {
+      "id": "#forge:milks",
+      "required": false
+    },
+    {
+      "id": "#neoforge:milks",
+      "required": false
+    },
+    {
+      "id": "#deltaboxlib:milks",
+      "required": false
+    },
+    {
+      "id": "#c:milk_buckets",
+      "required": false
+    },
+    {
+      "id": "#forge:milk_buckets",
+      "required": false
+    },
+    {
+      "id": "#neoforge:milk_buckets",
+      "required": false
+    },
+    {
+      "id": "#deltaboxlib:milk_buckets",
+      "required": false
+    },
+    "braziliandelight:coconut_milk"
+  ]
+}

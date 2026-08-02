@@ -1,0 +1,15 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "braziliandelight:cheese_bread_furnace_cheese_bread_dough"
+    },
+    "tags": [
+      "campfire",
+      "furnace",
+      "smoker"
+    ],
+    "input": "braziliandelight:cheese_bread_dough",
+    "output": "braziliandelight:cheese_bread"
+  }
+}

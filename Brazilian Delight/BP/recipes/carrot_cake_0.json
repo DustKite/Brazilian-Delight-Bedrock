@@ -1,0 +1,43 @@
+{
+    "format_version": "1.12",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "braziliandelight:carrot_cake_0"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "result": [
+            {
+                "item": "braziliandelight:carrot_cake",
+                "count": 1
+            },
+            {
+                "item": "minecraft:bucket",
+                "count": 3
+            }
+        ],
+        "pattern": [
+            "MMM",
+            "SEW",
+            "CCC"
+        ],
+        "key": {
+            "C": {
+                "item": "minecraft:carrot"
+            },
+            "E": {
+                "tag": "minecraft:egg"
+            },
+            "M": {
+                "item": "minecraft:milk_bucket"
+            },
+            "S": {
+                "item": "minecraft:sugar"
+            },
+            "W": {
+                "item": "minecraft:wheat"
+            }
+        }
+    }
+}

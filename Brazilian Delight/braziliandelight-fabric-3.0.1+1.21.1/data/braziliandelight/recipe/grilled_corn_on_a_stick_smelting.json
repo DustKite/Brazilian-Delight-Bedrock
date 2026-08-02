@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 2.0,
+  "ingredient": {
+    "item": "braziliandelight:corn_on_a_stick"
+  },
+  "result": {
+    "id": "braziliandelight:grilled_corn_on_a_stick"
+  }
+}

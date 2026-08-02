@@ -1,0 +1,32 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "braziliandelight:collard_greens_farofa"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:collard_greens_farofa",
+      "count": 1
+    },
+    "ingredients": [
+      {
+        "item": "braziliandelight:collard_greens"
+      },
+      {
+        "item": "braziliandelight:cassava_flour"
+      },
+      {
+        "tag": "farmersdelight:is_butter"
+      },
+      {
+        "tag": "farmersdelight:is_garlic"
+      },
+      {
+        "item": "minecraft:bowl"
+      }
+    ]
+  }
+}

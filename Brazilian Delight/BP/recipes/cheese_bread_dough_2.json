@@ -1,0 +1,42 @@
+{
+    "format_version": "1.12",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "braziliandelight:cheese_bread_dough_2"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "result": [
+            {
+                "item": "braziliandelight:cheese_bread_dough",
+                "count": 1
+            },
+            {
+                "item": "minecraft:glass_bottle",
+                "count": 1
+            }
+        ],
+        "pattern": [
+            "CFM",
+            "ES "
+        ],
+        "key": {
+            "C": {
+                "tag": "brewinandchewin:cheese_wedges"
+            },
+            "F": {
+                "item": "braziliandelight:cassava_flour"
+            },
+            "M": {
+                "item": "braziliandelight:coconut_milk"
+            },
+            "E": {
+                "tag": "minecraft:egg"
+            },
+            "S": {
+                "tag": "farmersdelight:is_salt"
+            }
+        }
+    }
+}

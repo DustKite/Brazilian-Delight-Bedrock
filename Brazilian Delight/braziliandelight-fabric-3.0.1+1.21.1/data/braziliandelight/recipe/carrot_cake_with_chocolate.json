@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "braziliandelight:carrot_cake"
+    },
+    {
+      "item": "braziliandelight:brigadeiro_cream"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "braziliandelight:carrot_cake_with_chocolate"
+  }
+}

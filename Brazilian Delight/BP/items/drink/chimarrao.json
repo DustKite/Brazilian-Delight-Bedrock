@@ -1,0 +1,30 @@
+{
+    "format_version": "1.26.0",
+    "minecraft:item": {
+        "components": {
+            "minecraft:use_modifiers": {
+                "use_duration": 1.6,
+                "movement_modifier": 0.4
+            },
+            "minecraft:max_stack_size": 16,
+            "minecraft:food": {
+                "nutrition": 5,
+                "saturation_modifier": 1.0,
+                "can_always_eat": true
+            },
+            "minecraft:use_animation": "drink",
+            "minecraft:icon": {
+                "textures": {
+                    "default": "braziliandelight:chimarrao"
+                }
+            }
+        },
+        "description": {
+            "identifier": "braziliandelight:chimarrao",
+            "menu_category": {
+                "category": "equipment",
+                "group": "farmersdelight:itemGroup.name.miscFood"
+            }
+        }
+    }
+}

@@ -1,0 +1,33 @@
+{
+  "parent": "braziliandelight:lemon_item",
+  "criteria": {
+    "has_block.braziliandelight.fish_moqueca_pot": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:fish_moqueca_pot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.braziliandelight.fish_moqueca_craft.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "braziliandelight:fish_moqueca_pot"
+    },
+    "title": {
+      "translate": "advancements.braziliandelight.fish_moqueca_craft.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_block.braziliandelight.fish_moqueca_pot"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

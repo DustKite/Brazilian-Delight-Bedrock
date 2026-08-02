@@ -1,0 +1,237 @@
+{
+    "format_version": "1.21.110",
+    "minecraft:geometry": [
+        {
+            "description": {
+                "identifier": "geometry.braziliandelight_caipirinha_base",
+                "texture_width": 16,
+                "texture_height": 16,
+                "visible_bounds_width": 2,
+                "visible_bounds_height": 2.5,
+                "visible_bounds_offset": [
+                    0,
+                    0.75,
+                    0
+                ]
+            },
+            "bones": [
+                {
+                    "name": "bone",
+                    "pivot": [
+                        8,
+                        0,
+                        -8
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -3.5,
+                                0,
+                                -3.5
+                            ],
+                            "size": [
+                                7,
+                                8,
+                                7
+                            ],
+                            "uv": {
+                                "north": {
+                                    "uv": [
+                                        0,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        7,
+                                        8
+                                    ],
+                                    "material_instance": "caipirinha"
+                                },
+                                "east": {
+                                    "uv": [
+                                        0,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        7,
+                                        8
+                                    ],
+                                    "material_instance": "caipirinha"
+                                },
+                                "south": {
+                                    "uv": [
+                                        0,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        7,
+                                        8
+                                    ],
+                                    "material_instance": "caipirinha"
+                                },
+                                "west": {
+                                    "uv": [
+                                        0,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        7,
+                                        8
+                                    ],
+                                    "material_instance": "caipirinha"
+                                },
+                                "up": {
+                                    "uv": [
+                                        7,
+                                        15
+                                    ],
+                                    "uv_size": [
+                                        -7,
+                                        -7
+                                    ],
+                                    "material_instance": "caipirinha"
+                                },
+                                "down": {
+                                    "uv": [
+                                        7,
+                                        15
+                                    ],
+                                    "uv_size": [
+                                        -7,
+                                        -7
+                                    ],
+                                    "material_instance": "caipirinha"
+                                }
+                            }
+                        },
+                        {
+                            "origin": [
+                                -3,
+                                0.25,
+                                -3
+                            ],
+                            "size": [
+                                6,
+                                7,
+                                6
+                            ],
+                            "uv": {
+                                "north": {
+                                    "uv": [
+                                        7,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        6,
+                                        7
+                                    ],
+                                    "material_instance": "caipirinha"
+                                },
+                                "east": {
+                                    "uv": [
+                                        7,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        6,
+                                        7
+                                    ],
+                                    "material_instance": "caipirinha"
+                                },
+                                "south": {
+                                    "uv": [
+                                        7,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        6,
+                                        7
+                                    ],
+                                    "material_instance": "caipirinha"
+                                },
+                                "west": {
+                                    "uv": [
+                                        7,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        6,
+                                        7
+                                    ],
+                                    "material_instance": "caipirinha"
+                                },
+                                "up": {
+                                    "uv": [
+                                        13,
+                                        13
+                                    ],
+                                    "uv_size": [
+                                        -6,
+                                        -6
+                                    ],
+                                    "material_instance": "caipirinha"
+                                },
+                                "down": {
+                                    "uv": [
+                                        13,
+                                        13
+                                    ],
+                                    "uv_size": [
+                                        -6,
+                                        -6
+                                    ],
+                                    "material_instance": "caipirinha"
+                                }
+                            }
+                        },
+                        {
+                            "origin": [
+                                -2.25,
+                                4.5,
+                                0
+                            ],
+                            "size": [
+                                1,
+                                6,
+                                0
+                            ],
+                            "pivot": [
+                                -1.75,
+                                7.5,
+                                0
+                            ],
+                            "rotation": [
+                                0,
+                                0,
+                                -22.5
+                            ],
+                            "uv": {
+                                "north": {
+                                    "uv": [
+                                        15,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        1,
+                                        6
+                                    ],
+                                    "material_instance": "caipirinha"
+                                },
+                                "south": {
+                                    "uv": [
+                                        15,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        1,
+                                        6
+                                    ],
+                                    "material_instance": "caipirinha"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

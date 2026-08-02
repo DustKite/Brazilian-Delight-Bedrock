@@ -1,0 +1,15 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "braziliandelight:grilled_corn_on_a_stick_furnace_corn_on_a_stick"
+    },
+    "tags": [
+      "campfire",
+      "furnace",
+      "smoker"
+    ],
+    "input": "braziliandelight:corn_on_a_stick",
+    "output": "braziliandelight:grilled_corn_on_a_stick"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "parent": "braziliandelight:coconut_item",
+  "criteria": {
+    "has_block.braziliandelight.coconut_drink": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:coconut_drink"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.braziliandelight.coconut_drink_craft.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "braziliandelight:coconut_drink"
+    },
+    "title": {
+      "translate": "advancements.braziliandelight.coconut_drink_craft.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_block.braziliandelight.coconut_drink"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

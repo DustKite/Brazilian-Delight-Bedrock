@@ -1,0 +1,33 @@
+{
+  "parent": "braziliandelight:milk_pot",
+  "criteria": {
+    "has_item.braziliandelight.heavy_cream_bucket": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:heavy_cream_bucket"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.braziliandelight.heavy_cream_pot.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "braziliandelight:heavy_cream_bucket"
+    },
+    "title": {
+      "translate": "advancements.braziliandelight.heavy_cream_pot.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_item.braziliandelight.heavy_cream_bucket"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,29 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "braziliandelight:cajuzinho"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:cajuzinho",
+      "count": 2
+    },
+    "ingredients": [
+      {
+        "item": "braziliandelight:milk_caramel"
+      },
+      {
+        "item": "braziliandelight:peanut"
+      },
+      {
+        "item": "minecraft:sugar"
+      },
+      {
+        "item": "minecraft:paper"
+      }
+    ]
+  }
+}

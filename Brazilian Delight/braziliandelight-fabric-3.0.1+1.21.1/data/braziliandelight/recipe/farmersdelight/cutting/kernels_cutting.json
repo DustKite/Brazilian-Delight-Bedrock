@@ -1,0 +1,27 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "braziliandelight:corn"
+    }
+  ],
+  "result": [
+    {
+      "chance": 0.5,
+      "item": {
+        "count": 1,
+        "id": "braziliandelight:kernels"
+      }
+    },
+    {
+      "chance": 0.5,
+      "item": {
+        "count": 1,
+        "id": "braziliandelight:white_kernels"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "farmersdelight:tools/knives"
+  }
+}

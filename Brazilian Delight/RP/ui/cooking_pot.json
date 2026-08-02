@@ -1,0 +1,2987 @@
+{
+    "3_fps": {
+        "anim_type": "flip_book",
+        "initial_uv": [
+            0,
+            0
+        ],
+        "frame_count": 3,
+        "frame_step": 16,
+        "fps": 1,
+        "reversible": true,
+        "easing": "linear"
+    },
+    "4_fps": {
+        "anim_type": "flip_book",
+        "initial_uv": [
+            0,
+            0
+        ],
+        "frame_count": 4,
+        "frame_step": 16,
+        "fps": 1,
+        "reversible": true,
+        "easing": "linear"
+    },
+    "braziliandelight_is_milk_animation": {
+        "type": "image",
+        "texture": "textures/gui/braziliandelight_is_milk",
+        "uv": "@cooking_pot.3_fps",
+        "uv_size": [
+            16,
+            16
+        ],
+        "disable_anim_fast_forward": true
+    },
+    "stroganoff_ingredients_animation": {
+        "type": "image",
+        "texture": "textures/gui/stroganoff_ingredients",
+        "uv": "@cooking_pot.4_fps",
+        "uv_size": [
+            16,
+            16
+        ],
+        "disable_anim_fast_forward": true
+    },
+    "brazilian_delight_recipe_part_0": {
+        "type": "panel",
+        "size": [
+            150,
+            38
+        ],
+        "controls": [
+            {
+                "acai_cream_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        -37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "acai_cream_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_acai_berries": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/acai_berries"
+                                        }
+                                    },
+                                    {
+                                        "cell1_acai_berries": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/acai_berries"
+                                        }
+                                    },
+                                    {
+                                        "cell2_condensed_milk": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/condensed_milk"
+                                        }
+                                    },
+                                    {
+                                        "cell3_guarana_powder": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/guarana_powder"
+                                        }
+                                    },
+                                    {
+                                        "acai_cream_container": {
+                                            "type": "image",
+                                            "offset": [
+                                                6,
+                                                10.875
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/bowl"
+                                        }
+                                    },
+                                    {
+                                        "acai_cream_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/acai_cream"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "acai_tea_with_guarana_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "acai_tea_with_guarana_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_acai_berries": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/acai_berries"
+                                        }
+                                    },
+                                    {
+                                        "cell1_guarana_powder": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/guarana_powder"
+                                        }
+                                    },
+                                    {
+                                        "cell2_water_bucket": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/water_bucket"
+                                        }
+                                    },
+                                    {
+                                        "cell3_sugar": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/sugar"
+                                        }
+                                    },
+                                    {
+                                        "acai_tea_container": {
+                                            "type": "image",
+                                            "offset": [
+                                                6,
+                                                10.875
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/glass_bottle"
+                                        }
+                                    },
+                                    {
+                                        "acai_tea_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/acai_tea_with_guarana"
+                                        }
+                                    },
+                                    {
+                                        "acai_tea_count": {
+                                            "type": "label",
+                                            "text": "2",
+                                            "font_scale_factor": 0.5,
+                                            "size": [
+                                                15,
+                                                15
+                                            ],
+                                            "offset": [
+                                                31,
+                                                2
+                                            ]
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "brazilian_delight_recipe_part_1": {
+        "type": "panel",
+        "size": [
+            150,
+            38
+        ],
+        "controls": [
+            {
+                "angu_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        -37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "angu_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_water_bucket": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/water_bucket"
+                                        }
+                                    },
+                                    {
+                                        "cell1_corn_flour": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/corn_flour"
+                                        }
+                                    },
+                                    {
+                                        "cell2_corn_flour": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/corn_flour"
+                                        }
+                                    },
+                                    {
+                                        "cell3_salt": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/salt"
+                                        }
+                                    },
+                                    {
+                                        "angu_container": {
+                                            "type": "image",
+                                            "offset": [
+                                                6,
+                                                10.875
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/bowl"
+                                        }
+                                    },
+                                    {
+                                        "angu_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/angu"
+                                        }
+                                    },
+                                    {
+                                        "angu_count": {
+                                            "type": "label",
+                                            "text": "2",
+                                            "font_scale_factor": 0.5,
+                                            "size": [
+                                                15,
+                                                15
+                                            ],
+                                            "offset": [
+                                                31,
+                                                2
+                                            ]
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "brigadeiro_cream_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "brigadeiro_cream_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_cocoa": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/cocoa_beans"
+                                        }
+                                    },
+                                    {
+                                        "cell1_cocoa": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/cocoa_beans"
+                                        }
+                                    },
+                                    {
+                                        "cell2_condensed_milk": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/condensed_milk"
+                                        }
+                                    },
+                                    {
+                                        "cell3_butter": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/butter"
+                                        }
+                                    },
+                                    {
+                                        "brigadeiro_cream_container": {
+                                            "type": "image",
+                                            "offset": [
+                                                6,
+                                                10.875
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/bowl"
+                                        }
+                                    },
+                                    {
+                                        "brigadeiro_cream_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/brigadeiro_cream"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "brazilian_delight_recipe_part_2": {
+        "type": "panel",
+        "size": [
+            150,
+            38
+        ],
+        "controls": [
+            {
+                "buttered_corn_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        -37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "buttered_corn_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_corn": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/corn"
+                                        }
+                                    },
+                                    {
+                                        "cell1_butter": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/butter"
+                                        }
+                                    },
+                                    {
+                                        "buttered_corn_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/buttered_corn"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "canjica_pot_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "canjica_pot_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_kernels": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/white_kernels"
+                                        }
+                                    },
+                                    {
+                                        "cell1_peanut": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/peanut"
+                                        }
+                                    },
+                                    {
+                                        "cell2_coconut_milk": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/coconut_milk"
+                                        }
+                                    },
+                                    {
+                                        "cell3_coconut_slice": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/coconut_slice"
+                                        }
+                                    },
+                                    {
+                                        "cell4_condensed_milk": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/condensed_milk"
+                                        }
+                                    },
+                                    {
+                                        "cell5_cinnamon": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/cinnamon"
+                                        }
+                                    },
+                                    {
+                                        "canjica_pot_container": {
+                                            "type": "image",
+                                            "offset": [
+                                                6,
+                                                10.875
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/cooking_pot"
+                                        }
+                                    },
+                                    {
+                                        "canjica_pot_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/canjica_pot"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "brazilian_delight_recipe_part_3": {
+        "type": "panel",
+        "size": [
+            150,
+            38
+        ],
+        "controls": [
+            {
+                "coconut_cream_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        -37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "coconut_cream_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_coconut_slice": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/coconut_slice"
+                                        }
+                                    },
+                                    {
+                                        "cell1_coconut_slice": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/coconut_slice"
+                                        }
+                                    },
+                                    {
+                                        "cell2_coconut_milk": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/coconut_milk"
+                                        }
+                                    },
+                                    {
+                                        "cell3_condensed_milk": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/condensed_milk"
+                                        }
+                                    },
+                                    {
+                                        "coconut_cream_container": {
+                                            "type": "image",
+                                            "offset": [
+                                                6,
+                                                10.875
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/bowl"
+                                        }
+                                    },
+                                    {
+                                        "coconut_cream_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/coconut_cream"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "condensed_milk_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "condensed_milk_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_milk_animation@cooking_pot.braziliandelight_is_milk_animation": {
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "cell1_sugar": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/sugar"
+                                        }
+                                    },
+                                    {
+                                        "condensed_milk_container": {
+                                            "type": "image",
+                                            "offset": [
+                                                6,
+                                                10.875
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/glass_bottle"
+                                        }
+                                    },
+                                    {
+                                        "condensed_milk_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/condensed_milk"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "brazilian_delight_recipe_part_4": {
+        "type": "panel",
+        "size": [
+            150,
+            38
+        ],
+        "controls": [
+            {
+                "cooked_black_beans_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        -37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "cooked_black_beans_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_black_beans": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/black_beans"
+                                        }
+                                    },
+                                    {
+                                        "cell1_garlic_bulb": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/garlic_bulb"
+                                        }
+                                    },
+                                    {
+                                        "black_beans_container": {
+                                            "type": "image",
+                                            "offset": [
+                                                6,
+                                                10.875
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/bowl"
+                                        }
+                                    },
+                                    {
+                                        "black_beans_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/cooked_black_beans"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "cooked_carioca_beans_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "cooked_carioca_beans_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_carioca_beans": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/carioca_beans"
+                                        }
+                                    },
+                                    {
+                                        "cell1_garlic_bulb": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/garlic_bulb"
+                                        }
+                                    },
+                                    {
+                                        "carioca_beans_container": {
+                                            "type": "image",
+                                            "offset": [
+                                                6,
+                                                10.875
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/bowl"
+                                        }
+                                    },
+                                    {
+                                        "carioca_beans_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/cooked_carioca_beans"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "brazilian_delight_recipe_part_5": {
+        "type": "panel",
+        "size": [
+            150,
+            38
+        ],
+        "controls": [
+            {
+                "corn_meal_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        -37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "corn_meal_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_corn_flour": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/corn_flour"
+                                        }
+                                    },
+                                    {
+                                        "cell1_corn_flour": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/corn_flour"
+                                        }
+                                    },
+                                    {
+                                        "cell2_salt": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/salt"
+                                        }
+                                    },
+                                    {
+                                        "cell3_cheese_slice": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/minas_cheese_slice"
+                                        }
+                                    },
+                                    {
+                                        "corn_meal_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/corn_meal"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "corn_porridge_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "corn_porridge_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_corn_flour": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/corn_flour"
+                                        }
+                                    },
+                                    {
+                                        "cell1_corn_flour": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/corn_flour"
+                                        }
+                                    },
+                                    {
+                                        "cell2_milk_animation@cooking_pot.braziliandelight_is_milk_animation": {
+                                            "offset": [
+                                                -6.25,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "cell3_butter": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/butter"
+                                        }
+                                    },
+                                    {
+                                        "cell4_cinnamon": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/cinnamon"
+                                        }
+                                    },
+                                    {
+                                        "corn_porridge_container": {
+                                            "type": "image",
+                                            "offset": [
+                                                6,
+                                                10.875
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/bowl"
+                                        }
+                                    },
+                                    {
+                                        "corn_porridge_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/corn_porridge"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "brazilian_delight_recipe_part_6": {
+        "type": "panel",
+        "size": [
+            150,
+            38
+        ],
+        "controls": [
+            {
+                "couscous_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        -37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "couscous_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_corn_flour": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/corn_flour"
+                                        }
+                                    },
+                                    {
+                                        "cell1_corn_flour": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/corn_flour"
+                                        }
+                                    },
+                                    {
+                                        "cell2_butter": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/butter"
+                                        }
+                                    },
+                                    {
+                                        "couscous_container": {
+                                            "type": "image",
+                                            "offset": [
+                                                6,
+                                                10.875
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/bowl"
+                                        }
+                                    },
+                                    {
+                                        "couscous_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/couscous"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "feijoada_pot_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "feijoada_pot_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_black_beans": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/black_beans"
+                                        }
+                                    },
+                                    {
+                                        "cell1_garlic_clove": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/garlic_clove"
+                                        }
+                                    },
+                                    {
+                                        "cell2_garlic_bulb": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/garlic_bulb"
+                                        }
+                                    },
+                                    {
+                                        "cell3_collard_greens": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/collard_greens"
+                                        }
+                                    },
+                                    {
+                                        "cell4_bacon": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/bacon"
+                                        }
+                                    },
+                                    {
+                                        "cell5_bacon": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/bacon"
+                                        }
+                                    },
+                                    {
+                                        "feijoada_pot_container": {
+                                            "type": "image",
+                                            "offset": [
+                                                6,
+                                                10.875
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/cooking_pot"
+                                        }
+                                    },
+                                    {
+                                        "feijoada_pot_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/feijoada_pot"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "brazilian_delight_recipe_part_7": {
+        "type": "panel",
+        "size": [
+            150,
+            38
+        ],
+        "controls": [
+            {
+                "fish_moqueca_pot_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        -37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "fish_moqueca_pot_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_fish_animation@cooking_pot.is_raw_fish": {
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "cell1_onion": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/onion"
+                                        }
+                                    },
+                                    {
+                                        "cell2_tomato": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/tomato"
+                                        }
+                                    },
+                                    {
+                                        "cell3_heavy_cream": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/heavy_cream_bucket"
+                                        }
+                                    },
+                                    {
+                                        "cell4_lemon": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/lemon"
+                                        }
+                                    },
+                                    {
+                                        "cell5_coconut_milk": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/coconut_milk"
+                                        }
+                                    },
+                                    {
+                                        "fish_moqueca_pot_container": {
+                                            "type": "image",
+                                            "offset": [
+                                                6,
+                                                10.875
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/cooking_pot"
+                                        }
+                                    },
+                                    {
+                                        "fish_moqueca_pot_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/fish_moqueca_pot"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "fried_cassava_with_butter_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "fried_cassava_with_butter_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_cassava_root": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/cassava_root"
+                                        }
+                                    },
+                                    {
+                                        "cell1_butter": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/butter"
+                                        }
+                                    },
+                                    {
+                                        "fried_cassava_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/fried_cassava_with_butter"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "brazilian_delight_recipe_part_8": {
+        "type": "panel",
+        "size": [
+            150,
+            38
+        ],
+        "controls": [
+            {
+                "fried_fish_with_acai_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        -37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "fried_fish_with_acai_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_fish_animation@cooking_pot.is_raw_fish": {
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "cell1_cassava_flour": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/cassava_flour"
+                                        }
+                                    },
+                                    {
+                                        "cell2_butter": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/butter"
+                                        }
+                                    },
+                                    {
+                                        "cell3_acai_berries": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/acai_berries"
+                                        }
+                                    },
+                                    {
+                                        "fried_fish_container": {
+                                            "type": "image",
+                                            "offset": [
+                                                6,
+                                                10.875
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/bowl"
+                                        }
+                                    },
+                                    {
+                                        "fried_fish_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/fried_fish_with_acai"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "green_soup_pot_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "green_soup_pot_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_bean_pod": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/bean_pod"
+                                        }
+                                    },
+                                    {
+                                        "cell1_pork_animation@cooking_pot.is_pork": {
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "cell2_garlic_bulb": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/garlic_bulb"
+                                        }
+                                    },
+                                    {
+                                        "green_soup_pot_container": {
+                                            "type": "image",
+                                            "offset": [
+                                                6,
+                                                10.875
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/cooking_pot"
+                                        }
+                                    },
+                                    {
+                                        "green_soup_pot_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/green_soup_pot"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "brazilian_delight_recipe_part_9": {
+        "type": "panel",
+        "size": [
+            150,
+            38
+        ],
+        "controls": [
+            {
+                "milk_caramel_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        -37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "milk_caramel_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_condensed_milk": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/condensed_milk"
+                                        }
+                                    },
+                                    {
+                                        "cell1_sugar": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/sugar"
+                                        }
+                                    },
+                                    {
+                                        "cell2_sugar": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/sugar"
+                                        }
+                                    },
+                                    {
+                                        "milk_caramel_container": {
+                                            "type": "image",
+                                            "offset": [
+                                                6,
+                                                10.875
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/bowl"
+                                        }
+                                    },
+                                    {
+                                        "milk_caramel_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/milk_caramel"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "pudding_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "pudding_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_condensed_milk": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/condensed_milk"
+                                        }
+                                    },
+                                    {
+                                        "cell1_condensed_milk": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/condensed_milk"
+                                        }
+                                    },
+                                    {
+                                        "cell2_heavy_cream": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/heavy_cream_bucket"
+                                        }
+                                    },
+                                    {
+                                        "cell3_heavy_cream": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/heavy_cream_bucket"
+                                        }
+                                    },
+                                    {
+                                        "cell4_sugar": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/sugar"
+                                        }
+                                    },
+                                    {
+                                        "cell5_sugar": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/sugar"
+                                        }
+                                    },
+                                    {
+                                        "pudding_container": {
+                                            "type": "image",
+                                            "offset": [
+                                                6,
+                                                10.875
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/bowl"
+                                        }
+                                    },
+                                    {
+                                        "pudding_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/pudding"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "brazilian_delight_recipe_part_10": {
+        "type": "panel",
+        "size": [
+            150,
+            38
+        ],
+        "controls": [
+            {
+                "quindim_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        -37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "quindim_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_egg": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/egg"
+                                        }
+                                    },
+                                    {
+                                        "cell1_coconut_milk": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/coconut_milk"
+                                        }
+                                    },
+                                    {
+                                        "cell2_coconut_slice": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/coconut_slice"
+                                        }
+                                    },
+                                    {
+                                        "cell3_sugar": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/sugar"
+                                        }
+                                    },
+                                    {
+                                        "quindim_container": {
+                                            "type": "image",
+                                            "offset": [
+                                                6,
+                                                10.875
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/bowl"
+                                        }
+                                    },
+                                    {
+                                        "quindim_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/quindim"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "salpicao_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "salpicao_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_chicken_animation@cooking_pot.is_cooked_chicken": {
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "cell1_carrot": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/carrot"
+                                        }
+                                    },
+                                    {
+                                        "cell2_kernels": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/kernels"
+                                        }
+                                    },
+                                    {
+                                        "cell3_bean_pod": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/bean_pod"
+                                        }
+                                    },
+                                    {
+                                        "cell4_apple": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/apple"
+                                        }
+                                    },
+                                    {
+                                        "cell5_heavy_cream": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/heavy_cream_bucket"
+                                        }
+                                    },
+                                    {
+                                        "salpicao_container": {
+                                            "type": "image",
+                                            "offset": [
+                                                6,
+                                                10.875
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/bowl"
+                                        }
+                                    },
+                                    {
+                                        "salpicao_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/salpicao"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "brazilian_delight_recipe_part_11": {
+        "type": "panel",
+        "size": [
+            150,
+            38
+        ],
+        "controls": [
+            {
+                "stroganoff_pot_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        -37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "stroganoff_pot_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_meat_animation@cooking_pot.stroganoff_ingredients_animation": {
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "cell1_garlic_bulb": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/garlic_bulb"
+                                        }
+                                    },
+                                    {
+                                        "cell2_onion": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/onion"
+                                        }
+                                    },
+                                    {
+                                        "cell3_tomato": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/tomato"
+                                        }
+                                    },
+                                    {
+                                        "cell4_heavy_cream": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/heavy_cream_bucket"
+                                        }
+                                    },
+                                    {
+                                        "cell5_mushroom": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/blocks/mushroom_brown"
+                                        }
+                                    },
+                                    {
+                                        "stroganoff_pot_container": {
+                                            "type": "image",
+                                            "offset": [
+                                                6,
+                                                10.875
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/cooking_pot"
+                                        }
+                                    },
+                                    {
+                                        "stroganoff_pot_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/stroganoff_pot"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "sweet_rice_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "sweet_rice_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_rice": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/rice"
+                                        }
+                                    },
+                                    {
+                                        "cell1_milk_animation@cooking_pot.braziliandelight_is_milk_animation": {
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "cell2_condensed_milk": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/condensed_milk"
+                                        }
+                                    },
+                                    {
+                                        "cell3_cinnamon": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/cinnamon"
+                                        }
+                                    },
+                                    {
+                                        "sweet_rice_container": {
+                                            "type": "image",
+                                            "offset": [
+                                                6,
+                                                10.875
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/bowl"
+                                        }
+                                    },
+                                    {
+                                        "sweet_rice_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/sweet_rice"
+                                        }
+                                    },
+                                    {
+                                        "sweet_rice_count": {
+                                            "type": "label",
+                                            "text": "2",
+                                            "font_scale_factor": 0.5,
+                                            "size": [
+                                                15,
+                                                15
+                                            ],
+                                            "offset": [
+                                                31,
+                                                2
+                                            ]
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "brazilian_delight_recipe_part_12": {
+        "type": "panel",
+        "size": [
+            150,
+            38
+        ],
+        "controls": [
+            {
+                "tropeiro_beans_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        -37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "tropeiro_beans_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_carioca": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/carioca_beans"
+                                        }
+                                    },
+                                    {
+                                        "cell1_carioca": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/carioca_beans"
+                                        }
+                                    },
+                                    {
+                                        "cell2_flour": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/cassava_flour"
+                                        }
+                                    },
+                                    {
+                                        "cell3_bacon": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/bacon"
+                                        }
+                                    },
+                                    {
+                                        "cell4_garlic_bulb": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/garlic_bulb"
+                                        }
+                                    },
+                                    {
+                                        "cell5_collard": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/collard_greens"
+                                        }
+                                    },
+                                    {
+                                        "tropeiro_beans_container": {
+                                            "type": "image",
+                                            "offset": [
+                                                6,
+                                                10.875
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/bowl"
+                                        }
+                                    },
+                                    {
+                                        "tropeiro_beans_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/tropeiro_beans"
+                                        }
+                                    },
+                                    {
+                                        "tropeiro_beans_count": {
+                                            "type": "label",
+                                            "text": "2",
+                                            "font_scale_factor": 0.5,
+                                            "size": [
+                                                15,
+                                                15
+                                            ],
+                                            "offset": [
+                                                31,
+                                                2
+                                            ]
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "tucupi_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                    "texture": "textures/gui/recipe/cooking_recipe",
+                    "size": [
+                        75,
+                        38
+                    ],
+                    "offset": [
+                        37.5,
+                        0
+                    ],
+                    "controls": [
+                        {
+                            "tucupi_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                                "controls": [
+                                    {
+                                        "cell0_cassava": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/cassava_root"
+                                        }
+                                    },
+                                    {
+                                        "cell1_cassava": {
+                                            "type": "image",
+                                            "offset": [
+                                                -14.625,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/cassava_root"
+                                        }
+                                    },
+                                    {
+                                        "cell2_water": {
+                                            "type": "image",
+                                            "offset": [
+                                                -6.25,
+                                                -7
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/water_bucket"
+                                        }
+                                    },
+                                    {
+                                        "cell3_salt": {
+                                            "type": "image",
+                                            "offset": [
+                                                -23,
+                                                1.5
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/salt"
+                                        }
+                                    },
+                                    {
+                                        "tucupi_container": {
+                                            "type": "image",
+                                            "offset": [
+                                                6,
+                                                10.875
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/glass_bottle"
+                                        }
+                                    },
+                                    {
+                                        "tucupi_result": {
+                                            "type": "image",
+                                            "offset": [
+                                                21,
+                                                -5.25
+                                            ],
+                                            "size": [
+                                                7.5,
+                                                7.5
+                                            ],
+                                            "texture": "textures/items/braziliandelight/tucupi"
+                                        }
+                                    },
+                                    {
+                                        "tucupi_count": {
+                                            "type": "label",
+                                            "text": "3",
+                                            "font_scale_factor": 0.5,
+                                            "size": [
+                                                15,
+                                                15
+                                            ],
+                                            "offset": [
+                                                31,
+                                                2
+                                            ]
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "recipe_grid_panel": {
+        "modifications": [
+            {
+                "array_name": "controls",
+                "operation": "insert_back",
+                "value": [
+                    {
+                        "brazilian_delight_grid_0@cooking_pot.brazilian_delight_recipe_part_0": {}
+                    },
+                    {
+                        "brazilian_delight_grid_1@cooking_pot.brazilian_delight_recipe_part_1": {}
+                    },
+                    {
+                        "brazilian_delight_grid_2@cooking_pot.brazilian_delight_recipe_part_2": {}
+                    },
+                    {
+                        "brazilian_delight_grid_3@cooking_pot.brazilian_delight_recipe_part_3": {}
+                    },
+                    {
+                        "brazilian_delight_grid_4@cooking_pot.brazilian_delight_recipe_part_4": {}
+                    },
+                    {
+                        "brazilian_delight_grid_5@cooking_pot.brazilian_delight_recipe_part_5": {}
+                    },
+                    {
+                        "brazilian_delight_grid_6@cooking_pot.brazilian_delight_recipe_part_6": {}
+                    },
+                    {
+                        "brazilian_delight_grid_7@cooking_pot.brazilian_delight_recipe_part_7": {}
+                    },
+                    {
+                        "brazilian_delight_grid_8@cooking_pot.brazilian_delight_recipe_part_8": {}
+                    },
+                    {
+                        "brazilian_delight_grid_9@cooking_pot.brazilian_delight_recipe_part_9": {}
+                    },
+                    {
+                        "brazilian_delight_grid_10@cooking_pot.brazilian_delight_recipe_part_10": {}
+                    },
+                    {
+                        "brazilian_delight_grid_11@cooking_pot.brazilian_delight_recipe_part_11": {}
+                    },
+                    {
+                        "brazilian_delight_grid_12@cooking_pot.brazilian_delight_recipe_part_12": {}
+                    }
+                ]
+            }
+        ]
+    }
+}

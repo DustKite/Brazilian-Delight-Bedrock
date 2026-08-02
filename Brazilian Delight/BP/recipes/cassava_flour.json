@@ -1,0 +1,20 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "braziliandelight:cassava_flour"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:cassava_flour",
+      "count": 1
+    },
+    "ingredients": [
+      {
+        "item": "braziliandelight:cassava_root"
+      }
+    ]
+  }
+}

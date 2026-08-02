@@ -1,0 +1,95 @@
+{
+	"credit": "Made with Blockbench",
+	"render_type": "cutout",
+	"textures": {
+		"0": "braziliandelight:block/fried_fish_with_acai",
+		"1": "braziliandelight:block/tray_bottom",
+		"2": "braziliandelight:block/tray_top",
+		"particle": "braziliandelight:block/tray_top"
+	},
+	"elements": [
+		{
+			"name": "fish",
+			"from": [4, 2, 9],
+			"to": [13, 4, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 2, 2]},
+			"faces": {
+				"north": {"uv": [4, 6, 13, 8], "texture": "#0"},
+				"east": {"uv": [0, 6, 4, 8], "texture": "#0"},
+				"south": {"uv": [4, 4, 13, 6], "texture": "#0"},
+				"west": {"uv": [0, 6, 4, 8], "texture": "#0"},
+				"up": {"uv": [4, 0, 13, 4], "texture": "#0"},
+				"down": {"uv": [4, 0, 13, 4], "texture": "#0"}
+			}
+		},
+		{
+			"name": "fish",
+			"from": [1, 3, 9],
+			"to": [4, 3, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 2, 2]},
+			"faces": {
+				"north": {"uv": [17, 9, 20, 9], "texture": "#0"},
+				"east": {"uv": [17, 9, 21, 9], "texture": "#0"},
+				"south": {"uv": [17, 9, 20, 9], "texture": "#0"},
+				"west": {"uv": [17, 9, 21, 9], "texture": "#0"},
+				"up": {"uv": [1, 2, 4, 6], "texture": "#0"},
+				"down": {"uv": [1, 2, 4, 6], "texture": "#0"}
+			}
+		},
+		{
+			"name": "fish",
+			"from": [13, 2, 10],
+			"to": [14, 4, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 2, 2]},
+			"faces": {
+				"north": {"uv": [0, 3, 1, 5], "texture": "#0"},
+				"east": {"uv": [1, 0, 4, 2], "texture": "#0"},
+				"south": {"uv": [0, 3, 1, 5], "texture": "#0"},
+				"west": {"uv": [1, 0, 4, 2], "texture": "#0"},
+				"up": {"uv": [0, 0, 1, 3], "texture": "#0"},
+				"down": {"uv": [0, 0, 1, 3], "texture": "#0"}
+			}
+		},
+		{
+			"name": "acai",
+			"from": [2, 2, 3],
+			"to": [10, 3, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [1, 2, 0]},
+			"faces": {
+				"north": {"uv": [0, 14, 8, 15], "texture": "#0"},
+				"east": {"uv": [0, 15, 6, 16], "texture": "#0"},
+				"south": {"uv": [0, 14, 8, 15], "texture": "#0"},
+				"west": {"uv": [0, 15, 6, 16], "texture": "#0"},
+				"up": {"uv": [0, 8, 8, 14], "texture": "#0"},
+				"down": {"uv": [0, 8, 8, 14], "texture": "#0"}
+			}
+		},
+		{
+			"name": "farofa",
+			"from": [10, 2, 2],
+			"to": [14, 3, 8],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 2, 0]},
+			"faces": {
+				"north": {"uv": [12, 13, 16, 14], "texture": "#0"},
+				"east": {"uv": [8, 15, 14, 16], "texture": "#0"},
+				"south": {"uv": [12, 12, 16, 13], "texture": "#0"},
+				"west": {"uv": [8, 14, 14, 15], "texture": "#0"},
+				"up": {"uv": [8, 8, 12, 14], "texture": "#0"},
+				"down": {"uv": [8, 8, 12, 14], "texture": "#0"}
+			}
+		},
+		{
+			"name": "plate",
+			"from": [1, 0, 1],
+			"to": [15, 2, 15],
+			"faces": {
+				"north": {"uv": [1, 11, 15, 13], "texture": "#1"},
+				"east": {"uv": [1, 11, 15, 13], "texture": "#1"},
+				"south": {"uv": [1, 11, 15, 13], "texture": "#1"},
+				"west": {"uv": [1, 11, 15, 13], "texture": "#1"},
+				"up": {"uv": [1, 1, 15, 15], "texture": "#2"},
+				"down": {"uv": [1, 1, 15, 15], "texture": "#1"}
+			}
+		}
+	]
+}

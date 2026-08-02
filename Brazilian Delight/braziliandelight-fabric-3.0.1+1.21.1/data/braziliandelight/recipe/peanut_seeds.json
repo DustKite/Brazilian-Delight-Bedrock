@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "braziliandelight:peanut"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "braziliandelight:peanut_seeds"
+  }
+}

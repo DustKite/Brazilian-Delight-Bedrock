@@ -1,0 +1,33 @@
+{
+  "parent": "braziliandelight:condensed_milk_craft",
+  "criteria": {
+    "has_block.braziliandelight.pudding": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:pudding"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.braziliandelight.pudding_craft.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "braziliandelight:pudding"
+    },
+    "title": {
+      "translate": "advancements.braziliandelight.pudding_craft.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_block.braziliandelight.pudding"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

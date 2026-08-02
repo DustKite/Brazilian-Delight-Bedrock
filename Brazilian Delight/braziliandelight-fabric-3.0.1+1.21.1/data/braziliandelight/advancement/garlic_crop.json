@@ -1,0 +1,33 @@
+{
+  "parent": "braziliandelight:tropical_seeds",
+  "criteria": {
+    "has_item.braziliandelight.garlic_bulb": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:garlic_bulb"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.braziliandelight.garlic_crop.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "braziliandelight:garlic_bulb"
+    },
+    "title": {
+      "translate": "advancements.braziliandelight.garlic_crop.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_item.braziliandelight.garlic_bulb"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

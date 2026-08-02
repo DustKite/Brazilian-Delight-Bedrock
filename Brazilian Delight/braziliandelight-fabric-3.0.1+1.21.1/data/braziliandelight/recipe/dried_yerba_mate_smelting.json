@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredient": {
+    "item": "braziliandelight:yerba_mate_bush"
+  },
+  "result": {
+    "id": "braziliandelight:dried_yerba_mate"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "braziliandelight:chimarrao"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:chimarrao",
+      "count": 1
+    },
+    "ingredients": [
+      {
+        "item": "braziliandelight:dried_yerba_mate"
+      },
+      {
+        "item": "minecraft:water_bucket"
+      },
+      {
+        "item": "minecraft:bowl"
+      }
+    ]
+  }
+}

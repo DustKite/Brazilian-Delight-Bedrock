@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "braziliandelight:lemon"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 2,
+        "id": "braziliandelight:lemon_slice"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "farmersdelight:tools/knives"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredient": {
+    "item": "braziliandelight:corn"
+  },
+  "result": {
+    "id": "braziliandelight:cooked_corn"
+  }
+}

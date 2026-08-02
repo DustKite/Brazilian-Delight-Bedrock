@@ -1,0 +1,46 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_deltaboxlib_vegetables_onion": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#deltaboxlib:vegetables/onion"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_ingredients": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:collard_greens"
+          },
+          {
+            "items": "minecraft:bowl"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "braziliandelight:collard_greens_salad"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_ingredients",
+      "has_deltaboxlib_vegetables_onion"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "braziliandelight:collard_greens_salad"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:bowl"
+  },
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "braziliandelight:carioca_beans"
+    },
+    {
+      "item": "braziliandelight:garlic_bulb"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "braziliandelight:cooked_carioca_beans"
+  }
+}

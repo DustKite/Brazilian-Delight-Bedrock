@@ -1,0 +1,14 @@
+{
+  "mappings": {
+    "com/dannbrown/braziliandelight/mixin/CookingPotBlockMixin": {
+      "useItemOn": "Lvectorwing/farmersdelight/common/block/CookingPotBlock;method_55765(Lnet/minecraft/class_1799;Lnet/minecraft/class_2680;Lnet/minecraft/class_1937;Lnet/minecraft/class_2338;Lnet/minecraft/class_1657;Lnet/minecraft/class_1268;Lnet/minecraft/class_3965;)Lnet/minecraft/class_9062;"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "com/dannbrown/braziliandelight/mixin/CookingPotBlockMixin": {
+        "useItemOn": "Lvectorwing/farmersdelight/common/block/CookingPotBlock;method_55765(Lnet/minecraft/class_1799;Lnet/minecraft/class_2680;Lnet/minecraft/class_1937;Lnet/minecraft/class_2338;Lnet/minecraft/class_1657;Lnet/minecraft/class_1268;Lnet/minecraft/class_3965;)Lnet/minecraft/class_9062;"
+      }
+    }
+  }
+}

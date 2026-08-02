@@ -1,0 +1,29 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "braziliandelight:brigadeiro_ball"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:brigadeiro_ball",
+      "count": 2
+    },
+    "ingredients": [
+      {
+        "item": "braziliandelight:brigadeiro_cream"
+      },
+      {
+        "item": "minecraft:cocoa_beans"
+      },
+      {
+        "item": "minecraft:sugar"
+      },
+      {
+        "item": "minecraft:paper"
+      }
+    ]
+  }
+}

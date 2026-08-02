@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "braziliandelight:carrot_cake_with_chocolate_slice"
+    },
+    {
+      "item": "braziliandelight:carrot_cake_with_chocolate_slice"
+    },
+    {
+      "item": "braziliandelight:carrot_cake_with_chocolate_slice"
+    },
+    {
+      "item": "braziliandelight:carrot_cake_with_chocolate_slice"
+    },
+    {
+      "item": "braziliandelight:carrot_cake_with_chocolate_slice"
+    },
+    {
+      "item": "braziliandelight:carrot_cake_with_chocolate_slice"
+    },
+    {
+      "item": "braziliandelight:carrot_cake_with_chocolate_slice"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "braziliandelight:carrot_cake_with_chocolate"
+  }
+}

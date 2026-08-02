@@ -1,0 +1,33 @@
+{
+  "parent": "braziliandelight:acai_berry_item",
+  "criteria": {
+    "has_block.braziliandelight.fried_fish_with_acai": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:fried_fish_with_acai"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.braziliandelight.fried_fish_with_acai_craft.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "braziliandelight:fried_fish_with_acai"
+    },
+    "title": {
+      "translate": "advancements.braziliandelight.fried_fish_with_acai_craft.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_block.braziliandelight.fried_fish_with_acai"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

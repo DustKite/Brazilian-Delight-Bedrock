@@ -1,0 +1,29 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "braziliandelight:minas_cheese_from_slices"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:minas_cheese",
+      "count": 1
+    },
+    "ingredients": [
+      {
+        "item": "braziliandelight:minas_cheese_slice"
+      },
+      {
+        "item": "braziliandelight:minas_cheese_slice"
+      },
+      {
+        "item": "braziliandelight:minas_cheese_slice"
+      },
+      {
+        "item": "braziliandelight:minas_cheese_slice"
+      }
+    ]
+  }
+}

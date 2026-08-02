@@ -1,0 +1,33 @@
+{
+  "parent": "braziliandelight:coconut_item",
+  "criteria": {
+    "has_item.braziliandelight.coconut_cream": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:coconut_cream"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.braziliandelight.coconut_cream_craft.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "braziliandelight:coconut_cream"
+    },
+    "title": {
+      "translate": "advancements.braziliandelight.coconut_cream_craft.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_item.braziliandelight.coconut_cream"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

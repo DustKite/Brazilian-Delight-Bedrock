@@ -1,0 +1,438 @@
+{
+  "resource_pack_name": "vanilla",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "braziliandelight:acai_berries": {
+      "textures": "textures/items/braziliandelight/acai_berries"
+    },
+    "braziliandelight:acai_cream": {
+      "textures": "textures/items/braziliandelight/acai_cream"
+    },
+    "braziliandelight:acai_palm_sapling": {
+      "textures": "textures/items/braziliandelight/acai_palm_sapling"
+    },
+    "braziliandelight:acai_tea_with_guarana": {
+      "textures": "textures/items/braziliandelight/acai_tea_with_guarana"
+    },
+    "braziliandelight:angu": {
+      "textures": "textures/items/braziliandelight/angu"
+    },
+    "braziliandelight:aria_math_forro_disc": {
+      "textures": "textures/items/braziliandelight/aria_math_forro_disc"
+    },
+    "braziliandelight:bean_pod": {
+      "textures": "textures/items/braziliandelight/bean_pod"
+    },
+    "braziliandelight:beijinho": {
+      "textures": "textures/items/braziliandelight/beijinho"
+    },
+    "braziliandelight:beijinho_tray": {
+      "textures": "textures/items/braziliandelight/beijinho_tray"
+    },
+    "braziliandelight:black_beans": {
+      "textures": "textures/items/braziliandelight/black_beans"
+    },
+    "braziliandelight:brazilian_breakfast": {
+      "textures": "textures/items/braziliandelight/brazilian_breakfast"
+    },
+    "braziliandelight:brazilian_dinner": {
+      "textures": "textures/items/braziliandelight/brazilian_dinner"
+    },
+    "braziliandelight:brazilian_rice": {
+      "textures": "textures/items/braziliandelight/brazilian_rice"
+    },
+    "braziliandelight:brazil_flag": {
+      "textures": "textures/items/braziliandelight/brazil_flag"
+    },
+    "braziliandelight:bread_with_butter": {
+      "textures": "textures/items/braziliandelight/bread_with_butter"
+    },
+    "braziliandelight:brigadeiro_ball": {
+      "textures": "textures/items/braziliandelight/brigadeiro_ball"
+    },
+    "braziliandelight:brigadeiro_balls_tray": {
+      "textures": "textures/items/braziliandelight/brigadeiro_balls_tray"
+    },
+    "braziliandelight:brigadeiro_cream": {
+      "textures": "textures/items/braziliandelight/brigadeiro_cream"
+    },
+    "braziliandelight:broa": {
+      "textures": "textures/items/braziliandelight/broa"
+    },
+    "braziliandelight:butter": {
+      "textures": "textures/items/braziliandelight/butter"
+    },
+    "braziliandelight:buttered_corn": {
+      "textures": "textures/items/braziliandelight/buttered_corn"
+    },
+    "braziliandelight:caipirinha": {
+      "textures": "textures/items/braziliandelight/caipirinha"
+    },
+    "braziliandelight:cajuzinho": {
+      "textures": "textures/items/braziliandelight/cajuzinho"
+    },
+    "braziliandelight:cajuzinho_tray": {
+      "textures": "textures/items/braziliandelight/cajuzinho_tray"
+    },
+    "braziliandelight:canjica_pot": {
+      "textures": "textures/items/braziliandelight/canjica_pot"
+    },
+    "braziliandelight:carioca_beans": {
+      "textures": "textures/items/braziliandelight/carioca_beans"
+    },
+    "braziliandelight:carrot_cake": {
+      "textures": "textures/items/braziliandelight/carrot_cake"
+    },
+    "braziliandelight:carrot_cake_slice": {
+      "textures": "textures/items/braziliandelight/carrot_cake_slice"
+    },
+    "braziliandelight:carrot_cake_with_chocolate": {
+      "textures": "textures/items/braziliandelight/carrot_cake_with_chocolate"
+    },
+    "braziliandelight:carrot_cake_with_chocolate_slice": {
+      "textures": "textures/items/braziliandelight/carrot_cake_with_chocolate_slice"
+    },
+    "braziliandelight:cassava_flour": {
+      "textures": "textures/items/braziliandelight/cassava_flour"
+    },
+    "braziliandelight:cassava_fritters": {
+      "textures": "textures/items/braziliandelight/cassava_fritters"
+    },
+    "braziliandelight:cassava_root": {
+      "textures": "textures/items/braziliandelight/cassava_root"
+    },
+    "braziliandelight:cheese_bread": {
+      "textures": "textures/items/braziliandelight/cheese_bread"
+    },
+    "braziliandelight:cheese_bread_dough": {
+      "textures": "textures/items/braziliandelight/cheese_bread_dough"
+    },
+    "braziliandelight:chicken_pot_pie": {
+      "textures": "textures/items/braziliandelight/chicken_pot_pie"
+    },
+    "braziliandelight:chicken_pot_pie_slice": {
+      "textures": "textures/items/braziliandelight/chicken_pot_pie_slice"
+    },
+    "braziliandelight:chimarrao": {
+      "textures": "textures/items/braziliandelight/chimarrao"
+    },
+    "braziliandelight:chocolate_love_apple": {
+      "textures": "textures/items/braziliandelight/chocolate_love_apple"
+    },
+    "braziliandelight:chocolate_love_apple_tray": {
+      "textures": "textures/items/braziliandelight/chocolate_love_apple_tray"
+    },
+    "braziliandelight:cinnamon": {
+      "textures": "textures/items/braziliandelight/cinnamon"
+    },
+    "braziliandelight:coconut": {
+      "textures": "textures/items/braziliandelight/coconut"
+    },
+    "braziliandelight:coconut_bikini": {
+      "textures": "textures/items/braziliandelight/coconut_bikini"
+    },
+    "braziliandelight:coconut_cream": {
+      "textures": "textures/items/braziliandelight/coconut_cream"
+    },
+    "braziliandelight:coconut_drink": {
+      "textures": "textures/items/braziliandelight/coconut_drink"
+    },
+    "braziliandelight:coconut_milk": {
+      "textures": "textures/items/braziliandelight/coconut_milk"
+    },
+    "braziliandelight:coconut_palm_sapling": {
+      "textures": "textures/items/braziliandelight/coconut_palm_sapling"
+    },
+    "braziliandelight:coconut_slice": {
+      "textures": "textures/items/braziliandelight/coconut_slice"
+    },
+    "braziliandelight:coconut_sweet": {
+      "textures": "textures/items/braziliandelight/coconut_sweet"
+    },
+    "braziliandelight:coffee_beans": {
+      "textures": "textures/items/braziliandelight/coffee_beans"
+    },
+    "braziliandelight:coffee_berries": {
+      "textures": "textures/items/braziliandelight/coffee_berries"
+    },
+    "braziliandelight:coffee_seeds": {
+      "textures": "textures/items/braziliandelight/coffee_seeds"
+    },
+    "braziliandelight:collard_greens": {
+      "textures": "textures/items/braziliandelight/collard_greens"
+    },
+    "braziliandelight:collard_greens_farofa": {
+      "textures": "textures/items/braziliandelight/collard_greens_farofa"
+    },
+    "braziliandelight:collard_greens_salad": {
+      "textures": "textures/items/braziliandelight/collard_greens_salad"
+    },
+    "braziliandelight:collard_greens_seeds": {
+      "textures": "textures/items/braziliandelight/collard_greens_seeds"
+    },
+    "braziliandelight:collard_lemonade": {
+      "textures": "textures/items/braziliandelight/collard_lemonade"
+    },
+    "braziliandelight:condensed_milk": {
+      "textures": "textures/items/braziliandelight/condensed_milk"
+    },
+    "braziliandelight:cooked_black_beans": {
+      "textures": "textures/items/braziliandelight/cooked_black_beans"
+    },
+    "braziliandelight:cooked_carioca_beans": {
+      "textures": "textures/items/braziliandelight/cooked_carioca_beans"
+    },
+    "braziliandelight:cooked_corn": {
+      "textures": "textures/items/braziliandelight/cooked_corn"
+    },
+    "braziliandelight:cooked_shrimp": {
+      "textures": "textures/items/braziliandelight/cooked_shrimp"
+    },
+    "braziliandelight:corn": {
+      "textures": "textures/items/braziliandelight/corn"
+    },
+    "braziliandelight:corn_flour": {
+      "textures": "textures/items/braziliandelight/corn_flour"
+    },
+    "braziliandelight:corn_meal": {
+      "textures": "textures/items/braziliandelight/corn_meal"
+    },
+    "braziliandelight:corn_on_a_stick": {
+      "textures": "textures/items/braziliandelight/corn_on_a_stick"
+    },
+    "braziliandelight:corn_porridge": {
+      "textures": "textures/items/braziliandelight/corn_porridge"
+    },
+    "braziliandelight:couscous": {
+      "textures": "textures/items/braziliandelight/couscous"
+    },
+    "braziliandelight:coxinha": {
+      "textures": "textures/items/braziliandelight/coxinha"
+    },
+    "braziliandelight:dried_yerba_mate": {
+      "textures": "textures/items/braziliandelight/dried_yerba_mate"
+    },
+    "braziliandelight:feijoada_pot": {
+      "textures": "textures/items/braziliandelight/feijoada_pot"
+    },
+    "braziliandelight:fish_moqueca_pot": {
+      "textures": "textures/items/braziliandelight/fish_moqueca_pot"
+    },
+    "braziliandelight:fried_cassava_with_butter": {
+      "textures": "textures/items/braziliandelight/fried_cassava_with_butter"
+    },
+    "braziliandelight:fried_fish_with_acai": {
+      "textures": "textures/items/braziliandelight/fried_fish_with_acai"
+    },
+    "braziliandelight:garapa": {
+      "textures": "textures/items/braziliandelight/garapa"
+    },
+    "braziliandelight:garlic_bread": {
+      "textures": "textures/items/braziliandelight/garlic_bread"
+    },
+    "braziliandelight:garlic_bulb": {
+      "textures": "textures/items/braziliandelight/garlic_bulb"
+    },
+    "braziliandelight:garlic_clove": {
+      "textures": "textures/items/braziliandelight/garlic_clove"
+    },
+    "braziliandelight:golden_coconut": {
+      "textures": "textures/items/braziliandelight/golden_coconut"
+    },
+    "braziliandelight:golden_coconut_bikini": {
+      "textures": "textures/items/braziliandelight/golden_coconut_bikini"
+    },
+    "braziliandelight:green_coconut": {
+      "textures": "textures/items/braziliandelight/green_coconut"
+    },
+    "braziliandelight:green_soup_pot": {
+      "textures": "textures/items/braziliandelight/green_soup_pot"
+    },
+    "braziliandelight:grilled_cheese_on_a_stick": {
+      "textures": "textures/items/braziliandelight/grilled_cheese_on_a_stick"
+    },
+    "braziliandelight:grilled_corn_on_a_stick": {
+      "textures": "textures/items/braziliandelight/grilled_corn_on_a_stick"
+    },
+    "braziliandelight:guarana_fruit": {
+      "textures": "textures/items/braziliandelight/guarana_fruit"
+    },
+    "braziliandelight:guarana_juice": {
+      "textures": "textures/items/braziliandelight/guarana_juice"
+    },
+    "braziliandelight:guarana_powder": {
+      "textures": "textures/items/braziliandelight/guarana_powder"
+    },
+    "braziliandelight:guarana_seeds": {
+      "textures": "textures/items/braziliandelight/guarana_seeds"
+    },
+    "braziliandelight:guarana_soda": {
+      "textures": "textures/items/braziliandelight/guarana_soda"
+    },
+    "braziliandelight:heavy_cream_bucket": {
+      "textures": "textures/items/braziliandelight/heavy_cream_bucket"
+    },
+    "braziliandelight:heavy_pot": {
+      "textures": "textures/items/braziliandelight/heavy_pot"
+    },
+    "braziliandelight:kernels": {
+      "textures": "textures/items/braziliandelight/kernels"
+    },
+    "braziliandelight:lemon": {
+      "textures": "textures/items/braziliandelight/lemon"
+    },
+    "braziliandelight:lemonade": {
+      "textures": "textures/items/braziliandelight/lemonade"
+    },
+    "braziliandelight:lemon_sapling": {
+      "textures": "textures/items/braziliandelight/lemon_sapling"
+    },
+    "braziliandelight:lemon_slice": {
+      "textures": "textures/items/braziliandelight/lemon_slice"
+    },
+    "braziliandelight:milk_caramel": {
+      "textures": "textures/items/braziliandelight/milk_caramel"
+    },
+    "braziliandelight:minas_cheese": {
+      "textures": "textures/items/braziliandelight/minas_cheese"
+    },
+    "braziliandelight:minas_cheese_on_a_stick": {
+      "textures": "textures/items/braziliandelight/minas_cheese_on_a_stick"
+    },
+    "braziliandelight:minas_cheese_slice": {
+      "textures": "textures/items/braziliandelight/minas_cheese_slice"
+    },
+    "braziliandelight:pastel": {
+      "textures": "textures/items/braziliandelight/pastel"
+    },
+    "braziliandelight:pastel_dough": {
+      "textures": "textures/items/braziliandelight/pastel_dough"
+    },
+    "braziliandelight:peanut": {
+      "textures": "textures/items/braziliandelight/peanut"
+    },
+    "braziliandelight:peanut_brittle": {
+      "textures": "textures/items/braziliandelight/peanut_brittle"
+    },
+    "braziliandelight:peanut_seeds": {
+      "textures": "textures/items/braziliandelight/peanut_seeds"
+    },
+    "braziliandelight:plate_of_canjica": {
+      "textures": "textures/items/braziliandelight/plate_of_canjica"
+    },
+    "braziliandelight:plate_of_feijoada": {
+      "textures": "textures/items/braziliandelight/plate_of_feijoada"
+    },
+    "braziliandelight:plate_of_fish_moqueca": {
+      "textures": "textures/items/braziliandelight/plate_of_fish_moqueca"
+    },
+    "braziliandelight:plate_of_fried_fish_with_acai": {
+      "textures": "textures/items/braziliandelight/plate_of_fried_fish_with_acai"
+    },
+    "braziliandelight:plate_of_green_soup": {
+      "textures": "textures/items/braziliandelight/plate_of_green_soup"
+    },
+    "braziliandelight:plate_of_stroganoff": {
+      "textures": "textures/items/braziliandelight/plate_of_stroganoff"
+    },
+    "braziliandelight:powdered_peanut_candy": {
+      "textures": "textures/items/braziliandelight/powdered_peanut_candy"
+    },
+    "braziliandelight:pudding": {
+      "textures": "textures/items/braziliandelight/pudding"
+    },
+    "braziliandelight:pudding_slice": {
+      "textures": "textures/items/braziliandelight/pudding_slice"
+    },
+    "braziliandelight:quindim": {
+      "textures": "textures/items/braziliandelight/quindim"
+    },
+    "braziliandelight:raw_cassava_fritters": {
+      "textures": "textures/items/braziliandelight/raw_cassava_fritters"
+    },
+    "braziliandelight:raw_coxinha": {
+      "textures": "textures/items/braziliandelight/raw_coxinha"
+    },
+    "braziliandelight:raw_pastel": {
+      "textures": "textures/items/braziliandelight/raw_pastel"
+    },
+    "braziliandelight:repugnant_arrow": {
+      "textures": "textures/items/braziliandelight/repugnant_arrow"
+    },
+    "braziliandelight:roasted_garlic": {
+      "textures": "textures/items/braziliandelight/roasted_garlic"
+    },
+    "braziliandelight:salpicao": {
+      "textures": "textures/items/braziliandelight/salpicao"
+    },
+    "braziliandelight:salt": {
+      "textures": "textures/items/braziliandelight/salt"
+    },
+    "braziliandelight:salt_bucket": {
+      "textures": "textures/items/braziliandelight/salt_bucket"
+    },
+    "braziliandelight:shrimp": {
+      "textures": "textures/items/braziliandelight/shrimp"
+    },
+    "braziliandelight:sparse_dry_grass": {
+      "textures": "textures/items/braziliandelight/sparse_dry_grass"
+    },
+    "braziliandelight:straw_hat": {
+      "textures": "textures/items/braziliandelight/straw_hat"
+    },
+    "braziliandelight:stroganoff_pot": {
+      "textures": "textures/items/braziliandelight/stroganoff_pot"
+    },
+    "braziliandelight:sweet_love_apple": {
+      "textures": "textures/items/braziliandelight/sweet_love_apple"
+    },
+    "braziliandelight:sweet_love_apple_tray": {
+      "textures": "textures/items/braziliandelight/sweet_love_apple_tray"
+    },
+    "braziliandelight:sweet_rice": {
+      "textures": "textures/items/braziliandelight/sweet_rice"
+    },
+    "braziliandelight:tall_sparse_dry_grass": {
+      "textures": "textures/items/braziliandelight/tall_sparse_dry_grass"
+    },
+    "braziliandelight:tropeiro_beans": {
+      "textures": "textures/items/braziliandelight/tropeiro_beans"
+    },
+    "braziliandelight:tucupi": {
+      "textures": "textures/items/braziliandelight/tucupi"
+    },
+    "braziliandelight:white_kernels": {
+      "textures": "textures/items/braziliandelight/white_kernels"
+    },
+    "braziliandelight:wild_beans": {
+      "textures": "textures/items/braziliandelight/wild_beans"
+    },
+    "braziliandelight:wild_cassava": {
+      "textures": "textures/items/braziliandelight/wild_cassava"
+    },
+    "braziliandelight:wild_coffee_bush": {
+      "textures": "textures/items/braziliandelight/wild_coffee_bush"
+    },
+    "braziliandelight:wild_collard_greens": {
+      "textures": "textures/items/braziliandelight/wild_collard_greens"
+    },
+    "braziliandelight:wild_corn": {
+      "textures": "textures/items/braziliandelight/wild_corn"
+    },
+    "braziliandelight:wild_garlic": {
+      "textures": "textures/items/braziliandelight/wild_garlic"
+    },
+    "braziliandelight:wild_guarana": {
+      "textures": "textures/items/braziliandelight/wild_guarana"
+    },
+    "braziliandelight:wild_peanuts": {
+      "textures": "textures/items/braziliandelight/wild_peanuts"
+    },
+    "braziliandelight:yerba_mate_bush": {
+      "textures": "textures/items/braziliandelight/yerba_mate_bush"
+    },
+    "braziliandelight:yerba_mate_leaves": {
+      "textures": "textures/items/braziliandelight/yerba_mate_leaves"
+    }
+  }
+}

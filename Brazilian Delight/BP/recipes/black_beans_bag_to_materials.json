@@ -1,0 +1,20 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "braziliandelight:black_beans_bag_to_materials"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:black_beans",
+      "count": 9
+    },
+    "ingredients": [
+      {
+        "item": "braziliandelight:black_beans_bag"
+      }
+    ]
+  }
+}

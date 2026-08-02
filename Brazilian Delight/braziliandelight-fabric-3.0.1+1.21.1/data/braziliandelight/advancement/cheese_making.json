@@ -1,0 +1,66 @@
+{
+  "parent": "braziliandelight:heavy_cream_pot",
+  "criteria": {
+    "used_lemon_on_heavy_cream_pot": {
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "braziliandelight:heavy_cream_pot"
+              }
+            }
+          },
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": "braziliandelight:lemon"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:item_used_on_block"
+    },
+    "used_salt_on_heavy_cream_pot": {
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "braziliandelight:heavy_cream_pot"
+              }
+            }
+          },
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": "braziliandelight:salt"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:item_used_on_block"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.braziliandelight.cheese_making.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "braziliandelight:minas_cheese"
+    },
+    "title": {
+      "translate": "advancements.braziliandelight.cheese_making.title"
+    }
+  },
+  "requirements": [
+    [
+      "used_lemon_on_heavy_cream_pot",
+      "used_salt_on_heavy_cream_pot"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

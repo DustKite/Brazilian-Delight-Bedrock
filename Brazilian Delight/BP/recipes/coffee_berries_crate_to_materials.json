@@ -1,0 +1,20 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "braziliandelight:coffee_berries_crate_to_materials"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:coffee_berries",
+      "count": 9
+    },
+    "ingredients": [
+      {
+        "item": "braziliandelight:coffee_berries_crate"
+      }
+    ]
+  }
+}

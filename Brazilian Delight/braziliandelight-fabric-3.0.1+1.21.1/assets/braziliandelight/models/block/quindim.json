@@ -1,0 +1,7 @@
+{
+  "parent": "braziliandelight:block/quindim_base",
+  "textures": {
+    "particle": "braziliandelight:block/quindim",
+    "texture": "braziliandelight:block/quindim"
+  }
+}

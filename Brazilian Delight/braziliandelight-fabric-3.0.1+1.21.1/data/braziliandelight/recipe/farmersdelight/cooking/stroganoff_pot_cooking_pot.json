@@ -1,0 +1,33 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "farmersdelight:cooking_pot"
+  },
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "braziliandelight:stroganoff_ingredients"
+    },
+    {
+      "item": "braziliandelight:garlic_bulb"
+    },
+    {
+      "tag": "deltaboxlib:vegetables/onion"
+    },
+    {
+      "tag": "deltaboxlib:vegetables/tomato"
+    },
+    {
+      "item": "braziliandelight:heavy_cream_bucket"
+    },
+    {
+      "item": "minecraft:brown_mushroom"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "braziliandelight:stroganoff_pot"
+  }
+}

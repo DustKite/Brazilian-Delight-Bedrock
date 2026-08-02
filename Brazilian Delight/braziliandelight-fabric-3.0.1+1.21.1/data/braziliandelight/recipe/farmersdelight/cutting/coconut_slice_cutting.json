@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "braziliandelight:coconut"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 1,
+        "id": "braziliandelight:coconut_slice"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "minecraft:axes"
+  }
+}

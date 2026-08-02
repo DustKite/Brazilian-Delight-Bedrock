@@ -1,0 +1,33 @@
+{
+  "parent": "braziliandelight:tropical_seeds",
+  "criteria": {
+    "has_item.braziliandelight.coffee_berries": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:coffee_berries"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.braziliandelight.coffee_crop.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "braziliandelight:coffee_berries"
+    },
+    "title": {
+      "translate": "advancements.braziliandelight.coffee_crop.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_item.braziliandelight.coffee_berries"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

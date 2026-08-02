@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "block": "braziliandelight:minas_cheese",
+              "condition": "minecraft:block_state_property",
+              "properties": {
+                "uses": "0"
+              }
+            }
+          ],
+          "name": "braziliandelight:minas_cheese"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

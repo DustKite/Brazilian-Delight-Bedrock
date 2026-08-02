@@ -1,0 +1,27 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:bowl"
+  },
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "braziliandelight:coconut_slice"
+    },
+    {
+      "item": "braziliandelight:coconut_slice"
+    },
+    {
+      "item": "braziliandelight:coconut_milk"
+    },
+    {
+      "item": "braziliandelight:condensed_milk"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "count": 1,
+    "id": "braziliandelight:coconut_cream"
+  }
+}

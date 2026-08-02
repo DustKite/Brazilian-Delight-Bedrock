@@ -1,0 +1,20 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "braziliandelight:green_coconut_crate_to_materials"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:green_coconut",
+      "count": 9
+    },
+    "ingredients": [
+      {
+        "item": "braziliandelight:green_coconut_crate"
+      }
+    ]
+  }
+}

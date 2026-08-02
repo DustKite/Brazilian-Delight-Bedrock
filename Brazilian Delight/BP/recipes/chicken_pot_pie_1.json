@@ -1,0 +1,43 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "braziliandelight:chicken_pot_pie_1"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:chicken_pot_pie",
+      "count": 1
+    },
+    "pattern": [
+      "ODG",
+      "CCC",
+      "TPH"
+    ],
+    "key": {
+      "C": {
+        "tag": "farmersdelight:is_cooked_chicken"
+      },
+      "D": {
+        "tag": "farmersdelight:is_dough"
+      },
+      "G": {
+        "tag": "farmersdelight:is_garlic_clove"
+      },
+      "H": {
+        "item": "braziliandelight:heavy_cream_bucket"
+      },
+      "O": {
+        "tag": "farmersdelight:is_onion"
+      },
+      "P": {
+        "item": "farmersdelight:pie_crust"
+      },
+      "T": {
+        "item": "farmersdelight:tomato_sauce"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "braziliandelight:bean_pod"
+    }
+  ],
+  "result": [
+    {
+      "chance": 0.5,
+      "item": {
+        "count": 1,
+        "id": "braziliandelight:carioca_beans"
+      }
+    },
+    {
+      "chance": 0.5,
+      "item": {
+        "count": 1,
+        "id": "braziliandelight:black_beans"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "farmersdelight:tools/knives"
+  }
+}

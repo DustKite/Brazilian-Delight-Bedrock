@@ -1,0 +1,20 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "braziliandelight:guarana_fruit_crate_to_materials"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:guarana_fruit",
+      "count": 9
+    },
+    "ingredients": [
+      {
+        "item": "braziliandelight:guarana_fruit_crate"
+      }
+    ]
+  }
+}

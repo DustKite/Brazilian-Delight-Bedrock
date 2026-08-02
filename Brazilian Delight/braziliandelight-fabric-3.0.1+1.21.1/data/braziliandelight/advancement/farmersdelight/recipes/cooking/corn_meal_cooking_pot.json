@@ -1,0 +1,49 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_deltaboxlib_salt": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#deltaboxlib:salt"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_ingredients": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:corn_flour"
+          },
+          {
+            "items": "braziliandelight:corn_flour"
+          },
+          {
+            "items": "braziliandelight:minas_cheese_slice"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "braziliandelight:farmersdelight/cooking/corn_meal_cooking_pot"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_ingredients",
+      "has_deltaboxlib_salt"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "braziliandelight:farmersdelight/cooking/corn_meal_cooking_pot"
+    ]
+  }
+}

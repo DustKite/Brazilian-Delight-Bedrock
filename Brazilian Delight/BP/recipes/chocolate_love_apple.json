@@ -1,0 +1,33 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "braziliandelight:chocolate_love_apple"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "SB",
+      "TA"
+    ],
+    "result": {
+      "item": "braziliandelight:chocolate_love_apple",
+      "count": 1
+    },
+    "key": {
+      "S": {
+        "item": "minecraft:sugar"
+      },
+      "B": {
+        "item": "braziliandelight:brigadeiro_cream"
+      },
+      "T": {
+        "item": "minecraft:stick"
+      },
+      "A": {
+        "item": "minecraft:apple"
+      }
+    }
+  }
+}

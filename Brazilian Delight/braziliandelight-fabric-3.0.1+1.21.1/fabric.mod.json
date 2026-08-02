@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "braziliandelight",
+  "name": "Brazilian Delight",
+  "version": "3.0.1",
+  "description": "Brazilian Delight is a Farmers Delight addon that adds Brazilian-themed content to the game.",
+  "authors": ["DanBrown_"],
+  "contact": {
+    "homepage": "",
+    "sources": "",
+    "issues": ""
+  },
+  "license": "MIT",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      {
+        "adapter": "kotlin",
+        "value": "com.dannbrown.braziliandelight.platform.ModInitFabric"
+      }
+    ],
+    "client": [
+      {
+        "adapter": "kotlin",
+        "value": "com.dannbrown.braziliandelight.platform.ModInitFabric"
+      }
+    ],
+    "fabric-datagen": [
+      "com.dannbrown.braziliandelight.platform.ModDatagenFabric"
+    ]
+  },
+  "mixins": ["braziliandelight.mixins.json"],
+  "depends": {
+    "fabric": "*",
+    "minecraft": ">=1.21.1 <=1.21.2",
+    "fabric-language-kotlin": ">=1.11.0",
+    "deltaboxlib": ">=3.0.0 <3.1.0",
+    "farmersdelight": "*"
+  },
+  "conflicts": {},
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.discord": ""
+      }
+    }
+  }
+}

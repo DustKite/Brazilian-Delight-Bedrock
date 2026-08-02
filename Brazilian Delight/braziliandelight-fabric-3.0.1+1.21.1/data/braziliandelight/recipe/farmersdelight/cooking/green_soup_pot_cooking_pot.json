@@ -1,0 +1,24 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "farmersdelight:cooking_pot"
+  },
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "braziliandelight:bean_pod"
+    },
+    {
+      "tag": "deltaboxlib:cooked_pork"
+    },
+    {
+      "item": "braziliandelight:garlic_bulb"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "braziliandelight:green_soup_pot"
+  }
+}

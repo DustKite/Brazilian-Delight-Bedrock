@@ -1,0 +1,33 @@
+{
+  "parent": "braziliandelight:cassava_crop",
+  "criteria": {
+    "has_item.braziliandelight.cassava_fritters": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:cassava_fritters"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.braziliandelight.cassava_fritters_craft.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "braziliandelight:cassava_fritters"
+    },
+    "title": {
+      "translate": "advancements.braziliandelight.cassava_fritters_craft.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_item.braziliandelight.cassava_fritters"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

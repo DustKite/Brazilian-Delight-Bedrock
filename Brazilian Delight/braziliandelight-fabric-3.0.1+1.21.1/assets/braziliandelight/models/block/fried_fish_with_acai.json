@@ -1,0 +1,7 @@
+{
+  "parent": "braziliandelight:block/fried_fish_with_acai_base",
+  "textures": {
+    "particle": "braziliandelight:block/fried_fish_with_acai",
+    "texture": "braziliandelight:block/fried_fish_with_acai"
+  }
+}

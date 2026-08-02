@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "braziliandelight:beijinho"
+    },
+    {
+      "item": "braziliandelight:beijinho"
+    },
+    {
+      "item": "braziliandelight:beijinho"
+    },
+    {
+      "item": "braziliandelight:beijinho"
+    },
+    {
+      "item": "braziliandelight:beijinho"
+    },
+    {
+      "item": "braziliandelight:beijinho"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "braziliandelight:beijinho_tray"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "braziliandelight:sweet_love_apple_tray"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:sweet_love_apple_tray",
+      "count": 1
+    },
+    "ingredients": [
+      {
+        "item": "minecraft:bowl"
+      },
+      {
+        "item": "braziliandelight:sweet_love_apple"
+      },
+      {
+        "item": "braziliandelight:sweet_love_apple"
+      },
+      {
+        "item": "braziliandelight:sweet_love_apple"
+      },
+      {
+        "item": "braziliandelight:sweet_love_apple"
+      },
+      {
+        "item": "braziliandelight:sweet_love_apple"
+      },
+      {
+        "item": "braziliandelight:sweet_love_apple"
+      }
+    ]
+  }
+}

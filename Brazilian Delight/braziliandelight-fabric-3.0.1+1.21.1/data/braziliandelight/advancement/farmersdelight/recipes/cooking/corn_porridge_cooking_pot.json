@@ -1,0 +1,60 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_deltaboxlib_butter": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#deltaboxlib:butter"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_deltaboxlib_milk": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#deltaboxlib:milk"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_ingredients": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:corn_flour"
+          },
+          {
+            "items": "braziliandelight:corn_flour"
+          },
+          {
+            "items": "braziliandelight:cinnamon"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "braziliandelight:farmersdelight/cooking/corn_porridge_cooking_pot"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_ingredients",
+      "has_deltaboxlib_milk",
+      "has_deltaboxlib_butter"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "braziliandelight:farmersdelight/cooking/corn_porridge_cooking_pot"
+    ]
+  }
+}

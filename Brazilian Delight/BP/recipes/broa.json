@@ -1,0 +1,26 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "braziliandelight:broa"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:broa",
+      "count": 4
+    },
+    "ingredients": [
+      {
+        "item": "braziliandelight:corn_flour"
+      },
+      {
+        "item": "braziliandelight:cassava_flour"
+      },
+      {
+        "tag": "farmersdelight:is_butter"
+      }
+    ]
+  }
+}

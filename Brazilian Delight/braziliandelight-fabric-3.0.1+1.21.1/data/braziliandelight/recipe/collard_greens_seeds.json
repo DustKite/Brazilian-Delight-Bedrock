@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "braziliandelight:collard_greens"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "braziliandelight:collard_greens_seeds"
+  }
+}

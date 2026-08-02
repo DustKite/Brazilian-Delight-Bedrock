@@ -1,0 +1,24 @@
+{
+    "format_version": "1.26.0",
+    "minecraft:item": {
+        "components": {
+            "minecraft:wearable": {
+                "slot": "slot.armor.chest"
+            },
+            "minecraft:armor": {
+                "protection": 2
+            },
+            "minecraft:icon": {
+                "textures": {
+                    "default": "braziliandelight:coconut_bikini"
+                }
+            }
+        },
+        "description": {
+            "identifier": "braziliandelight:coconut_bikini",
+            "menu_category": {
+                "category": "equipment"
+            }
+        }
+    }
+}

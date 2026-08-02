@@ -1,0 +1,45 @@
+{
+  "values": [
+    {
+      "id": "#c:eggs",
+      "required": false
+    },
+    {
+      "id": "#forge:eggs",
+      "required": false
+    },
+    {
+      "id": "#neoforge:eggs",
+      "required": false
+    },
+    "minecraft:egg",
+    {
+      "id": "#c:egg",
+      "required": false
+    },
+    {
+      "id": "#forge:egg",
+      "required": false
+    },
+    {
+      "id": "#neoforge:egg",
+      "required": false
+    },
+    {
+      "id": "#deltaboxlib:egg",
+      "required": false
+    },
+    {
+      "id": "#c:eggs",
+      "required": false
+    },
+    {
+      "id": "#forge:eggs",
+      "required": false
+    },
+    {
+      "id": "#neoforge:eggs",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 2.0,
+  "ingredient": {
+    "item": "braziliandelight:raw_coxinha"
+  },
+  "result": {
+    "id": "braziliandelight:coxinha"
+  }
+}

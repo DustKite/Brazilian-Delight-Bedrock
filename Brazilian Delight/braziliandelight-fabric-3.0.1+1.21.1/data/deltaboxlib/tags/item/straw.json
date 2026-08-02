@@ -1,0 +1,17 @@
+{
+  "values": [
+    {
+      "id": "#c:straw",
+      "required": false
+    },
+    {
+      "id": "#forge:straw",
+      "required": false
+    },
+    {
+      "id": "#neoforge:straw",
+      "required": false
+    },
+    "farmersdelight:straw"
+  ]
+}

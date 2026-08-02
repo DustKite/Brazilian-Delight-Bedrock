@@ -1,0 +1,33 @@
+{
+  "parent": "braziliandelight:tropical_seeds",
+  "criteria": {
+    "has_item.braziliandelight.guarana_fruit": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:guarana_fruit"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.braziliandelight.guarana_crop.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "braziliandelight:guarana_fruit"
+    },
+    "title": {
+      "translate": "advancements.braziliandelight.guarana_crop.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_item.braziliandelight.guarana_fruit"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

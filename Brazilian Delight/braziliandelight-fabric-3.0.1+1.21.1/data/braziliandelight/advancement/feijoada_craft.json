@@ -1,0 +1,33 @@
+{
+  "parent": "braziliandelight:beans_crop",
+  "criteria": {
+    "has_block.braziliandelight.feijoada_pot": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:feijoada_pot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.braziliandelight.feijoada_craft.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "braziliandelight:feijoada_pot"
+    },
+    "title": {
+      "translate": "advancements.braziliandelight.feijoada_craft.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_block.braziliandelight.feijoada_pot"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

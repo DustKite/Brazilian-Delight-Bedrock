@@ -1,0 +1,54 @@
+{
+    "format_version": "1.21.0",
+    "minecraft:geometry": [
+        {
+            "description": {
+                "identifier": "geometry.braziliandelight_heavy_pot_inverted",
+                "texture_width": 16,
+                "texture_height": 16
+            },
+            "bones": [
+                {
+                    "name": "spoon_inverted",
+                    "pivot": [
+                        0,
+                        3,
+                        0
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -1,
+                                7,
+                                -1
+                            ],
+                            "size": [
+                                2,
+                                8,
+                                2
+                            ],
+                            "rotation": [
+                                0,
+                                0,
+                                -22.5
+                            ],
+                            "uv": {
+                                "north": {
+                                    "uv": [
+                                        2,
+                                        2
+                                    ],
+                                    "uv_size": [
+                                        -2,
+                                        8
+                                    ],
+                                    "material_instance": "cooking_pot_parts"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

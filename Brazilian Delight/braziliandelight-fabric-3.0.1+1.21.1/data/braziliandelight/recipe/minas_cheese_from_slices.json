@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "braziliandelight:minas_cheese_slice"
+    },
+    {
+      "item": "braziliandelight:minas_cheese_slice"
+    },
+    {
+      "item": "braziliandelight:minas_cheese_slice"
+    },
+    {
+      "item": "braziliandelight:minas_cheese_slice"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "braziliandelight:minas_cheese"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "C": {
+      "item": "braziliandelight:coconut"
+    },
+    "S": {
+      "item": "minecraft:string"
+    }
+  },
+  "pattern": [
+    "S S",
+    "CSC",
+    "   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "braziliandelight:coconut_bikini"
+  }
+}

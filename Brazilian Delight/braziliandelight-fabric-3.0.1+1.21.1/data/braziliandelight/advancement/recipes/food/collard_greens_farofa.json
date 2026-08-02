@@ -1,0 +1,52 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_deltaboxlib_butter": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#deltaboxlib:butter"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_ingredients": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:collard_greens"
+          },
+          {
+            "items": "braziliandelight:cassava_flour"
+          },
+          {
+            "items": "braziliandelight:garlic_bulb"
+          },
+          {
+            "items": "minecraft:bowl"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "braziliandelight:collard_greens_farofa"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_ingredients",
+      "has_deltaboxlib_butter"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "braziliandelight:collard_greens_farofa"
+    ]
+  }
+}

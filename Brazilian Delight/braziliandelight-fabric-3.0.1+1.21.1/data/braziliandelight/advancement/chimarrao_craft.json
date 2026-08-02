@@ -1,0 +1,33 @@
+{
+  "parent": "braziliandelight:yerba_mate_crop",
+  "criteria": {
+    "has_block.braziliandelight.chimarrao": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:chimarrao"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.braziliandelight.chimarrao_craft.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "braziliandelight:chimarrao"
+    },
+    "title": {
+      "translate": "advancements.braziliandelight.chimarrao_craft.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_block.braziliandelight.chimarrao"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

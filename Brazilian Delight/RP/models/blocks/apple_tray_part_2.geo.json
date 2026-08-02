@@ -1,0 +1,106 @@
+{
+    "format_version": "1.21.0",
+    "minecraft:geometry": [
+        {
+            "description": {
+                "identifier": "geometry.braziliandelight_apple_tray_part_2",
+                "texture_width": 16,
+                "texture_height": 16
+            },
+            "bones": [
+                {
+                    "name": "love_apple_1",
+                    "pivot": [
+                        8,
+                        0,
+                        -8
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -5,
+                                2,
+                                -6.5
+                            ],
+                            "size": [
+                                4,
+                                4,
+                                4
+                            ],
+                            "uv": {
+                                "north": {
+                                    "uv": [
+                                        4,
+                                        2
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        4
+                                    ],
+                                    "material_instance": "love_apple_parts"
+                                },
+                                "up": {
+                                    "uv": [
+                                        12,
+                                        6
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "love_apple_parts"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "love_apple_2",
+                    "pivot": [
+                        8,
+                        0,
+                        -8
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -5,
+                                2,
+                                -2
+                            ],
+                            "size": [
+                                4,
+                                4,
+                                4
+                            ],
+                            "uv": {
+                                "north": {
+                                    "uv": [
+                                        4,
+                                        2
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        4
+                                    ],
+                                    "material_instance": "love_apple_parts"
+                                },
+                                "up": {
+                                    "uv": [
+                                        12,
+                                        6
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "love_apple_parts"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

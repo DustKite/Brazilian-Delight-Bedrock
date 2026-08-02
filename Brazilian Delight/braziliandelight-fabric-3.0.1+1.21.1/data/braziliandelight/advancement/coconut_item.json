@@ -1,0 +1,33 @@
+{
+  "parent": "braziliandelight:tropical_saplings",
+  "criteria": {
+    "has_block.braziliandelight.coconut": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:coconut"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.braziliandelight.coconut_item.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "braziliandelight:coconut"
+    },
+    "title": {
+      "translate": "advancements.braziliandelight.coconut_item.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_block.braziliandelight.coconut"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

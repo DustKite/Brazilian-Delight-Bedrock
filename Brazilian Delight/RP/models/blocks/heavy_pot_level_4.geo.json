@@ -1,0 +1,49 @@
+{
+    "format_version": "1.21.0",
+    "minecraft:geometry": [
+        {
+            "description": {
+                "identifier": "geometry.braziliandelight_heavy_pot_level_4",
+                "texture_width": 16,
+                "texture_height": 16
+            },
+            "bones": [
+                {
+                    "name": "inside",
+                    "pivot": [
+                        8,
+                        0,
+                        -8
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -4,
+                                2,
+                                -4
+                            ],
+                            "size": [
+                                8,
+                                0,
+                                8
+                            ],
+                            "uv": {
+                                "up": {
+                                    "uv": [
+                                        16,
+                                        16
+                                    ],
+                                    "uv_size": [
+                                        -8,
+                                        -8
+                                    ],
+                                    "material_instance": "cooking_pot_inside"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

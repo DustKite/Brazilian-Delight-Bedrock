@@ -1,0 +1,27 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:bowl"
+  },
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "deltaboxlib:raw_fishes/cod"
+    },
+    {
+      "item": "braziliandelight:cassava_flour"
+    },
+    {
+      "item": "braziliandelight:butter"
+    },
+    {
+      "item": "braziliandelight:acai_berries"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "braziliandelight:fried_fish_with_acai"
+  }
+}

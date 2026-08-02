@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "braziliandelight:cooked_carioca_beans"
+    },
+    {
+      "item": "braziliandelight:cooked_black_beans"
+    },
+    {
+      "tag": "deltaboxlib:fried_egg"
+    },
+    {
+      "tag": "deltaboxlib:fried_egg"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "braziliandelight:brazilian_dinner"
+  }
+}

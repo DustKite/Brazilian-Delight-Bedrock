@@ -1,0 +1,33 @@
+{
+  "parent": "braziliandelight:acai_berry_item",
+  "criteria": {
+    "has_item.braziliandelight.acai_cream": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:acai_cream"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.braziliandelight.acai_cream_craft.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "braziliandelight:acai_cream"
+    },
+    "title": {
+      "translate": "advancements.braziliandelight.acai_cream_craft.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_item.braziliandelight.acai_cream"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,33 @@
+{
+  "parent": "braziliandelight:cassava_crop",
+  "criteria": {
+    "has_item.braziliandelight.coxinha": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:coxinha"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.braziliandelight.coxinha_craft.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "braziliandelight:coxinha"
+    },
+    "title": {
+      "translate": "advancements.braziliandelight.coxinha_craft.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_item.braziliandelight.coxinha"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

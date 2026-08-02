@@ -1,0 +1,17 @@
+{
+  "values": [
+    {
+      "id": "#c:rice",
+      "required": false
+    },
+    {
+      "id": "#forge:rice",
+      "required": false
+    },
+    {
+      "id": "#neoforge:rice",
+      "required": false
+    },
+    "farmersdelight:rice"
+  ]
+}

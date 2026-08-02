@@ -1,0 +1,33 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "braziliandelight:sweet_love_apple"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:sweet_love_apple",
+      "count": 1
+    },
+    "pattern": [
+      "SC",
+      "TA"
+    ],
+    "key": {
+      "S": {
+        "item": "minecraft:sugar"
+      },
+      "C": {
+        "item": "braziliandelight:condensed_milk"
+      },
+      "T": {
+        "item": "minecraft:stick"
+      },
+      "A": {
+        "item": "minecraft:apple"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "parent": "braziliandelight:root",
+  "criteria": {
+    "has_item.braziliandelight.salt_bucket": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:salt_bucket"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.braziliandelight.salt_bucket_craft.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "braziliandelight:salt_bucket"
+    },
+    "title": {
+      "translate": "advancements.braziliandelight.salt_bucket_craft.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_item.braziliandelight.salt_bucket"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

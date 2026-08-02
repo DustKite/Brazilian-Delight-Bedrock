@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "braziliandelight:coffee_berries"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "braziliandelight:coffee_seeds"
+  }
+}

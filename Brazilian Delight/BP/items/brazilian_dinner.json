@@ -1,0 +1,30 @@
+{
+    "format_version": "1.26.0",
+    "minecraft:item": {
+        "components": {
+            "minecraft:use_modifiers": {
+                "use_duration": 1.6,
+                "movement_modifier": 0.4
+            },
+            "minecraft:max_stack_size": 16,
+            "minecraft:food": {
+                "nutrition": 10,
+                "saturation_modifier": 1.0,
+                "can_always_eat": false
+            },
+            "minecraft:use_animation": "eat",
+            "minecraft:icon": {
+                "textures": {
+                    "default": "braziliandelight:brazilian_dinner"
+                }
+            }
+        },
+        "description": {
+            "identifier": "braziliandelight:brazilian_dinner",
+            "menu_category": {
+                "category": "equipment",
+                "group": "farmersdelight:itemGroup.name.miscFood"
+            }
+        }
+    }
+}

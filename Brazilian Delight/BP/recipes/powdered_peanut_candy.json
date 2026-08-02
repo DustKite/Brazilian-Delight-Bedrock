@@ -1,0 +1,26 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "braziliandelight:powdered_peanut_candy"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:powdered_peanut_candy",
+      "count": 1
+    },
+    "ingredients": [
+      {
+        "item": "braziliandelight:peanut"
+      },
+      {
+        "tag": "farmersdelight:is_salt"
+      },
+      {
+        "item": "minecraft:sugar"
+      }
+    ]
+  }
+}

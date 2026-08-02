@@ -1,0 +1,7 @@
+{
+  "parent": "braziliandelight:block/chimarrao_base",
+  "textures": {
+    "particle": "braziliandelight:block/chimarrao",
+    "texture": "braziliandelight:block/chimarrao"
+  }
+}

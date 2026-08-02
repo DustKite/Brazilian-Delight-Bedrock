@@ -1,0 +1,20 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "braziliandelight:chicken_pot_pie_slice"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:chicken_pot_pie_slice",
+      "count": 4
+    },
+    "ingredients": [
+      {
+        "item": "braziliandelight:chicken_pot_pie"
+      }
+    ]
+  }
+}

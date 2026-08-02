@@ -1,0 +1,33 @@
+{
+  "parent": "braziliandelight:tropical_seeds",
+  "criteria": {
+    "has_item.braziliandelight.collard_greens": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:collard_greens"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.braziliandelight.collard_greens_crop.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "braziliandelight:collard_greens"
+    },
+    "title": {
+      "translate": "advancements.braziliandelight.collard_greens_crop.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_item.braziliandelight.collard_greens"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

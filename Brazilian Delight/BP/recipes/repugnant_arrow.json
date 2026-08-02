@@ -1,0 +1,31 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "braziliandelight:repugnant_arrow"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:repugnant_arrow",
+      "count": 1
+    },
+    "pattern": [
+      "G",
+      "S",
+      "F"
+    ],
+    "key": {
+      "F": {
+        "item": "minecraft:feather"
+      },
+      "G": {
+        "tag": "farmersdelight:is_garlic"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "braziliandelight:butter"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:butter",
+      "count": 1
+    },
+    "ingredients": [
+      {
+        "tag": "farmersdelight:is_salt"
+      },
+      {
+        "item": "braziliandelight:heavy_cream_bucket"
+      }
+    ]
+  }
+}

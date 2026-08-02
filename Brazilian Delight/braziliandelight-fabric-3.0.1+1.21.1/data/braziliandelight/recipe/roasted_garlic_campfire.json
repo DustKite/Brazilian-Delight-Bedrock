@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 100,
+  "experience": 4.0,
+  "ingredient": {
+    "item": "braziliandelight:garlic_bulb"
+  },
+  "result": {
+    "id": "braziliandelight:roasted_garlic"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "parent": "braziliandelight:tropical_seeds",
+  "criteria": {
+    "has_item.braziliandelight.yerba_mate_bush": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:yerba_mate_bush"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.braziliandelight.yerba_mate_crop.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "braziliandelight:yerba_mate_bush"
+    },
+    "title": {
+      "translate": "advancements.braziliandelight.yerba_mate_crop.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_item.braziliandelight.yerba_mate_bush"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

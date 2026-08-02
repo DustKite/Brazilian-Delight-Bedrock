@@ -1,0 +1,33 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "farmersdelight:cooking_pot"
+  },
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "braziliandelight:white_kernels"
+    },
+    {
+      "item": "braziliandelight:peanut"
+    },
+    {
+      "item": "braziliandelight:coconut_milk"
+    },
+    {
+      "item": "braziliandelight:coconut_slice"
+    },
+    {
+      "item": "braziliandelight:condensed_milk"
+    },
+    {
+      "item": "braziliandelight:cinnamon"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "braziliandelight:canjica_pot"
+  }
+}

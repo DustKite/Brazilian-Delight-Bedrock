@@ -1,0 +1,50 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_ingredients": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:bowl"
+          },
+          {
+            "items": "braziliandelight:beijinho"
+          },
+          {
+            "items": "braziliandelight:beijinho"
+          },
+          {
+            "items": "braziliandelight:beijinho"
+          },
+          {
+            "items": "braziliandelight:beijinho"
+          },
+          {
+            "items": "braziliandelight:beijinho"
+          },
+          {
+            "items": "braziliandelight:beijinho"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "braziliandelight:beijinho_tray"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_ingredients"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "braziliandelight:beijinho_tray"
+    ]
+  }
+}

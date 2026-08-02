@@ -1,0 +1,29 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "braziliandelight:peanut_brittle"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:peanut_brittle",
+      "count": 3
+    },
+    "ingredients": [
+      {
+        "item": "braziliandelight:peanut"
+      },
+      {
+        "item": "braziliandelight:peanut"
+      },
+      {
+        "item": "braziliandelight:milk_caramel"
+      },
+      {
+        "item": "minecraft:sugar"
+      }
+    ]
+  }
+}

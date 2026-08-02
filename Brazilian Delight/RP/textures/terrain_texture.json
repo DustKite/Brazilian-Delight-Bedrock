@@ -1,0 +1,355 @@
+{
+  "texture_data": {
+    "acai_berries_crate_side": {
+      "textures": "textures/blocks/braziliandelight/acai_berries_crate_side"
+    },
+    "acai_berries_crate_top": {
+      "textures": "textures/blocks/braziliandelight/acai_berries_crate_top"
+    },
+    "acai_palm_leaves": {
+      "textures": "textures/blocks/braziliandelight/acai_palm_leaves"
+    },
+    "acai_palm_sapling": {
+      "textures": "textures/blocks/braziliandelight/acai_palm_sapling"
+    },
+    "bag_bottom": {
+      "textures": "textures/blocks/braziliandelight/bag_bottom"
+    },
+    "bag_side": {
+      "textures": "textures/blocks/braziliandelight/bag_side"
+    },
+    "bag_side_tied": {
+      "textures": "textures/blocks/braziliandelight/bag_side_tied"
+    },
+    "bean_pod_crate_side": {
+      "textures": "textures/blocks/braziliandelight/bean_pod_crate_side"
+    },
+    "bean_pod_crate_top": {
+      "textures": "textures/blocks/braziliandelight/bean_pod_crate_top"
+    },
+    "beijinho_tray_parts": {
+      "textures": "textures/blocks/braziliandelight/beijinho_tray_parts"
+    },
+    "black_beans_bag_top": {
+      "textures": "textures/blocks/braziliandelight/black_beans_bag_top"
+    },
+    "brigadeiro_balls_tray_parts": {
+      "textures": "textures/blocks/braziliandelight/brigadeiro_balls_tray_parts"
+    },
+    "budding_acai_palm_leaves": {
+      "textures": "textures/blocks/braziliandelight/budding_acai_palm_leaves"
+    },
+    "budding_coconut_palm_leaves": {
+      "textures": "textures/blocks/braziliandelight/budding_coconut_palm_leaves"
+    },
+    "budding_lemon_leaves": {
+      "textures": "textures/blocks/braziliandelight/budding_lemon_leaves"
+    },
+    "budding_lemon_leaves_stage1": {
+      "textures": "textures/blocks/braziliandelight/budding_lemon_leaves_stage1"
+    },
+    "budding_lemon_leaves_stage2": {
+      "textures": "textures/blocks/braziliandelight/budding_lemon_leaves_stage2"
+    },
+    "budding_lemon_leaves_stage3": {
+      "textures": "textures/blocks/braziliandelight/budding_lemon_leaves_stage3"
+    },
+    "caipirinha": {
+      "textures": "textures/blocks/braziliandelight/caipirinha"
+    },
+    "cajuzinho_tray_parts": {
+      "textures": "textures/blocks/braziliandelight/cajuzinho_tray_parts"
+    },
+    "canjica_pot_inside": {
+      "textures": "textures/blocks/braziliandelight/canjica_pot_inside"
+    },
+    "carioca_beans_bag_top": {
+      "textures": "textures/blocks/braziliandelight/carioca_beans_bag_top"
+    },
+    "carrot_cake_bottom": {
+      "textures": "textures/blocks/braziliandelight/carrot_cake_bottom"
+    },
+    "carrot_cake_inside": {
+      "textures": "textures/blocks/braziliandelight/carrot_cake_inside"
+    },
+    "carrot_cake_side": {
+      "textures": "textures/blocks/braziliandelight/carrot_cake_side"
+    },
+    "carrot_cake_top": {
+      "textures": "textures/blocks/braziliandelight/carrot_cake_top"
+    },
+    "carrot_cake_with_chocolate_bottom": {
+      "textures": "textures/blocks/braziliandelight/carrot_cake_with_chocolate_bottom"
+    },
+    "carrot_cake_with_chocolate_inside": {
+      "textures": "textures/blocks/braziliandelight/carrot_cake_with_chocolate_inside"
+    },
+    "carrot_cake_with_chocolate_side": {
+      "textures": "textures/blocks/braziliandelight/carrot_cake_with_chocolate_side"
+    },
+    "carrot_cake_with_chocolate_top": {
+      "textures": "textures/blocks/braziliandelight/carrot_cake_with_chocolate_top"
+    },
+    "cassava_crate_side": {
+      "textures": "textures/blocks/braziliandelight/cassava_crate_side"
+    },
+    "cassava_crate_top": {
+      "textures": "textures/blocks/braziliandelight/cassava_crate_top"
+    },
+    "chicken_pot_pie_bottom": {
+      "textures": "textures/blocks/braziliandelight/chicken_pot_pie_bottom"
+    },
+    "chicken_pot_pie_inner": {
+      "textures": "textures/blocks/braziliandelight/chicken_pot_pie_inner"
+    },
+    "chicken_pot_pie_side": {
+      "textures": "textures/blocks/braziliandelight/chicken_pot_pie_side"
+    },
+    "chicken_pot_pie_top": {
+      "textures": "textures/blocks/braziliandelight/chicken_pot_pie_top"
+    },
+    "chimarrao": {
+      "textures": "textures/blocks/braziliandelight/chimarrao"
+    },
+    "chocolate_love_apple_tray_parts": {
+      "textures": "textures/blocks/braziliandelight/chocolate_love_apple_tray_parts"
+    },
+    "coconut": {
+      "textures": "textures/blocks/braziliandelight/coconut"
+    },
+    "coconut_crate_side": {
+      "textures": "textures/blocks/braziliandelight/coconut_crate_side"
+    },
+    "coconut_crate_top": {
+      "textures": "textures/blocks/braziliandelight/coconut_crate_top"
+    },
+    "coconut_drink": {
+      "textures": "textures/blocks/braziliandelight/coconut_drink"
+    },
+    "coconut_palm_leaves": {
+      "textures": "textures/blocks/braziliandelight/coconut_palm_leaves"
+    },
+    "coconut_palm_sapling": {
+      "textures": "textures/blocks/braziliandelight/coconut_palm_sapling"
+    },
+    "coffee_beans_bag_top": {
+      "textures": "textures/blocks/braziliandelight/coffee_beans_bag_top"
+    },
+    "coffee_berries_crate_side": {
+      "textures": "textures/blocks/braziliandelight/coffee_berries_crate_side"
+    },
+    "coffee_berries_crate_top": {
+      "textures": "textures/blocks/braziliandelight/coffee_berries_crate_top"
+    },
+    "collard_greens_crate_side": {
+      "textures": "textures/blocks/braziliandelight/collard_greens_crate_side"
+    },
+    "collard_greens_crate_top": {
+      "textures": "textures/blocks/braziliandelight/collard_greens_crate_top"
+    },
+    "cooking_pot_bottom": {
+      "textures": "textures/blocks/braziliandelight/cooking_pot_bottom"
+    },
+    "cooking_pot_hollow": {
+      "textures": "textures/blocks/braziliandelight/cooking_pot_hollow"
+    },
+    "cooking_pot_parts": {
+      "textures": "textures/blocks/braziliandelight/cooking_pot_parts"
+    },
+    "cooking_pot_side": {
+      "textures": "textures/blocks/braziliandelight/cooking_pot_side"
+    },
+    "cooking_pot_top": {
+      "textures": "textures/blocks/braziliandelight/cooking_pot_top"
+    },
+    "corn_crate_side": {
+      "textures": "textures/blocks/braziliandelight/corn_crate_side"
+    },
+    "corn_crate_top": {
+      "textures": "textures/blocks/braziliandelight/corn_crate_top"
+    },
+    "crate_bottom": {
+      "textures": "textures/blocks/braziliandelight/crate_bottom"
+    },
+    "cuzcuz_paulista_bottom": {
+      "textures": "textures/blocks/braziliandelight/cuzcuz_paulista_bottom"
+    },
+    "cuzcuz_paulista_inner": {
+      "textures": "textures/blocks/braziliandelight/cuzcuz_paulista_inner"
+    },
+    "cuzcuz_paulista_side": {
+      "textures": "textures/blocks/braziliandelight/cuzcuz_paulista_side"
+    },
+    "cuzcuz_paulista_top": {
+      "textures": "textures/blocks/braziliandelight/cuzcuz_paulista_top"
+    },
+    "feijoada_pot_inside": {
+      "textures": "textures/blocks/braziliandelight/feijoada_pot_inside"
+    },
+    "fish_moqueca_pot_inside": {
+      "textures": "textures/blocks/braziliandelight/fish_moqueca_pot_inside"
+    },
+    "fried_fish_with_acai": {
+      "textures": "textures/blocks/braziliandelight/fried_fish_with_acai"
+    },
+    "garlic_bulb_crate_side": {
+      "textures": "textures/blocks/braziliandelight/garlic_bulb_crate_side"
+    },
+    "garlic_bulb_crate_top": {
+      "textures": "textures/blocks/braziliandelight/garlic_bulb_crate_top"
+    },
+    "golden_coconut": {
+      "textures": "textures/blocks/braziliandelight/golden_coconut"
+    },
+    "golden_coconut_crate_side": {
+      "textures": "textures/blocks/braziliandelight/golden_coconut_crate_side"
+    },
+    "golden_coconut_crate_top": {
+      "textures": "textures/blocks/braziliandelight/golden_coconut_crate_top"
+    },
+    "green_coconut": {
+      "textures": "textures/blocks/braziliandelight/green_coconut"
+    },
+    "green_coconut_crate_side": {
+      "textures": "textures/blocks/braziliandelight/green_coconut_crate_side"
+    },
+    "green_coconut_crate_top": {
+      "textures": "textures/blocks/braziliandelight/green_coconut_crate_top"
+    },
+    "green_soup_pot_inside": {
+      "textures": "textures/blocks/braziliandelight/green_soup_pot_inside"
+    },
+    "guarana_fruit_crate_side": {
+      "textures": "textures/blocks/braziliandelight/guarana_fruit_crate_side"
+    },
+    "guarana_fruit_crate_top": {
+      "textures": "textures/blocks/braziliandelight/guarana_fruit_crate_top"
+    },
+    "heavy_cream_still": {
+      "textures": "textures/blocks/braziliandelight/heavy_cream_still"
+    },
+    "lemon_crate_side": {
+      "textures": "textures/blocks/braziliandelight/lemon_crate_side"
+    },
+    "lemon_crate_top": {
+      "textures": "textures/blocks/braziliandelight/lemon_crate_top"
+    },
+    "lemon_leaves": {
+      "textures": "textures/blocks/braziliandelight/lemon_leaves"
+    },
+    "lemon_sapling": {
+      "textures": "textures/blocks/braziliandelight/lemon_sapling"
+    },
+    "milk_still": {
+      "textures": "textures/blocks/braziliandelight/milk_still"
+    },
+    "minas_cheese_bottom": {
+      "textures": "textures/blocks/braziliandelight/minas_cheese_bottom"
+    },
+    "minas_cheese_inner": {
+      "textures": "textures/blocks/braziliandelight/minas_cheese_inner"
+    },
+    "minas_cheese_side": {
+      "textures": "textures/blocks/braziliandelight/minas_cheese_side"
+    },
+    "minas_cheese_still": {
+      "textures": "textures/blocks/braziliandelight/minas_cheese_still"
+    },
+    "minas_cheese_top": {
+      "textures": "textures/blocks/braziliandelight/minas_cheese_top"
+    },
+    "peanut_bag_top": {
+      "textures": "textures/blocks/braziliandelight/peanut_bag_top"
+    },
+    "pudding_bottom": {
+      "textures": "textures/blocks/braziliandelight/pudding_bottom"
+    },
+    "pudding_inner": {
+      "textures": "textures/blocks/braziliandelight/pudding_inner"
+    },
+    "pudding_side": {
+      "textures": "textures/blocks/braziliandelight/pudding_side"
+    },
+    "pudding_top": {
+      "textures": "textures/blocks/braziliandelight/pudding_top"
+    },
+    "quindim": {
+      "textures": "textures/blocks/braziliandelight/quindim"
+    },
+    "rope_top": {
+      "textures": "textures/blocks/braziliandelight/rope_top"
+    },
+    "salpicao_bottom": {
+      "textures": "textures/blocks/braziliandelight/salpicao_bottom"
+    },
+    "salpicao_inner": {
+      "textures": "textures/blocks/braziliandelight/salpicao_inner"
+    },
+    "salpicao_side": {
+      "textures": "textures/blocks/braziliandelight/salpicao_side"
+    },
+    "salpicao_top": {
+      "textures": "textures/blocks/braziliandelight/salpicao_top"
+    },
+    "small_tray": {
+      "textures": "textures/blocks/braziliandelight/small_tray"
+    },
+    "sparse_dry_grass": {
+      "textures": "textures/blocks/braziliandelight/sparse_dry_grass"
+    },
+    "sparse_dry_grass_bottom": {
+      "textures": "textures/blocks/braziliandelight/sparse_dry_grass_bottom"
+    },
+    "sparse_dry_grass_top": {
+      "textures": "textures/blocks/braziliandelight/sparse_dry_grass_top"
+    },
+    "stroganoff_pot_inside": {
+      "textures": "textures/blocks/braziliandelight/stroganoff_pot_inside"
+    },
+    "sweet_love_apple_tray_parts": {
+      "textures": "textures/blocks/braziliandelight/sweet_love_apple_tray_parts"
+    },
+    "tray_bottom": {
+      "textures": "textures/blocks/braziliandelight/tray_bottom"
+    },
+    "tray_top": {
+      "textures": "textures/blocks/braziliandelight/tray_top"
+    },
+    "wild_beans": {
+      "textures": "textures/blocks/braziliandelight/wild_beans"
+    },
+    "wild_bean_vine": {
+      "textures": "textures/blocks/braziliandelight/wild_bean_vine"
+    },
+    "wild_cassava": {
+      "textures": "textures/blocks/braziliandelight/wild_cassava"
+    },
+    "wild_coffee_bush": {
+      "textures": "textures/blocks/braziliandelight/wild_coffee_bush"
+    },
+    "wild_collard_greens": {
+      "textures": "textures/blocks/braziliandelight/wild_collard_greens"
+    },
+    "wild_corn_bottom": {
+      "textures": "textures/blocks/braziliandelight/wild_corn_bottom"
+    },
+    "wild_corn_top": {
+      "textures": "textures/blocks/braziliandelight/wild_corn_top"
+    },
+    "wild_garlic": {
+      "textures": "textures/blocks/braziliandelight/wild_garlic"
+    },
+    "wild_guarana_bottom": {
+      "textures": "textures/blocks/braziliandelight/wild_guarana_bottom"
+    },
+    "wild_guarana_top": {
+      "textures": "textures/blocks/braziliandelight/wild_guarana_top"
+    },
+    "wild_peanuts": {
+      "textures": "textures/blocks/braziliandelight/wild_peanuts"
+    },
+    "yerba_mate_bush": {
+      "textures": "textures/blocks/braziliandelight/yerba_mate_bush"
+    }
+  }
+}

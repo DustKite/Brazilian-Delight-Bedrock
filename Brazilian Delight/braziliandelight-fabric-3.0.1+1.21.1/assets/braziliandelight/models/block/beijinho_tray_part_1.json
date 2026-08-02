@@ -1,0 +1,9 @@
+{
+  "parent": "braziliandelight:block/balls_tray_part_1",
+  "textures": {
+    "particle": "braziliandelight:block/beijinho_tray_parts",
+    "parts": "braziliandelight:block/beijinho_tray_parts",
+    "tray_bottom": "braziliandelight:block/tray_bottom",
+    "tray_top": "braziliandelight:block/tray_top"
+  }
+}

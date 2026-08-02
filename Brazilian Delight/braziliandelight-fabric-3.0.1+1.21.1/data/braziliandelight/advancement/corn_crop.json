@@ -1,0 +1,33 @@
+{
+  "parent": "braziliandelight:tropical_seeds",
+  "criteria": {
+    "has_item.braziliandelight.corn": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:corn"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.braziliandelight.corn_crop.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "braziliandelight:corn"
+    },
+    "title": {
+      "translate": "advancements.braziliandelight.corn_crop.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_item.braziliandelight.corn"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

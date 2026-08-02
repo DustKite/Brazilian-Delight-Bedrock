@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "braziliandelight:brigadeiro_ball"
+    },
+    {
+      "item": "braziliandelight:brigadeiro_ball"
+    },
+    {
+      "item": "braziliandelight:brigadeiro_ball"
+    },
+    {
+      "item": "braziliandelight:brigadeiro_ball"
+    },
+    {
+      "item": "braziliandelight:brigadeiro_ball"
+    },
+    {
+      "item": "braziliandelight:brigadeiro_ball"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "braziliandelight:brigadeiro_balls_tray"
+  }
+}

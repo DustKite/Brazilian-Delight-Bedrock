@@ -1,0 +1,15 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "braziliandelight:salt_bucket_furnace_water_bucket"
+    },
+    "tags": [
+      "campfire",
+      "furnace",
+      "smoker"
+    ],
+    "input": "minecraft:water_bucket",
+    "output": "braziliandelight:salt_bucket"
+  }
+}

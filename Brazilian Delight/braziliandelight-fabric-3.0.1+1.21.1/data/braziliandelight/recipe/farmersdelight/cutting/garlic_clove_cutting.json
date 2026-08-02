@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "braziliandelight:garlic_bulb"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 2,
+        "id": "braziliandelight:garlic_clove"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "farmersdelight:tools/knives"
+  }
+}

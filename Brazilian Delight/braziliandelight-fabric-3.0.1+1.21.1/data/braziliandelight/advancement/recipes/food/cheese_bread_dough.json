@@ -1,0 +1,76 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_deltaboxlib_cheese": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#deltaboxlib:cheese"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_deltaboxlib_eggs": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#deltaboxlib:eggs"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_deltaboxlib_milk": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#deltaboxlib:milk"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_deltaboxlib_salt": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#deltaboxlib:salt"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_ingredients": {
+      "conditions": {
+        "items": [
+          {
+            "items": "braziliandelight:cassava_flour"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "braziliandelight:cheese_bread_dough"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_ingredients",
+      "has_deltaboxlib_cheese",
+      "has_deltaboxlib_milk",
+      "has_deltaboxlib_eggs",
+      "has_deltaboxlib_salt"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "braziliandelight:cheese_bread_dough"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredient": {
+    "item": "braziliandelight:coffee_berries"
+  },
+  "result": {
+    "id": "braziliandelight:coffee_beans"
+  }
+}

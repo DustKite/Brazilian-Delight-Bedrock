@@ -1,0 +1,7 @@
+{
+  "parent": "braziliandelight:block/coconut_drink_base",
+  "textures": {
+    "particle": "braziliandelight:block/coconut_drink",
+    "texture": "braziliandelight:block/coconut_drink"
+  }
+}
