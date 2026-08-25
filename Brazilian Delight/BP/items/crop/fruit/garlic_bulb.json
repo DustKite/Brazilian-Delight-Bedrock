@@ -30,8 +30,8 @@
         "description": {
             "identifier": "braziliandelight:garlic_bulb",
             "menu_category": {
-                "category": "equipment",
-                "group": "farmersdelight:itemGroup.name.miscFood"
+                "category": "nature",
+                "group": "farmersdelight:itemGroup.name.crop"
             }
         }
     }

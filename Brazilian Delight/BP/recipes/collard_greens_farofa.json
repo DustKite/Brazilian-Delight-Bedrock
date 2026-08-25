@@ -13,7 +13,7 @@
     },
     "ingredients": [
       {
-        "item": "braziliandelight:collard_greens"
+        "tag": "farmersdelight:is_collard_greens"
       },
       {
         "item": "braziliandelight:cassava_flour"

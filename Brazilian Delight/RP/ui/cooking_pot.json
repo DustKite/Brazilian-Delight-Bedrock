@@ -11,13 +11,25 @@
         "reversible": true,
         "easing": "linear"
     },
-    "4_fps": {
+    "7_fps": {
         "anim_type": "flip_book",
         "initial_uv": [
             0,
             0
         ],
-        "frame_count": 4,
+        "frame_count": 7,
+        "frame_step": 16,
+        "fps": 1,
+        "reversible": true,
+        "easing": "linear"
+    },
+    "2_fps": {
+        "anim_type": "flip_book",
+        "initial_uv": [
+            0,
+            0
+        ],
+        "frame_count": 2,
         "frame_step": 16,
         "fps": 1,
         "reversible": true,
@@ -26,7 +38,7 @@
     "braziliandelight_is_milk_animation": {
         "type": "image",
         "texture": "textures/gui/braziliandelight_is_milk",
-        "uv": "@cooking_pot.3_fps",
+        "uv": "@3_fps",
         "uv_size": [
             16,
             16
@@ -36,7 +48,17 @@
     "stroganoff_ingredients_animation": {
         "type": "image",
         "texture": "textures/gui/stroganoff_ingredients",
-        "uv": "@cooking_pot.4_fps",
+        "uv": "@7_fps",
+        "uv_size": [
+            16,
+            16
+        ],
+        "disable_anim_fast_forward": true
+    },
+    "is_cooked_chicken": {
+        "type": "image",
+        "texture": "textures/gui/is_cooked_chicken",
+        "uv": "@2_fps",
         "uv_size": [
             16,
             16
@@ -51,7 +73,7 @@
         ],
         "controls": [
             {
-                "acai_cream_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "acai_cream@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -63,10 +85,10 @@
                     ],
                     "controls": [
                         {
-                            "acai_cream_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_acai_berries": {
+                                        "cell0": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -80,7 +102,7 @@
                                         }
                                     },
                                     {
-                                        "cell1_acai_berries": {
+                                        "cell1": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -94,7 +116,7 @@
                                         }
                                     },
                                     {
-                                        "cell2_condensed_milk": {
+                                        "cell2": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -108,7 +130,7 @@
                                         }
                                     },
                                     {
-                                        "cell3_guarana_powder": {
+                                        "cell3": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -122,7 +144,7 @@
                                         }
                                     },
                                     {
-                                        "acai_cream_container": {
+                                        "container": {
                                             "type": "image",
                                             "offset": [
                                                 6,
@@ -136,7 +158,7 @@
                                         }
                                     },
                                     {
-                                        "acai_cream_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -156,7 +178,7 @@
                 }
             },
             {
-                "acai_tea_with_guarana_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "acai_tea_with_guarana@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -168,10 +190,10 @@
                     ],
                     "controls": [
                         {
-                            "acai_tea_with_guarana_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_acai_berries": {
+                                        "cell0": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -185,7 +207,7 @@
                                         }
                                     },
                                     {
-                                        "cell1_guarana_powder": {
+                                        "cell1": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -199,7 +221,7 @@
                                         }
                                     },
                                     {
-                                        "cell2_water_bucket": {
+                                        "cell2": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -209,11 +231,11 @@
                                                 7.5,
                                                 7.5
                                             ],
-                                            "texture": "textures/items/water_bucket"
+                                            "texture": "textures/items/bucket_water"
                                         }
                                     },
                                     {
-                                        "cell3_sugar": {
+                                        "cell3": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -227,7 +249,7 @@
                                         }
                                     },
                                     {
-                                        "acai_tea_container": {
+                                        "container": {
                                             "type": "image",
                                             "offset": [
                                                 6,
@@ -237,11 +259,11 @@
                                                 7.5,
                                                 7.5
                                             ],
-                                            "texture": "textures/items/glass_bottle"
+                                            "texture": "textures/items/potion_bottle_empty"
                                         }
                                     },
                                     {
-                                        "acai_tea_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -255,7 +277,7 @@
                                         }
                                     },
                                     {
-                                        "acai_tea_count": {
+                                        "count": {
                                             "type": "label",
                                             "text": "2",
                                             "font_scale_factor": 0.5,
@@ -285,7 +307,7 @@
         ],
         "controls": [
             {
-                "angu_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "angu@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -297,10 +319,10 @@
                     ],
                     "controls": [
                         {
-                            "angu_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_water_bucket": {
+                                        "cell0": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -310,11 +332,11 @@
                                                 7.5,
                                                 7.5
                                             ],
-                                            "texture": "textures/items/water_bucket"
+                                            "texture": "textures/items/bucket_water"
                                         }
                                     },
                                     {
-                                        "cell1_corn_flour": {
+                                        "cell1": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -328,7 +350,7 @@
                                         }
                                     },
                                     {
-                                        "cell2_corn_flour": {
+                                        "cell2": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -342,7 +364,7 @@
                                         }
                                     },
                                     {
-                                        "cell3_salt": {
+                                        "cell3": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -356,7 +378,7 @@
                                         }
                                     },
                                     {
-                                        "angu_container": {
+                                        "container": {
                                             "type": "image",
                                             "offset": [
                                                 6,
@@ -370,7 +392,7 @@
                                         }
                                     },
                                     {
-                                        "angu_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -384,7 +406,7 @@
                                         }
                                     },
                                     {
-                                        "angu_count": {
+                                        "count": {
                                             "type": "label",
                                             "text": "2",
                                             "font_scale_factor": 0.5,
@@ -405,7 +427,7 @@
                 }
             },
             {
-                "brigadeiro_cream_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "brigadeiro_cream@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -417,10 +439,10 @@
                     ],
                     "controls": [
                         {
-                            "brigadeiro_cream_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_cocoa": {
+                                        "cell0": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -430,11 +452,11 @@
                                                 7.5,
                                                 7.5
                                             ],
-                                            "texture": "textures/items/cocoa_beans"
+                                            "texture": "textures/items/dye_powder_brown"
                                         }
                                     },
                                     {
-                                        "cell1_cocoa": {
+                                        "cell1": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -444,11 +466,11 @@
                                                 7.5,
                                                 7.5
                                             ],
-                                            "texture": "textures/items/cocoa_beans"
+                                            "texture": "textures/items/dye_powder_brown"
                                         }
                                     },
                                     {
-                                        "cell2_condensed_milk": {
+                                        "cell2": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -462,7 +484,7 @@
                                         }
                                     },
                                     {
-                                        "cell3_butter": {
+                                        "cell3": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -476,7 +498,7 @@
                                         }
                                     },
                                     {
-                                        "brigadeiro_cream_container": {
+                                        "container": {
                                             "type": "image",
                                             "offset": [
                                                 6,
@@ -490,7 +512,7 @@
                                         }
                                     },
                                     {
-                                        "brigadeiro_cream_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -519,7 +541,7 @@
         ],
         "controls": [
             {
-                "buttered_corn_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "buttered_corn@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -531,10 +553,10 @@
                     ],
                     "controls": [
                         {
-                            "buttered_corn_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_corn": {
+                                        "cell0": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -548,7 +570,7 @@
                                         }
                                     },
                                     {
-                                        "cell1_butter": {
+                                        "cell1": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -562,7 +584,7 @@
                                         }
                                     },
                                     {
-                                        "buttered_corn_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -582,7 +604,7 @@
                 }
             },
             {
-                "canjica_pot_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "canjica_pot@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -594,10 +616,10 @@
                     ],
                     "controls": [
                         {
-                            "canjica_pot_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_kernels": {
+                                        "cell0": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -611,7 +633,7 @@
                                         }
                                     },
                                     {
-                                        "cell1_peanut": {
+                                        "cell1": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -625,7 +647,7 @@
                                         }
                                     },
                                     {
-                                        "cell2_coconut_milk": {
+                                        "cell2": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -639,7 +661,7 @@
                                         }
                                     },
                                     {
-                                        "cell3_coconut_slice": {
+                                        "cell3": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -653,7 +675,7 @@
                                         }
                                     },
                                     {
-                                        "cell4_condensed_milk": {
+                                        "cell4": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -667,7 +689,7 @@
                                         }
                                     },
                                     {
-                                        "cell5_cinnamon": {
+                                        "cell5": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -681,7 +703,7 @@
                                         }
                                     },
                                     {
-                                        "canjica_pot_container": {
+                                        "container": {
                                             "type": "image",
                                             "offset": [
                                                 6,
@@ -695,7 +717,7 @@
                                         }
                                     },
                                     {
-                                        "canjica_pot_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -724,7 +746,7 @@
         ],
         "controls": [
             {
-                "coconut_cream_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "coconut_cream@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -736,10 +758,10 @@
                     ],
                     "controls": [
                         {
-                            "coconut_cream_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_coconut_slice": {
+                                        "cell0": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -753,7 +775,7 @@
                                         }
                                     },
                                     {
-                                        "cell1_coconut_slice": {
+                                        "cell1": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -767,7 +789,7 @@
                                         }
                                     },
                                     {
-                                        "cell2_coconut_milk": {
+                                        "cell2": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -781,7 +803,7 @@
                                         }
                                     },
                                     {
-                                        "cell3_condensed_milk": {
+                                        "cell3": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -795,7 +817,7 @@
                                         }
                                     },
                                     {
-                                        "coconut_cream_container": {
+                                        "container": {
                                             "type": "image",
                                             "offset": [
                                                 6,
@@ -809,7 +831,7 @@
                                         }
                                     },
                                     {
-                                        "coconut_cream_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -829,7 +851,7 @@
                 }
             },
             {
-                "condensed_milk_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "condensed_milk@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -841,10 +863,10 @@
                     ],
                     "controls": [
                         {
-                            "condensed_milk_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_milk_animation@cooking_pot.braziliandelight_is_milk_animation": {
+                                        "cell0@cooking_pot.braziliandelight_is_milk_animation": {
                                             "offset": [
                                                 -23,
                                                 -7
@@ -856,7 +878,7 @@
                                         }
                                     },
                                     {
-                                        "cell1_sugar": {
+                                        "cell1": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -870,21 +892,7 @@
                                         }
                                     },
                                     {
-                                        "condensed_milk_container": {
-                                            "type": "image",
-                                            "offset": [
-                                                6,
-                                                10.875
-                                            ],
-                                            "size": [
-                                                7.5,
-                                                7.5
-                                            ],
-                                            "texture": "textures/items/glass_bottle"
-                                        }
-                                    },
-                                    {
-                                        "condensed_milk_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -913,7 +921,7 @@
         ],
         "controls": [
             {
-                "cooked_black_beans_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "cooked_black_beans@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -925,10 +933,10 @@
                     ],
                     "controls": [
                         {
-                            "cooked_black_beans_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_black_beans": {
+                                        "cell0": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -942,7 +950,7 @@
                                         }
                                     },
                                     {
-                                        "cell1_garlic_bulb": {
+                                        "cell1": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -956,7 +964,7 @@
                                         }
                                     },
                                     {
-                                        "black_beans_container": {
+                                        "container": {
                                             "type": "image",
                                             "offset": [
                                                 6,
@@ -970,7 +978,7 @@
                                         }
                                     },
                                     {
-                                        "black_beans_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -990,7 +998,7 @@
                 }
             },
             {
-                "cooked_carioca_beans_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "cooked_carioca_beans@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -1002,10 +1010,10 @@
                     ],
                     "controls": [
                         {
-                            "cooked_carioca_beans_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_carioca_beans": {
+                                        "cell0": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -1019,7 +1027,7 @@
                                         }
                                     },
                                     {
-                                        "cell1_garlic_bulb": {
+                                        "cell1": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -1033,7 +1041,7 @@
                                         }
                                     },
                                     {
-                                        "carioca_beans_container": {
+                                        "container": {
                                             "type": "image",
                                             "offset": [
                                                 6,
@@ -1047,7 +1055,7 @@
                                         }
                                     },
                                     {
-                                        "carioca_beans_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -1076,7 +1084,7 @@
         ],
         "controls": [
             {
-                "corn_meal_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "corn_meal@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -1088,10 +1096,10 @@
                     ],
                     "controls": [
                         {
-                            "corn_meal_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_corn_flour": {
+                                        "cell0": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -1105,7 +1113,7 @@
                                         }
                                     },
                                     {
-                                        "cell1_corn_flour": {
+                                        "cell1": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -1119,7 +1127,7 @@
                                         }
                                     },
                                     {
-                                        "cell2_salt": {
+                                        "cell2": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -1133,7 +1141,7 @@
                                         }
                                     },
                                     {
-                                        "cell3_cheese_slice": {
+                                        "cell3": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -1147,7 +1155,7 @@
                                         }
                                     },
                                     {
-                                        "corn_meal_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -1167,7 +1175,7 @@
                 }
             },
             {
-                "corn_porridge_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "corn_porridge@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -1179,10 +1187,10 @@
                     ],
                     "controls": [
                         {
-                            "corn_porridge_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_corn_flour": {
+                                        "cell0": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -1196,7 +1204,7 @@
                                         }
                                     },
                                     {
-                                        "cell1_corn_flour": {
+                                        "cell1": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -1210,7 +1218,7 @@
                                         }
                                     },
                                     {
-                                        "cell2_milk_animation@cooking_pot.braziliandelight_is_milk_animation": {
+                                        "cell2@cooking_pot.braziliandelight_is_milk_animation": {
                                             "offset": [
                                                 -6.25,
                                                 -7
@@ -1222,7 +1230,7 @@
                                         }
                                     },
                                     {
-                                        "cell3_butter": {
+                                        "cell3": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -1236,7 +1244,7 @@
                                         }
                                     },
                                     {
-                                        "cell4_cinnamon": {
+                                        "cell4": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -1250,7 +1258,7 @@
                                         }
                                     },
                                     {
-                                        "corn_porridge_container": {
+                                        "container": {
                                             "type": "image",
                                             "offset": [
                                                 6,
@@ -1264,7 +1272,7 @@
                                         }
                                     },
                                     {
-                                        "corn_porridge_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -1293,7 +1301,7 @@
         ],
         "controls": [
             {
-                "couscous_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "couscous@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -1305,10 +1313,10 @@
                     ],
                     "controls": [
                         {
-                            "couscous_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_corn_flour": {
+                                        "cell0": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -1322,7 +1330,7 @@
                                         }
                                     },
                                     {
-                                        "cell1_corn_flour": {
+                                        "cell1": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -1336,7 +1344,7 @@
                                         }
                                     },
                                     {
-                                        "cell2_butter": {
+                                        "cell2": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -1350,7 +1358,7 @@
                                         }
                                     },
                                     {
-                                        "couscous_container": {
+                                        "container": {
                                             "type": "image",
                                             "offset": [
                                                 6,
@@ -1364,7 +1372,7 @@
                                         }
                                     },
                                     {
-                                        "couscous_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -1384,7 +1392,7 @@
                 }
             },
             {
-                "feijoada_pot_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "feijoada_pot@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -1396,10 +1404,10 @@
                     ],
                     "controls": [
                         {
-                            "feijoada_pot_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_black_beans": {
+                                        "cell0": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -1413,7 +1421,7 @@
                                         }
                                     },
                                     {
-                                        "cell1_garlic_clove": {
+                                        "cell1": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -1427,7 +1435,7 @@
                                         }
                                     },
                                     {
-                                        "cell2_garlic_bulb": {
+                                        "cell2": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -1441,7 +1449,7 @@
                                         }
                                     },
                                     {
-                                        "cell3_collard_greens": {
+                                        "cell3": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -1455,7 +1463,7 @@
                                         }
                                     },
                                     {
-                                        "cell4_bacon": {
+                                        "cell4": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -1469,7 +1477,7 @@
                                         }
                                     },
                                     {
-                                        "cell5_bacon": {
+                                        "cell5": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -1483,7 +1491,7 @@
                                         }
                                     },
                                     {
-                                        "feijoada_pot_container": {
+                                        "container": {
                                             "type": "image",
                                             "offset": [
                                                 6,
@@ -1497,7 +1505,7 @@
                                         }
                                     },
                                     {
-                                        "feijoada_pot_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -1526,7 +1534,7 @@
         ],
         "controls": [
             {
-                "fish_moqueca_pot_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "fish_moqueca_pot@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -1538,10 +1546,10 @@
                     ],
                     "controls": [
                         {
-                            "fish_moqueca_pot_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_fish_animation@cooking_pot.is_raw_fish": {
+                                        "cell0@cooking_pot.is_raw_cod": {
                                             "offset": [
                                                 -23,
                                                 -7
@@ -1553,7 +1561,7 @@
                                         }
                                     },
                                     {
-                                        "cell1_onion": {
+                                        "cell1": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -1567,7 +1575,7 @@
                                         }
                                     },
                                     {
-                                        "cell2_tomato": {
+                                        "cell2": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -1581,7 +1589,7 @@
                                         }
                                     },
                                     {
-                                        "cell3_heavy_cream": {
+                                        "cell3": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -1595,7 +1603,7 @@
                                         }
                                     },
                                     {
-                                        "cell4_lemon": {
+                                        "cell4": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -1609,7 +1617,7 @@
                                         }
                                     },
                                     {
-                                        "cell5_coconut_milk": {
+                                        "cell5": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -1623,7 +1631,7 @@
                                         }
                                     },
                                     {
-                                        "fish_moqueca_pot_container": {
+                                        "container": {
                                             "type": "image",
                                             "offset": [
                                                 6,
@@ -1637,7 +1645,7 @@
                                         }
                                     },
                                     {
-                                        "fish_moqueca_pot_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -1657,7 +1665,7 @@
                 }
             },
             {
-                "fried_cassava_with_butter_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "fried_cassava_with_butter@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -1669,10 +1677,10 @@
                     ],
                     "controls": [
                         {
-                            "fried_cassava_with_butter_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_cassava_root": {
+                                        "cell0": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -1686,7 +1694,7 @@
                                         }
                                     },
                                     {
-                                        "cell1_butter": {
+                                        "cell1": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -1700,7 +1708,7 @@
                                         }
                                     },
                                     {
-                                        "fried_cassava_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -1729,7 +1737,7 @@
         ],
         "controls": [
             {
-                "fried_fish_with_acai_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "fried_fish_with_acai@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -1741,10 +1749,10 @@
                     ],
                     "controls": [
                         {
-                            "fried_fish_with_acai_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_fish_animation@cooking_pot.is_raw_fish": {
+                                        "cell0@cooking_pot.is_raw_cod": {
                                             "offset": [
                                                 -23,
                                                 -7
@@ -1756,7 +1764,7 @@
                                         }
                                     },
                                     {
-                                        "cell1_cassava_flour": {
+                                        "cell1": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -1770,7 +1778,7 @@
                                         }
                                     },
                                     {
-                                        "cell2_butter": {
+                                        "cell2": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -1784,7 +1792,7 @@
                                         }
                                     },
                                     {
-                                        "cell3_acai_berries": {
+                                        "cell3": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -1798,7 +1806,7 @@
                                         }
                                     },
                                     {
-                                        "fried_fish_container": {
+                                        "container": {
                                             "type": "image",
                                             "offset": [
                                                 6,
@@ -1812,7 +1820,7 @@
                                         }
                                     },
                                     {
-                                        "fried_fish_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -1832,7 +1840,7 @@
                 }
             },
             {
-                "green_soup_pot_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "green_soup_pot@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -1844,10 +1852,10 @@
                     ],
                     "controls": [
                         {
-                            "green_soup_pot_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_bean_pod": {
+                                        "cell0": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -1861,7 +1869,7 @@
                                         }
                                     },
                                     {
-                                        "cell1_pork_animation@cooking_pot.is_pork": {
+                                        "cell1@cooking_pot.is_raw_porkchop": {
                                             "offset": [
                                                 -14.625,
                                                 -7
@@ -1873,7 +1881,7 @@
                                         }
                                     },
                                     {
-                                        "cell2_garlic_bulb": {
+                                        "cell2": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -1887,7 +1895,7 @@
                                         }
                                     },
                                     {
-                                        "green_soup_pot_container": {
+                                        "container": {
                                             "type": "image",
                                             "offset": [
                                                 6,
@@ -1901,7 +1909,7 @@
                                         }
                                     },
                                     {
-                                        "green_soup_pot_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -1930,7 +1938,7 @@
         ],
         "controls": [
             {
-                "milk_caramel_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "milk_caramel@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -1942,10 +1950,10 @@
                     ],
                     "controls": [
                         {
-                            "milk_caramel_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_condensed_milk": {
+                                        "cell0": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -1959,7 +1967,7 @@
                                         }
                                     },
                                     {
-                                        "cell1_sugar": {
+                                        "cell1": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -1973,7 +1981,7 @@
                                         }
                                     },
                                     {
-                                        "cell2_sugar": {
+                                        "cell2": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -1987,7 +1995,7 @@
                                         }
                                     },
                                     {
-                                        "milk_caramel_container": {
+                                        "container": {
                                             "type": "image",
                                             "offset": [
                                                 6,
@@ -2001,7 +2009,7 @@
                                         }
                                     },
                                     {
-                                        "milk_caramel_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -2021,7 +2029,7 @@
                 }
             },
             {
-                "pudding_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "pudding@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -2033,10 +2041,10 @@
                     ],
                     "controls": [
                         {
-                            "pudding_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_condensed_milk": {
+                                        "cell0": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -2050,7 +2058,7 @@
                                         }
                                     },
                                     {
-                                        "cell1_condensed_milk": {
+                                        "cell1": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -2064,7 +2072,7 @@
                                         }
                                     },
                                     {
-                                        "cell2_heavy_cream": {
+                                        "cell2": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -2078,7 +2086,7 @@
                                         }
                                     },
                                     {
-                                        "cell3_heavy_cream": {
+                                        "cell3": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -2092,7 +2100,7 @@
                                         }
                                     },
                                     {
-                                        "cell4_sugar": {
+                                        "cell4": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -2106,7 +2114,7 @@
                                         }
                                     },
                                     {
-                                        "cell5_sugar": {
+                                        "cell5": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -2120,7 +2128,7 @@
                                         }
                                     },
                                     {
-                                        "pudding_container": {
+                                        "container": {
                                             "type": "image",
                                             "offset": [
                                                 6,
@@ -2134,7 +2142,7 @@
                                         }
                                     },
                                     {
-                                        "pudding_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -2163,7 +2171,7 @@
         ],
         "controls": [
             {
-                "quindim_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "quindim@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -2175,10 +2183,10 @@
                     ],
                     "controls": [
                         {
-                            "quindim_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_egg": {
+                                        "cell0": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -2192,7 +2200,7 @@
                                         }
                                     },
                                     {
-                                        "cell1_coconut_milk": {
+                                        "cell1": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -2206,7 +2214,7 @@
                                         }
                                     },
                                     {
-                                        "cell2_coconut_slice": {
+                                        "cell2": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -2220,7 +2228,7 @@
                                         }
                                     },
                                     {
-                                        "cell3_sugar": {
+                                        "cell3": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -2234,7 +2242,7 @@
                                         }
                                     },
                                     {
-                                        "quindim_container": {
+                                        "container": {
                                             "type": "image",
                                             "offset": [
                                                 6,
@@ -2248,7 +2256,7 @@
                                         }
                                     },
                                     {
-                                        "quindim_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -2268,7 +2276,7 @@
                 }
             },
             {
-                "salpicao_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "salpicao@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -2280,10 +2288,10 @@
                     ],
                     "controls": [
                         {
-                            "salpicao_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_chicken_animation@cooking_pot.is_cooked_chicken": {
+                                        "cell0@cooking_pot.is_cooked_chicken": {
                                             "offset": [
                                                 -23,
                                                 -7
@@ -2295,7 +2303,7 @@
                                         }
                                     },
                                     {
-                                        "cell1_carrot": {
+                                        "cell1": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -2309,7 +2317,7 @@
                                         }
                                     },
                                     {
-                                        "cell2_kernels": {
+                                        "cell2": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -2323,7 +2331,7 @@
                                         }
                                     },
                                     {
-                                        "cell3_bean_pod": {
+                                        "cell3": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -2337,7 +2345,7 @@
                                         }
                                     },
                                     {
-                                        "cell4_apple": {
+                                        "cell4": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -2351,7 +2359,7 @@
                                         }
                                     },
                                     {
-                                        "cell5_heavy_cream": {
+                                        "cell5": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -2365,7 +2373,7 @@
                                         }
                                     },
                                     {
-                                        "salpicao_container": {
+                                        "container": {
                                             "type": "image",
                                             "offset": [
                                                 6,
@@ -2379,7 +2387,7 @@
                                         }
                                     },
                                     {
-                                        "salpicao_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -2408,7 +2416,7 @@
         ],
         "controls": [
             {
-                "stroganoff_pot_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "stroganoff_pot@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -2420,10 +2428,10 @@
                     ],
                     "controls": [
                         {
-                            "stroganoff_pot_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_meat_animation@cooking_pot.stroganoff_ingredients_animation": {
+                                        "cell0@cooking_pot.stroganoff_ingredients_animation": {
                                             "offset": [
                                                 -23,
                                                 -7
@@ -2435,7 +2443,7 @@
                                         }
                                     },
                                     {
-                                        "cell1_garlic_bulb": {
+                                        "cell1": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -2449,7 +2457,7 @@
                                         }
                                     },
                                     {
-                                        "cell2_onion": {
+                                        "cell2": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -2463,7 +2471,7 @@
                                         }
                                     },
                                     {
-                                        "cell3_tomato": {
+                                        "cell3": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -2477,7 +2485,7 @@
                                         }
                                     },
                                     {
-                                        "cell4_heavy_cream": {
+                                        "cell4": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -2491,7 +2499,7 @@
                                         }
                                     },
                                     {
-                                        "cell5_mushroom": {
+                                        "cell5": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -2505,7 +2513,7 @@
                                         }
                                     },
                                     {
-                                        "stroganoff_pot_container": {
+                                        "container": {
                                             "type": "image",
                                             "offset": [
                                                 6,
@@ -2519,7 +2527,7 @@
                                         }
                                     },
                                     {
-                                        "stroganoff_pot_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -2539,7 +2547,7 @@
                 }
             },
             {
-                "sweet_rice_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "sweet_rice@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -2551,10 +2559,10 @@
                     ],
                     "controls": [
                         {
-                            "sweet_rice_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_rice": {
+                                        "cell0": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -2568,7 +2576,7 @@
                                         }
                                     },
                                     {
-                                        "cell1_milk_animation@cooking_pot.braziliandelight_is_milk_animation": {
+                                        "cell1@cooking_pot.braziliandelight_is_milk_animation": {
                                             "offset": [
                                                 -14.625,
                                                 -7
@@ -2580,7 +2588,7 @@
                                         }
                                     },
                                     {
-                                        "cell2_condensed_milk": {
+                                        "cell2": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -2594,7 +2602,7 @@
                                         }
                                     },
                                     {
-                                        "cell3_cinnamon": {
+                                        "cell3": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -2608,7 +2616,7 @@
                                         }
                                     },
                                     {
-                                        "sweet_rice_container": {
+                                        "container": {
                                             "type": "image",
                                             "offset": [
                                                 6,
@@ -2622,7 +2630,7 @@
                                         }
                                     },
                                     {
-                                        "sweet_rice_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -2636,7 +2644,7 @@
                                         }
                                     },
                                     {
-                                        "sweet_rice_count": {
+                                        "count": {
                                             "type": "label",
                                             "text": "2",
                                             "font_scale_factor": 0.5,
@@ -2666,7 +2674,7 @@
         ],
         "controls": [
             {
-                "tropeiro_beans_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "tropeiro_beans@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -2678,10 +2686,10 @@
                     ],
                     "controls": [
                         {
-                            "tropeiro_beans_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_carioca": {
+                                        "cell0": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -2695,7 +2703,7 @@
                                         }
                                     },
                                     {
-                                        "cell1_carioca": {
+                                        "cell1": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -2709,7 +2717,7 @@
                                         }
                                     },
                                     {
-                                        "cell2_flour": {
+                                        "cell2": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -2723,7 +2731,7 @@
                                         }
                                     },
                                     {
-                                        "cell3_bacon": {
+                                        "cell3": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -2737,7 +2745,7 @@
                                         }
                                     },
                                     {
-                                        "cell4_garlic_bulb": {
+                                        "cell4": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -2751,7 +2759,7 @@
                                         }
                                     },
                                     {
-                                        "cell5_collard": {
+                                        "cell5": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -2765,7 +2773,7 @@
                                         }
                                     },
                                     {
-                                        "tropeiro_beans_container": {
+                                        "container": {
                                             "type": "image",
                                             "offset": [
                                                 6,
@@ -2779,7 +2787,7 @@
                                         }
                                     },
                                     {
-                                        "tropeiro_beans_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -2793,7 +2801,7 @@
                                         }
                                     },
                                     {
-                                        "tropeiro_beans_count": {
+                                        "count": {
                                             "type": "label",
                                             "text": "2",
                                             "font_scale_factor": 0.5,
@@ -2814,7 +2822,7 @@
                 }
             },
             {
-                "tucupi_recipe_entry@cooking_pot.cooking_pot_recipe": {
+                "tucupi@cooking_pot.cooking_pot_recipe": {
                     "texture": "textures/gui/recipe/cooking_recipe",
                     "size": [
                         75,
@@ -2826,10 +2834,10 @@
                     ],
                     "controls": [
                         {
-                            "tucupi_recipe_cells@cooking_pot.cooking_pot_recipe_cell": {
+                            "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
                                 "controls": [
                                     {
-                                        "cell0_cassava": {
+                                        "cell0": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -2843,7 +2851,7 @@
                                         }
                                     },
                                     {
-                                        "cell1_cassava": {
+                                        "cell1": {
                                             "type": "image",
                                             "offset": [
                                                 -14.625,
@@ -2857,7 +2865,7 @@
                                         }
                                     },
                                     {
-                                        "cell2_water": {
+                                        "cell2": {
                                             "type": "image",
                                             "offset": [
                                                 -6.25,
@@ -2867,11 +2875,11 @@
                                                 7.5,
                                                 7.5
                                             ],
-                                            "texture": "textures/items/water_bucket"
+                                            "texture": "textures/items/bucket_water"
                                         }
                                     },
                                     {
-                                        "cell3_salt": {
+                                        "cell3": {
                                             "type": "image",
                                             "offset": [
                                                 -23,
@@ -2881,11 +2889,11 @@
                                                 7.5,
                                                 7.5
                                             ],
-                                            "texture": "textures/items/salt"
+                                            "texture": "textures/items/braziliandelight/salt"
                                         }
                                     },
                                     {
-                                        "tucupi_container": {
+                                        "container": {
                                             "type": "image",
                                             "offset": [
                                                 6,
@@ -2895,11 +2903,11 @@
                                                 7.5,
                                                 7.5
                                             ],
-                                            "texture": "textures/items/glass_bottle"
+                                            "texture": "textures/items/potion_bottle_empty"
                                         }
                                     },
                                     {
-                                        "tucupi_result": {
+                                        "result": {
                                             "type": "image",
                                             "offset": [
                                                 21,
@@ -2913,7 +2921,7 @@
                                         }
                                     },
                                     {
-                                        "tucupi_count": {
+                                        "count": {
                                             "type": "label",
                                             "text": "3",
                                             "font_scale_factor": 0.5,
@@ -2934,6 +2942,162 @@
                 }
             }
         ]
+    },
+    "brazilian_delight_grid_0": {
+        "type": "grid",
+        "size": [
+            150,
+            38
+        ],
+        "grid_dimensions": [
+            1,
+            1
+        ],
+        "grid_item_template": "cooking_pot.brazilian_delight_recipe_part_0"
+    },
+    "brazilian_delight_grid_1": {
+        "type": "grid",
+        "size": [
+            150,
+            38
+        ],
+        "grid_dimensions": [
+            1,
+            1
+        ],
+        "grid_item_template": "cooking_pot.brazilian_delight_recipe_part_1"
+    },
+    "brazilian_delight_grid_2": {
+        "type": "grid",
+        "size": [
+            150,
+            38
+        ],
+        "grid_dimensions": [
+            1,
+            1
+        ],
+        "grid_item_template": "cooking_pot.brazilian_delight_recipe_part_2"
+    },
+    "brazilian_delight_grid_3": {
+        "type": "grid",
+        "size": [
+            150,
+            38
+        ],
+        "grid_dimensions": [
+            1,
+            1
+        ],
+        "grid_item_template": "cooking_pot.brazilian_delight_recipe_part_3"
+    },
+    "brazilian_delight_grid_4": {
+        "type": "grid",
+        "size": [
+            150,
+            38
+        ],
+        "grid_dimensions": [
+            1,
+            1
+        ],
+        "grid_item_template": "cooking_pot.brazilian_delight_recipe_part_4"
+    },
+    "brazilian_delight_grid_5": {
+        "type": "grid",
+        "size": [
+            150,
+            38
+        ],
+        "grid_dimensions": [
+            1,
+            1
+        ],
+        "grid_item_template": "cooking_pot.brazilian_delight_recipe_part_5"
+    },
+    "brazilian_delight_grid_6": {
+        "type": "grid",
+        "size": [
+            150,
+            38
+        ],
+        "grid_dimensions": [
+            1,
+            1
+        ],
+        "grid_item_template": "cooking_pot.brazilian_delight_recipe_part_6"
+    },
+    "brazilian_delight_grid_7": {
+        "type": "grid",
+        "size": [
+            150,
+            38
+        ],
+        "grid_dimensions": [
+            1,
+            1
+        ],
+        "grid_item_template": "cooking_pot.brazilian_delight_recipe_part_7"
+    },
+    "brazilian_delight_grid_8": {
+        "type": "grid",
+        "size": [
+            150,
+            38
+        ],
+        "grid_dimensions": [
+            1,
+            1
+        ],
+        "grid_item_template": "cooking_pot.brazilian_delight_recipe_part_8"
+    },
+    "brazilian_delight_grid_9": {
+        "type": "grid",
+        "size": [
+            150,
+            38
+        ],
+        "grid_dimensions": [
+            1,
+            1
+        ],
+        "grid_item_template": "cooking_pot.brazilian_delight_recipe_part_9"
+    },
+    "brazilian_delight_grid_10": {
+        "type": "grid",
+        "size": [
+            150,
+            38
+        ],
+        "grid_dimensions": [
+            1,
+            1
+        ],
+        "grid_item_template": "cooking_pot.brazilian_delight_recipe_part_10"
+    },
+    "brazilian_delight_grid_11": {
+        "type": "grid",
+        "size": [
+            150,
+            38
+        ],
+        "grid_dimensions": [
+            1,
+            1
+        ],
+        "grid_item_template": "cooking_pot.brazilian_delight_recipe_part_11"
+    },
+    "brazilian_delight_grid_12": {
+        "type": "grid",
+        "size": [
+            150,
+            38
+        ],
+        "grid_dimensions": [
+            1,
+            1
+        ],
+        "grid_item_template": "cooking_pot.brazilian_delight_recipe_part_12"
     },
     "recipe_grid_panel": {
         "modifications": [

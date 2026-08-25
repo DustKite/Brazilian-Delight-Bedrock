@@ -5,11 +5,18 @@
             "description": {
                 "identifier": "geometry.braziliandelight_pudding_base_slice_2",
                 "texture_width": 16,
-                "texture_height": 16
+                "texture_height": 16,
+                "visible_bounds_width": 2,
+                "visible_bounds_height": 1.5,
+                "visible_bounds_offset": [
+                    0,
+                    0.25,
+                    0
+                ]
             },
             "bones": [
                 {
-                    "name": "bone",
+                    "name": "plate",
                     "pivot": [
                         8,
                         0,
@@ -18,7 +25,97 @@
                     "cubes": [
                         {
                             "origin": [
-                                -2,
+                                -7,
+                                0,
+                                -7
+                            ],
+                            "size": [
+                                14,
+                                2,
+                                14
+                            ],
+                            "uv": {
+                                "north": {
+                                    "uv": [
+                                        1,
+                                        11
+                                    ],
+                                    "uv_size": [
+                                        14,
+                                        2
+                                    ],
+                                    "material_instance": "tray_bottom"
+                                },
+                                "east": {
+                                    "uv": [
+                                        1,
+                                        11
+                                    ],
+                                    "uv_size": [
+                                        14,
+                                        2
+                                    ],
+                                    "material_instance": "tray_bottom"
+                                },
+                                "south": {
+                                    "uv": [
+                                        1,
+                                        11
+                                    ],
+                                    "uv_size": [
+                                        14,
+                                        2
+                                    ],
+                                    "material_instance": "tray_bottom"
+                                },
+                                "west": {
+                                    "uv": [
+                                        1,
+                                        11
+                                    ],
+                                    "uv_size": [
+                                        14,
+                                        2
+                                    ],
+                                    "material_instance": "tray_bottom"
+                                },
+                                "up": {
+                                    "uv": [
+                                        1,
+                                        1
+                                    ],
+                                    "uv_size": [
+                                        14,
+                                        14
+                                    ],
+                                    "material_instance": "tray_top"
+                                },
+                                "down": {
+                                    "uv": [
+                                        1,
+                                        1
+                                    ],
+                                    "uv_size": [
+                                        14,
+                                        14
+                                    ],
+                                    "material_instance": "tray_bottom"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "slice_3",
+                    "pivot": [
+                        8,
+                        0,
+                        -8
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -6,
                                 2,
                                 2
                             ],
@@ -39,16 +136,150 @@
                                     ],
                                     "material_instance": "pudding_inner"
                                 },
+                                "east": {
+                                    "uv": [
+                                        2,
+                                        12
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        4
+                                    ],
+                                    "material_instance": "pudding_inner"
+                                },
+                                "south": {
+                                    "uv": [
+                                        2,
+                                        12
+                                    ],
+                                    "uv_size": [
+                                        8,
+                                        4
+                                    ],
+                                    "material_instance": "pudding_side"
+                                },
+                                "west": {
+                                    "uv": [
+                                        10,
+                                        12
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        4
+                                    ],
+                                    "material_instance": "pudding_side"
+                                },
+                                "up": {
+                                    "uv": [
+                                        2,
+                                        10
+                                    ],
+                                    "uv_size": [
+                                        8,
+                                        4
+                                    ],
+                                    "material_instance": "pudding_top"
+                                },
+                                "down": {
+                                    "uv": [
+                                        2,
+                                        2
+                                    ],
+                                    "uv_size": [
+                                        8,
+                                        4
+                                    ],
+                                    "material_instance": "pudding_bottom"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "slice_2",
+                    "pivot": [
+                        8,
+                        0,
+                        -8
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                2,
+                                2,
+                                -2
+                            ],
+                            "size": [
+                                4,
+                                4,
+                                8
+                            ],
+                            "uv": {
+                                "north": {
+                                    "uv": [
+                                        2,
+                                        12
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        4
+                                    ],
+                                    "material_instance": "pudding_inner"
+                                },
+                                "east": {
+                                    "uv": [
+                                        2,
+                                        12
+                                    ],
+                                    "uv_size": [
+                                        8,
+                                        4
+                                    ],
+                                    "material_instance": "pudding_side"
+                                },
+                                "south": {
+                                    "uv": [
+                                        10,
+                                        12
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        4
+                                    ],
+                                    "material_instance": "pudding_side"
+                                },
+                                "west": {
+                                    "uv": [
+                                        6,
+                                        12
+                                    ],
+                                    "uv_size": [
+                                        8,
+                                        4
+                                    ],
+                                    "material_instance": "pudding_inner"
+                                },
                                 "up": {
                                     "uv": [
                                         10,
-                                        14
+                                        6
                                     ],
                                     "uv_size": [
-                                        -8,
-                                        -4
+                                        4,
+                                        8
                                     ],
                                     "material_instance": "pudding_top"
+                                },
+                                "down": {
+                                    "uv": [
+                                        10,
+                                        2
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        8
+                                    ],
+                                    "material_instance": "pudding_bottom"
                                 }
                             }
                         }

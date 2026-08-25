@@ -1,32 +1,42 @@
 {
   "format_version": "1.12",
-  "minecraft:recipe_shapeless": {
+  "minecraft:recipe_shaped": {
     "description": {
       "identifier": "braziliandelight:collard_lemonade"
     },
     "tags": [
       "crafting_table"
     ],
-    "result": {
-      "item": "braziliandelight:collard_lemonade",
-      "count": 1
-    },
-    "ingredients": [
+    "result": [
       {
-        "item": "braziliandelight:collard_greens"
+        "item": "braziliandelight:collard_lemonade",
+        "count": 1
       },
       {
-        "item": "braziliandelight:lemon"
+        "item": "minecraft:bucket",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      "CLS",
+      "WG "
+    ],
+    "key": {
+      "C": {
+        "tag": "farmersdelight:is_collard_greens"
       },
-      {
+      "L": {
+        "tag": "farmersdelight:is_lemon"
+      },
+      "S": {
         "item": "minecraft:sugar"
       },
-      {
+      "W": {
         "item": "minecraft:water_bucket"
       },
-      {
+      "G": {
         "item": "minecraft:glass_bottle"
       }
-    ]
+    }
   }
 }

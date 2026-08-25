@@ -13,10 +13,10 @@
     },
     "ingredients": [
       {
-        "item": "braziliandelight:coconut_slice"
+        "tag": "farmersdelight:is_coconut_slice"
       },
       {
-        "item": "braziliandelight:coconut_slice"
+        "tag": "farmersdelight:is_coconut_slice"
       },
       {
         "item": "braziliandelight:condensed_milk"

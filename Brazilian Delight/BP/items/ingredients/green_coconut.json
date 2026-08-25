@@ -12,6 +12,11 @@
                 "saturation_modifier": 0.2,
                 "can_always_eat": false
             },
+            "minecraft:tags": {
+                "tags": [
+                    "farmersdelight:is_green_coconut"
+                ]
+            },
             "minecraft:use_animation": "eat",
             "minecraft:icon": {
                 "textures": {

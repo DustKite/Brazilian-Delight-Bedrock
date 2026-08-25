@@ -13,7 +13,7 @@
     },
     "ingredients": [
       {
-        "item": "braziliandelight:green_coconut"
+        "tag": "farmersdelight:is_green_coconut"
       },
       {
         "item": "minecraft:bamboo"

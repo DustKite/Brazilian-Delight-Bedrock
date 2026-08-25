@@ -1,0 +1,33 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:block": {
+    "description": {
+      "identifier": "braziliandelight:collard_greens_crate",
+      "menu_category": {
+        "category": "items",
+        "group": "farmersdelight:itemGroup.name.crate"
+      }
+    },
+    "components": {
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "collard_greens_crate_side"
+        },
+        "up": {
+          "texture": "collard_greens_crate_top"
+        },
+        "down": {
+          "texture": "crate_bottom"
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 2
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 3
+      },
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "tag:wood": {}
+    }
+  }
+}

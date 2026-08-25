@@ -12,6 +12,7 @@ import { EventAPI } from "../lib/EventAPI";
 import { CuttingBoardRecipes } from "../datas/CuttingRecipes";
 import { CookingPotRecipes } from "../datas/CookingPotRecipes";
 import { CookRecipes } from "../datas/CookRecipes";
+import { FryRecipes } from "../datas/FryRecipes"
 export class RecipeRegister {
     register(args) {
         system.runTimeout(() => {
@@ -24,6 +25,9 @@ export class RecipeRegister {
             }
             for (let i = 0; i < CookRecipes.length; i++) {
                 world.getDimension("overworld").runCommand(`scriptevent farmersdelight:cook ${JSON.stringify(CookRecipes[i])}`);
+            }
+            for (let i = 0; i < CookRecipes.length; i++) {
+                world.getDimension("overworld").runCommand(`scriptevent casualness_delight:fry ${JSON.stringify(FryRecipes[i])}`);
             }
         }, 1);
     }

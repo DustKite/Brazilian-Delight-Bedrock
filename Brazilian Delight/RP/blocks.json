@@ -4,7 +4,142 @@
         1,
         0
     ],
+    "braziliandelight:acai_berries_crate": {
+        "sound": "wood"
+    },
+    "braziliandelight:bean_pod_crate": {
+        "sound": "wood"
+    },
+    "braziliandelight:black_beans_bag": {
+        "sound": "cloth"
+    },
+    "braziliandelight:carioca_beans_bag": {
+        "sound": "cloth"
+    },
+    "braziliandelight:cassava_crate": {
+        "sound": "wood"
+    },
+    "braziliandelight:coconut_crate": {
+        "sound": "wood"
+    },
+    "braziliandelight:coffee_beans_bag": {
+        "sound": "cloth"
+    },
+    "braziliandelight:coffee_berries_crate": {
+        "sound": "wood"
+    },
+    "braziliandelight:collard_greens_crate": {
+        "sound": "wood"
+    },
+    "braziliandelight:corn_crate": {
+        "sound": "wood"
+    },
+    "braziliandelight:garlic_bulb_crate": {
+        "sound": "wood"
+    },
+    "braziliandelight:golden_coconut_crate": {
+        "sound": "wood"
+    },
+    "braziliandelight:green_coconut_crate": {
+        "sound": "wood"
+    },
+    "braziliandelight:guarana_fruit_crate": {
+        "sound": "wood"
+    },
+    "braziliandelight:lemon_crate": {
+        "sound": "wood"
+    },
+    "braziliandelight:peanut_bag": {
+        "sound": "cloth"
+    },
     "braziliandelight:wild_garlic": {
+        "sound": "grass"
+    },
+    "braziliandelight:yerba_mate_bush": {
+        "sound": "grass"
+    },
+    "braziliandelight:wild_beans": {
+        "sound": "grass"
+    },
+    "braziliandelight:wild_cassava": {
+        "sound": "grass"
+    },
+    "braziliandelight:wild_coffee_bush": {
+        "sound": "grass"
+    },
+    "braziliandelight:wild_collard_greens": {
+        "sound": "grass"
+    },
+    "braziliandelight:wild_peanuts": {
+        "sound": "grass"
+    },
+    "braziliandelight:carrot_cake_with_chocolate": {
+        "sound": "cloth"
+    },
+    "braziliandelight:carrot_cake": {
+        "sound": "cloth"
+    },
+    "braziliandelight:chicken_pot_pie": {
+        "sound": "cloth"
+    },
+    "braziliandelight:minas_cheese": {
+        "sound": "cloth"
+    },
+    "braziliandelight:beijinho_tray": {
+        "sound": "cloth"
+    },
+    "braziliandelight:cajuzinho_tray": {
+        "sound": "cloth"
+    },
+    "braziliandelight:sweet_love_apple_tray": {
+        "sound": "cloth"
+    },
+    "braziliandelight:chocolate_love_apple_tray": {
+        "sound": "cloth"
+    },
+    "braziliandelight:brigadeiro_ball_tray": {
+        "sound": "cloth"
+    },
+    "braziliandelight:canjica_pot": {
+        "sound": "metal"
+    },
+    "braziliandelight:feijoada_pot": {
+        "sound": "metal"
+    },
+    "braziliandelight:fish_moqueca_pot": {
+        "sound": "metal"
+    },
+    "braziliandelight:green_soup_pot": {
+        "sound": "metal"
+    },
+    "braziliandelight:stroganoff_pot": {
+        "sound": "metal"
+    },
+    "braziliandelight:pudding": {
+        "sound": "cloth"
+    },
+    "braziliandelight:quindim": {
+        "sound": "slime"
+    },
+    "braziliandelight:caipirinha": {
+        "sound": "glass"
+    },
+    "braziliandelight:chimarrao": {
+        "sound": "wood"
+    },
+    "braziliandelight:coconut_drink": {
+        "sound": "wood"
+    },
+    "braziliandelight:fried_fish_with_acai": {
+        "sound": "cloth"
+    },
+    "braziliandelight:coconut": {
+        "sound": "wood"
+    },
+    "braziliandelight:golden_coconut": {
+        "sound": "metal"
+    },
+    "braziliandelight:peanut_crop": {
         "sound": "grass"
     }
 }

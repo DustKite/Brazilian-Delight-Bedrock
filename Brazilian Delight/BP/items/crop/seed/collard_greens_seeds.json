@@ -16,8 +16,8 @@
         "description": {
             "identifier": "braziliandelight:collard_greens_seeds",
             "menu_category": {
-                "category": "equipment",
-                "group": "farmersdelight:itemGroup.name.miscFood"
+                "category": "nature",
+                "group": "farmersdelight:itemGroup.name.seed"
             }
         }
     }

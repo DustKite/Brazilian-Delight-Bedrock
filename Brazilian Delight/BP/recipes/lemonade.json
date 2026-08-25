@@ -1,29 +1,39 @@
 {
   "format_version": "1.12",
-  "minecraft:recipe_shapeless": {
+  "minecraft:recipe_shaped": {
     "description": {
       "identifier": "braziliandelight:lemonade"
     },
     "tags": [
       "crafting_table"
     ],
-    "result": {
-      "item": "braziliandelight:lemonade",
-      "count": 1
-    },
-    "ingredients": [
+    "result": [
       {
-        "item": "braziliandelight:lemon"
+        "item": "braziliandelight:lemonade",
+        "count": 1
       },
       {
+        "item": "minecraft:bucket",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      "LS",
+      "WG"
+    ],
+    "key": {
+      "L": {
+        "tag": "farmersdelight:is_lemon"
+      },
+      "S": {
         "item": "minecraft:sugar"
       },
-      {
+      "W": {
         "item": "minecraft:water_bucket"
       },
-      {
+      "G": {
         "item": "minecraft:glass_bottle"
       }
-    ]
+    }
   }
 }

@@ -1,0 +1,1131 @@
+{
+    "format_version": "1.12.0",
+    "minecraft:geometry": [
+        {
+            "description": {
+                "identifier": "geometry.braziliandelight_balls_2_tray",
+                "texture_width": 16,
+                "texture_height": 16,
+                "visible_bounds_width": 2,
+                "visible_bounds_height": 1.5,
+                "visible_bounds_offset": [
+                    0,
+                    0.25,
+                    0
+                ]
+            },
+            "bones": [
+                {
+                    "name": "balls_1",
+                    "pivot": [
+                        8,
+                        0,
+                        -8
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -5,
+                                2,
+                                -6.5
+                            ],
+                            "size": [
+                                4,
+                                1,
+                                4
+                            ],
+                            "uv": {
+                                "north": {
+                                    "uv": [
+                                        4,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        1
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "east": {
+                                    "uv": [
+                                        0,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        1
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "south": {
+                                    "uv": [
+                                        4,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        1
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "west": {
+                                    "uv": [
+                                        0,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        1
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "up": {
+                                    "uv": [
+                                        12,
+                                        6
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "down": {
+                                    "uv": [
+                                        12,
+                                        6
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "parts"
+                                }
+                            }
+                        },
+                        {
+                            "origin": [
+                                -4.8,
+                                3,
+                                -6.3
+                            ],
+                            "size": [
+                                3.6,
+                                2,
+                                3.6
+                            ],
+                            "uv": {
+                                "north": {
+                                    "uv": [
+                                        4,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        2
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "east": {
+                                    "uv": [
+                                        4,
+                                        2
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        2
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "south": {
+                                    "uv": [
+                                        4,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        2
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "west": {
+                                    "uv": [
+                                        4,
+                                        2
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        2
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "up": {
+                                    "uv": [
+                                        4,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "down": {
+                                    "uv": [
+                                        4,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "parts"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "balls_2",
+                    "pivot": [
+                        8,
+                        0,
+                        -8
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -5,
+                                2,
+                                -2
+                            ],
+                            "size": [
+                                4,
+                                1,
+                                4
+                            ],
+                            "uv": {
+                                "north": {
+                                    "uv": [
+                                        4,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        1
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "east": {
+                                    "uv": [
+                                        0,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        1
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "south": {
+                                    "uv": [
+                                        4,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        1
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "west": {
+                                    "uv": [
+                                        0,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        1
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "up": {
+                                    "uv": [
+                                        12,
+                                        6
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "down": {
+                                    "uv": [
+                                        12,
+                                        6
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "parts"
+                                }
+                            }
+                        },
+                        {
+                            "origin": [
+                                -4.8,
+                                3,
+                                -1.8
+                            ],
+                            "size": [
+                                3.6,
+                                2,
+                                3.6
+                            ],
+                            "uv": {
+                                "north": {
+                                    "uv": [
+                                        4,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        2
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "east": {
+                                    "uv": [
+                                        4,
+                                        2
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        2
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "south": {
+                                    "uv": [
+                                        4,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        2
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "west": {
+                                    "uv": [
+                                        4,
+                                        2
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        2
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "up": {
+                                    "uv": [
+                                        4,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "down": {
+                                    "uv": [
+                                        4,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "parts"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "balls_3",
+                    "pivot": [
+                        8,
+                        0,
+                        -8
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -5,
+                                2,
+                                2.5
+                            ],
+                            "size": [
+                                4,
+                                1,
+                                4
+                            ],
+                            "uv": {
+                                "north": {
+                                    "uv": [
+                                        4,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        1
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "east": {
+                                    "uv": [
+                                        0,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        1
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "south": {
+                                    "uv": [
+                                        4,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        1
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "west": {
+                                    "uv": [
+                                        0,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        1
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "up": {
+                                    "uv": [
+                                        12,
+                                        6
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "down": {
+                                    "uv": [
+                                        12,
+                                        6
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "parts"
+                                }
+                            }
+                        },
+                        {
+                            "origin": [
+                                -4.8,
+                                3,
+                                2.7
+                            ],
+                            "size": [
+                                3.6,
+                                2,
+                                3.6
+                            ],
+                            "uv": {
+                                "north": {
+                                    "uv": [
+                                        4,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        2
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "east": {
+                                    "uv": [
+                                        4,
+                                        2
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        2
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "south": {
+                                    "uv": [
+                                        4,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        2
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "west": {
+                                    "uv": [
+                                        4,
+                                        2
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        2
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "up": {
+                                    "uv": [
+                                        4,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "down": {
+                                    "uv": [
+                                        4,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "parts"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "balls_4",
+                    "pivot": [
+                        8,
+                        0,
+                        -8
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                1,
+                                2,
+                                -6.5
+                            ],
+                            "size": [
+                                4,
+                                1,
+                                4
+                            ],
+                            "uv": {
+                                "north": {
+                                    "uv": [
+                                        4,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        1
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "east": {
+                                    "uv": [
+                                        0,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        1
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "south": {
+                                    "uv": [
+                                        4,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        1
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "west": {
+                                    "uv": [
+                                        0,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        1
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "up": {
+                                    "uv": [
+                                        12,
+                                        6
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "down": {
+                                    "uv": [
+                                        12,
+                                        6
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "parts"
+                                }
+                            }
+                        },
+                        {
+                            "origin": [
+                                1.2,
+                                3,
+                                -6.3
+                            ],
+                            "size": [
+                                3.6,
+                                2,
+                                3.6
+                            ],
+                            "uv": {
+                                "north": {
+                                    "uv": [
+                                        4,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        2
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "east": {
+                                    "uv": [
+                                        4,
+                                        2
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        2
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "south": {
+                                    "uv": [
+                                        4,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        2
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "west": {
+                                    "uv": [
+                                        4,
+                                        2
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        2
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "up": {
+                                    "uv": [
+                                        4,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "down": {
+                                    "uv": [
+                                        4,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "parts"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "balls_5",
+                    "pivot": [
+                        8,
+                        0,
+                        -8
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                1,
+                                2,
+                                -2
+                            ],
+                            "size": [
+                                4,
+                                1,
+                                4
+                            ],
+                            "uv": {
+                                "north": {
+                                    "uv": [
+                                        4,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        1
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "east": {
+                                    "uv": [
+                                        0,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        1
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "south": {
+                                    "uv": [
+                                        4,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        1
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "west": {
+                                    "uv": [
+                                        0,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        1
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "up": {
+                                    "uv": [
+                                        12,
+                                        6
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "down": {
+                                    "uv": [
+                                        12,
+                                        6
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "parts"
+                                }
+                            }
+                        },
+                        {
+                            "origin": [
+                                1.2,
+                                3,
+                                -1.8
+                            ],
+                            "size": [
+                                3.6,
+                                2,
+                                3.6
+                            ],
+                            "uv": {
+                                "north": {
+                                    "uv": [
+                                        4,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        2
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "east": {
+                                    "uv": [
+                                        4,
+                                        2
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        2
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "south": {
+                                    "uv": [
+                                        4,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        2
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "west": {
+                                    "uv": [
+                                        4,
+                                        2
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        2
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "up": {
+                                    "uv": [
+                                        4,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "down": {
+                                    "uv": [
+                                        4,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "parts"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "balls_6",
+                    "pivot": [
+                        8,
+                        0,
+                        -8
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                1,
+                                2,
+                                2.5
+                            ],
+                            "size": [
+                                4,
+                                1,
+                                4
+                            ],
+                            "uv": {
+                                "north": {
+                                    "uv": [
+                                        4,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        1
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "east": {
+                                    "uv": [
+                                        0,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        1
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "south": {
+                                    "uv": [
+                                        4,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        1
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "west": {
+                                    "uv": [
+                                        0,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        1
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "up": {
+                                    "uv": [
+                                        12,
+                                        6
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "down": {
+                                    "uv": [
+                                        12,
+                                        6
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "parts"
+                                }
+                            }
+                        },
+                        {
+                            "origin": [
+                                1.2,
+                                3,
+                                2.7
+                            ],
+                            "size": [
+                                3.6,
+                                2,
+                                3.6
+                            ],
+                            "uv": {
+                                "north": {
+                                    "uv": [
+                                        4,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        2
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "east": {
+                                    "uv": [
+                                        4,
+                                        2
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        2
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "south": {
+                                    "uv": [
+                                        4,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        2
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "west": {
+                                    "uv": [
+                                        4,
+                                        2
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        2
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "up": {
+                                    "uv": [
+                                        4,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "parts"
+                                },
+                                "down": {
+                                    "uv": [
+                                        4,
+                                        4
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        -4
+                                    ],
+                                    "material_instance": "parts"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "bone",
+                    "pivot": [
+                        8,
+                        0,
+                        -8
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -7,
+                                0,
+                                -7
+                            ],
+                            "size": [
+                                14,
+                                2,
+                                14
+                            ],
+                            "uv": {
+                                "north": {
+                                    "uv": [
+                                        1,
+                                        11
+                                    ],
+                                    "uv_size": [
+                                        14,
+                                        2
+                                    ],
+                                    "material_instance": "tray_bottom"
+                                },
+                                "east": {
+                                    "uv": [
+                                        1,
+                                        11
+                                    ],
+                                    "uv_size": [
+                                        14,
+                                        2
+                                    ],
+                                    "material_instance": "tray_bottom"
+                                },
+                                "south": {
+                                    "uv": [
+                                        1,
+                                        11
+                                    ],
+                                    "uv_size": [
+                                        14,
+                                        2
+                                    ],
+                                    "material_instance": "tray_bottom"
+                                },
+                                "west": {
+                                    "uv": [
+                                        1,
+                                        11
+                                    ],
+                                    "uv_size": [
+                                        14,
+                                        2
+                                    ],
+                                    "material_instance": "tray_bottom"
+                                },
+                                "up": {
+                                    "uv": [
+                                        15,
+                                        15
+                                    ],
+                                    "uv_size": [
+                                        -14,
+                                        -14
+                                    ],
+                                    "material_instance": "tray_top"
+                                },
+                                "down": {
+                                    "uv": [
+                                        15,
+                                        15
+                                    ],
+                                    "uv_size": [
+                                        -14,
+                                        -14
+                                    ],
+                                    "material_instance": "tray_bottom"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

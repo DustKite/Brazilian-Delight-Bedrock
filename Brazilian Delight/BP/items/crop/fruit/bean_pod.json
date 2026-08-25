@@ -12,6 +12,12 @@
                 "saturation_modifier": 0.2,
                 "can_always_eat": false
             },
+            "minecraft:tags": {
+                "tags": [
+                    "farmersdelight:is_bean_pod",
+                    "farmersdelight:is_bean"
+                ]
+            },
             "minecraft:use_animation": "eat",
             "minecraft:icon": {
                 "textures": {
@@ -22,8 +28,8 @@
         "description": {
             "identifier": "braziliandelight:bean_pod",
             "menu_category": {
-                "category": "equipment",
-                "group": "farmersdelight:itemGroup.name.miscFood"
+                "category": "nature",
+                "group": "farmersdelight:itemGroup.name.crop"
             }
         }
     }

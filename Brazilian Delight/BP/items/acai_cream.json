@@ -10,7 +10,8 @@
             "minecraft:food": {
                 "nutrition": 3,
                 "saturation_modifier": 0.4,
-                "can_always_eat": false
+                "can_always_eat": false,
+                "using_converts_to": "minecraft:bowl"
             },
             "minecraft:use_animation": "eat",
             "minecraft:icon": {

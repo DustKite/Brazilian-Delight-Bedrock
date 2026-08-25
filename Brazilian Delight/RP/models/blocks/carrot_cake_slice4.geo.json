@@ -1,0 +1,111 @@
+{
+    "format_version": "1.12.0",
+    "minecraft:geometry": [
+        {
+            "description": {
+                "identifier": "geometry.braziliandelight_carrot_cake_slice4",
+                "texture_width": 16,
+                "texture_height": 16,
+                "visible_bounds_width": 2,
+                "visible_bounds_height": 1.5,
+                "visible_bounds_offset": [
+                    0,
+                    0.25,
+                    0
+                ]
+            },
+            "bones": [
+                {
+                    "name": "bone",
+                    "pivot": [
+                        8,
+                        0,
+                        -8
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -7,
+                                0,
+                                -7
+                            ],
+                            "size": [
+                                6,
+                                8,
+                                14
+                            ],
+                            "uv": {
+                                "north": {
+                                    "uv": [
+                                        1,
+                                        8
+                                    ],
+                                    "uv_size": [
+                                        6,
+                                        8
+                                    ],
+                                    "material_instance": "side"
+                                },
+                                "east": {
+                                    "uv": [
+                                        1,
+                                        8
+                                    ],
+                                    "uv_size": [
+                                        14,
+                                        8
+                                    ],
+                                    "material_instance": "side"
+                                },
+                                "south": {
+                                    "uv": [
+                                        9,
+                                        8
+                                    ],
+                                    "uv_size": [
+                                        6,
+                                        8
+                                    ],
+                                    "material_instance": "side"
+                                },
+                                "west": {
+                                    "uv": [
+                                        1,
+                                        8
+                                    ],
+                                    "uv_size": [
+                                        14,
+                                        8
+                                    ],
+                                    "material_instance": "inner"
+                                },
+                                "up": {
+                                    "uv": [
+                                        15,
+                                        15
+                                    ],
+                                    "uv_size": [
+                                        -6,
+                                        -14
+                                    ],
+                                    "material_instance": "top"
+                                },
+                                "down": {
+                                    "uv": [
+                                        15,
+                                        15
+                                    ],
+                                    "uv_size": [
+                                        -6,
+                                        -14
+                                    ],
+                                    "material_instance": "bottom"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

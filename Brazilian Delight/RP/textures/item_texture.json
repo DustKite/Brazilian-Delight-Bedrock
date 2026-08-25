@@ -38,9 +38,6 @@
     "braziliandelight:brazilian_dinner": {
       "textures": "textures/items/braziliandelight/brazilian_dinner"
     },
-    "braziliandelight:brazilian_rice": {
-      "textures": "textures/items/braziliandelight/brazilian_rice"
-    },
     "braziliandelight:brazil_flag": {
       "textures": "textures/items/braziliandelight/brazil_flag"
     },
@@ -325,9 +322,6 @@
     },
     "braziliandelight:plate_of_fish_moqueca": {
       "textures": "textures/items/braziliandelight/plate_of_fish_moqueca"
-    },
-    "braziliandelight:plate_of_fried_fish_with_acai": {
-      "textures": "textures/items/braziliandelight/plate_of_fried_fish_with_acai"
     },
     "braziliandelight:plate_of_green_soup": {
       "textures": "textures/items/braziliandelight/plate_of_green_soup"

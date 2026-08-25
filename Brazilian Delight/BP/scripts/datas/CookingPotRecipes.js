@@ -233,9 +233,6 @@ const CookingPotRecipes = [
         "result": {
             "item": "braziliandelight:condensed_milk",
             "count": 1
-        },
-        "container": {
-            "item": "minecraft:glass_bottle"
         }
     },
     {

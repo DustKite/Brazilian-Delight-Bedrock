@@ -1,20 +1,69 @@
 {
-  "type": "minecraft:block",
   "pools": [
     {
-      "bonus_rolls": 0.0,
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "braziliandelight:yerba_mate_bush",
+          "conditions": [
+            {
+              "condition": "match_tool",
+              "minecraft:match_tool_filter_any": [
+                "minecraft:is_shears"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "item",
+          "name": "braziliandelight:yerba_mate_bush",
+          "conditions": [
+            {
+              "condition": "match_tool",
+              "enchantments": [
+                {
+                  "enchantment": "silk_touch",
+                  "levels": {
+                    "min": 1
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
       "conditions": [
         {
-          "condition": "minecraft:survives_explosion"
+          "condition": "match_tool",
+          "minecraft:match_tool_filter_none": [
+            "minecraft:is_shears"
+          ]
+        },
+        {
+          "condition": "inverted",
+          "term": {
+            "condition": "match_tool",
+            "enchantments": [
+              {
+                "enchantment": "silk_touch",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
         }
       ],
       "entries": [
         {
-          "type": "minecraft:item",
-          "name": "braziliandelight:yerba_mate_bush"
+          "type": "item",
+          "name": "braziliandelight:yerba_mate_leaves"
         }
-      ],
-      "rolls": 1.0
+      ]
     }
   ]
 }

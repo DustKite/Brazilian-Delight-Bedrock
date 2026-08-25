@@ -12,6 +12,11 @@
                 "saturation_modifier": 0.3,
                 "can_always_eat": false
             },
+            "minecraft:tags": {
+                "tags": [
+                    "farmersdelight:is_guarana_fruit"
+                ]
+            },
             "minecraft:use_animation": "eat",
             "minecraft:icon": {
                 "textures": {
@@ -22,8 +27,8 @@
         "description": {
             "identifier": "braziliandelight:guarana_fruit",
             "menu_category": {
-                "category": "equipment",
-                "group": "farmersdelight:itemGroup.name.miscFood"
+                "category": "nature",
+                "group": "farmersdelight:itemGroup.name.crop"
             }
         }
     }

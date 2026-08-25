@@ -15,6 +15,10 @@
             "minecraft:compostable": {
                 "composting_chance": 18
             },
+            "minecraft:block_placer": {
+                "block": "braziliandelight:garlic_crop",
+                "replace_block_item": true
+            },
             "minecraft:tags": {
                 "tags": [
                     "farmersdelight:is_garlic_clove"
@@ -30,8 +34,8 @@
         "description": {
             "identifier": "braziliandelight:garlic_clove",
             "menu_category": {
-                "category": "equipment",
-                "group": "farmersdelight:itemGroup.name.miscFood"
+                "category": "nature",
+                "group": "farmersdelight:itemGroup.name.seed"
             }
         }
     }

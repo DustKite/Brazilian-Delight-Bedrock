@@ -13,7 +13,7 @@
     },
     "ingredients": [
       {
-        "item": "braziliandelight:corn"
+        "tag": "farmersdelight:is_corn"
       },
       {
         "item": "minecraft:stick"

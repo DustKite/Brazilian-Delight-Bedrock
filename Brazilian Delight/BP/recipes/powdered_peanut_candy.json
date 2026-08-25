@@ -13,7 +13,7 @@
     },
     "ingredients": [
       {
-        "item": "braziliandelight:peanut"
+        "tag": "farmersdelight:is_peanut"
       },
       {
         "tag": "farmersdelight:is_salt"

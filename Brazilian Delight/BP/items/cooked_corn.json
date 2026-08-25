@@ -12,6 +12,11 @@
                 "saturation_modifier": 0.3,
                 "can_always_eat": false
             },
+            "minecraft:tags": {
+                "tags": [
+                    "farmersdelight:is_cooked_corn"
+                ]
+            },
             "minecraft:use_animation": "eat",
             "minecraft:icon": {
                 "textures": {

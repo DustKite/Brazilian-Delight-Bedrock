@@ -75,7 +75,7 @@
           {
             "block_filter": [
               {
-                "tags": "q.any_tag('dirt','sand')"
+                "tags": "q.any_tag('dirt')"
               }
             ],
             "allowed_faces": [

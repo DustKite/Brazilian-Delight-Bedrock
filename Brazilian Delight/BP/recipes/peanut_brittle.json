@@ -13,10 +13,10 @@
     },
     "ingredients": [
       {
-        "item": "braziliandelight:peanut"
+        "tag": "farmersdelight:is_peanut"
       },
       {
-        "item": "braziliandelight:peanut"
+        "tag": "farmersdelight:is_peanut"
       },
       {
         "item": "braziliandelight:milk_caramel"

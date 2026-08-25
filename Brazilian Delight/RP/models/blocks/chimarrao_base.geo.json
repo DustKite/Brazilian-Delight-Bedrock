@@ -1,96 +1,145 @@
 {
-    "format_version": "1.21.110",
-    "minecraft:geometry": [
-        {
-            "description": {
-                "identifier": "geometry.braziliandelight_chimarrao_base",
-                "texture_width": 32,
-                "texture_height": 32
-            },
-            "bones": [
-                {
-                    "name": "bone",
-                    "pivot": [
-                        8,
-                        0,
-                        -8
-                    ],
-                    "cubes": [
-                        {
-                            "origin": [
-                                -2.5,
-                                0,
-                                -2.5
-                            ],
-                            "size": [
-                                5,
-                                2,
-                                5
-                            ],
-                            "uv": {
-                                "north": {
-                                    "uv": [
-                                        0,
-                                        14
-                                    ],
-                                    "uv_size": [
-                                        5,
-                                        2
-                                    ],
-                                    "material_instance": "chimarrao"
-                                },
-                                "up": {
-                                    "uv": [
-                                        15,
-                                        16
-                                    ],
-                                    "uv_size": [
-                                        -5,
-                                        -5
-                                    ],
-                                    "material_instance": "chimarrao"
-                                }
-                            }
-                        },
-                        {
-                            "origin": [
-                                -3,
-                                8,
-                                -3
-                            ],
-                            "size": [
-                                6,
-                                2,
-                                6
-                            ],
-                            "uv": {
-                                "north": {
-                                    "uv": [
-                                        0,
-                                        0
-                                    ],
-                                    "uv_size": [
-                                        6,
-                                        2
-                                    ],
-                                    "material_instance": "chimarrao"
-                                },
-                                "up": {
-                                    "uv": [
-                                        32,
-                                        6
-                                    ],
-                                    "uv_size": [
-                                        -6,
-                                        -6
-                                    ],
-                                    "material_instance": "chimarrao"
-                                }
-                            }
-                        }
-                    ]
-                }
-            ]
-        }
-    ]
+	"format_version": "1.21.110",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.braziliandelight_chimarrao_base",
+				"texture_width": 32,
+				"texture_height": 32,
+				"visible_bounds_width": 2,
+				"visible_bounds_height": 2.5,
+				"visible_bounds_offset": [0, 0.75, 0]
+			},
+			"bones": [
+				{
+					"name": "bone",
+					"pivot": [8, 0, -8],
+					"cubes": [
+						{
+							"origin": [-2.5, 0, -2.5],
+							"size": [5, 2, 5],
+							"uv": {
+								"north": {"uv": [0, 14], "uv_size": [5, 2]},
+								"east": {"uv": [5, 14], "uv_size": [5, 2]},
+								"south": {"uv": [0, 14], "uv_size": [5, 2]},
+								"west": {"uv": [5, 14], "uv_size": [5, 2]},
+								"up": {"uv": [15, 16], "uv_size": [-5, -5]},
+								"down": {"uv": [20, 16], "uv_size": [-5, -5]}
+							}
+						},
+						{
+							"origin": [-3, 8, -3],
+							"size": [6, 2, 6],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [6, 2]},
+								"east": {"uv": [6, 0], "uv_size": [6, 2]},
+								"south": {"uv": [0, 0], "uv_size": [6, 2]},
+								"west": {"uv": [6, 0], "uv_size": [6, 2]},
+								"up": {"uv": [32, 6], "uv_size": [-6, -6]},
+								"down": {"uv": [32, 12], "uv_size": [-6, -6]}
+							}
+						},
+						{
+							"origin": [-1.5, 1, -1.5],
+							"size": [3, 2, 3],
+							"uv": {
+								"north": {"uv": [0, 10], "uv_size": [3, 2]},
+								"east": {"uv": [3, 10], "uv_size": [3, 2]},
+								"south": {"uv": [0, 10], "uv_size": [3, 2]},
+								"west": {"uv": [3, 10], "uv_size": [3, 2]},
+								"up": {"uv": [9, 13], "uv_size": [-3, -3]},
+								"down": {"uv": [9, 13], "uv_size": [-3, -3]}
+							}
+						},
+						{
+							"origin": [-2.5, 3, -2.5],
+							"size": [5, 6, 5],
+							"uv": {
+								"north": {"uv": [0, 3], "uv_size": [5, 6]},
+								"east": {"uv": [5, 3], "uv_size": [5, 6]},
+								"south": {"uv": [0, 3], "uv_size": [5, 6]},
+								"west": {"uv": [5, 3], "uv_size": [5, 6]},
+								"up": {"uv": [15, 8], "uv_size": [-5, -5]},
+								"down": {"uv": [20, 8], "uv_size": [-5, -5]}
+							}
+						},
+						{
+							"origin": [0.5, 4, 0],
+							"size": [1, 10, 0],
+							"pivot": [1, 8, 0],
+							"rotation": [0, 0, 22.5],
+							"uv": {
+								"north": {"uv": [0, 18], "uv_size": [1, 10]},
+								"south": {"uv": [0, 18], "uv_size": [1, 10]}
+							}
+						},
+						{
+							"origin": [-3, 10, -2],
+							"size": [4, 1, 4],
+							"uv": {
+								"north": {"uv": [28, 23], "uv_size": [4, 1]},
+								"east": {"uv": [28, 22], "uv_size": [4, 1]},
+								"south": {"uv": [28, 21], "uv_size": [4, 1]},
+								"west": {"uv": [28, 20], "uv_size": [4, 1]},
+								"up": {"uv": [32, 16], "uv_size": [-4, -4]},
+								"down": {"uv": [32, 20], "uv_size": [-4, -4]}
+							}
+						}
+					]
+				}
+			],
+			"item_display_transforms": {
+				"thirdperson_righthand": {
+					"rotation": [28, 44, 11],
+					"translation": [-2, 2, 0.75],
+					"scale": [0.47, 0.47, 0.47],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"thirdperson_lefthand": {
+					"rotation": [28, 44, 11],
+					"translation": [-2, 2, 0.75],
+					"scale": [0.47, 0.47, 0.47],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"firstperson_righthand": {
+					"rotation": [0, 20, 0],
+					"translation": [0, 2.25, 0],
+					"scale": [0.51, 0.51, 0.51],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"firstperson_lefthand": {
+					"rotation": [-180, -9.75, -180],
+					"translation": [0, 2.25, 0],
+					"scale": [0.51, 0.51, 0.51],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"ground": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 3, 0],
+					"scale": [0.3, 0.3, 0.3],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"gui": {
+					"rotation": [30, 160, 0],
+					"translation": [0, 1.5, 0],
+					"scale": [0.81, 0.81, 0.81],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0],
+					"fit_to_frame": false
+				},
+				"fixed": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 1.25, 0],
+					"scale": [0.7, 0.7, 0.7],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				}
+			}
+		}
+	]
 }

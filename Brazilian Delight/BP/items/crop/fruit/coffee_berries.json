@@ -12,6 +12,11 @@
                 "saturation_modifier": 0.2,
                 "can_always_eat": false
             },
+            "minecraft:tags": {
+                "tags": [
+                    "farmersdelight:is_coffee_berries"
+                ]
+            },
             "minecraft:use_animation": "eat",
             "minecraft:icon": {
                 "textures": {
@@ -22,8 +27,8 @@
         "description": {
             "identifier": "braziliandelight:coffee_berries",
             "menu_category": {
-                "category": "equipment",
-                "group": "farmersdelight:itemGroup.name.miscFood"
+                "category": "nature",
+                "group": "farmersdelight:itemGroup.name.crop"
             }
         }
     }

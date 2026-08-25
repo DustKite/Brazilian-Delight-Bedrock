@@ -12,6 +12,12 @@
                 "saturation_modifier": 0.1,
                 "can_always_eat": false
             },
+            "minecraft:tags": {
+                "tags": [
+                    "farmersdelight:is_lemon_slice",
+                    "farmersdelight:is_lemon"
+                ]
+            },
             "minecraft:use_animation": "eat",
             "minecraft:icon": {
                 "textures": {

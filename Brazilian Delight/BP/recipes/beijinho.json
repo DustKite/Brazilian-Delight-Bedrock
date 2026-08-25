@@ -16,7 +16,7 @@
         "item": "braziliandelight:coconut_cream"
       },
       {
-        "item": "braziliandelight:coconut_slice"
+        "tag": "farmersdelight:is_coconut_slice"
       },
       {
         "item": "minecraft:sugar"

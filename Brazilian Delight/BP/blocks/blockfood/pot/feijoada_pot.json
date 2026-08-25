@@ -1,0 +1,179 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:block": {
+    "description": {
+      "identifier": "braziliandelight:feijoada_pot",
+      "states": {
+        "farmersdelight:food_block_stage": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "traits": {
+        "minecraft:placement_direction": {
+          "enabled_states": [
+            "minecraft:cardinal_direction"
+          ],
+          "y_rotation_offset": 0.0
+        }
+      }
+    },
+    "permutations": [
+      {
+        "condition": "query.block_state('farmersdelight:food_block_stage') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.braziliandelight_heavy_pot"
+        }
+      },
+      {
+        "condition": "query.block_state('farmersdelight:food_block_stage') == 1",
+        "components": {
+          "minecraft:loot": "loot_tables/braziliandelight/blockfood/pot.json",
+          "minecraft:geometry": "geometry.braziliandelight_heavy_pot_level_1"
+        }
+      },
+      {
+        "condition": "query.block_state('farmersdelight:food_block_stage') == 2",
+        "components": {
+          "minecraft:loot": "loot_tables/braziliandelight/blockfood/pot.json",
+          "minecraft:geometry": "geometry.braziliandelight_heavy_pot_level_2"
+        }
+      },
+      {
+        "condition": "query.block_state('farmersdelight:food_block_stage') == 3",
+        "components": {
+          "minecraft:loot": "loot_tables/braziliandelight/blockfood/pot.json",
+          "minecraft:geometry": "geometry.braziliandelight_heavy_pot_level_3"
+        }
+      },
+      {
+        "condition": "query.block_state('farmersdelight:food_block_stage') == 4",
+        "components": {
+          "minecraft:loot": "loot_tables/braziliandelight/blockfood/pot.json",
+          "minecraft:geometry": "geometry.braziliandelight_heavy_pot_level_4"
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:cardinal_direction') == 'north'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              180,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:cardinal_direction') == 'south'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:cardinal_direction') == 'west'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              270,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:cardinal_direction') == 'east'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              90,
+              0
+            ]
+          }
+        }
+      }
+    ],
+    "components": {
+      "minecraft:connection_rule": {
+        "accepts_connections_from": "none"
+      },
+      "braziliandelight:pot_food": {},
+      "minecraft:collision_box": {
+        "origin": [
+          -6.0,
+          0.0,
+          -6.0
+        ],
+        "size": [
+          12.0,
+          10.0,
+          12.0
+        ]
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -6.0,
+          0.0,
+          -6.0
+        ],
+        "size": [
+          12.0,
+          10.0,
+          12.0
+        ]
+      },
+      "minecraft:geometry": "geometry.braziliandelight_heavy_pot",
+      "minecraft:redstone_conductivity": {
+        "allows_wire_to_step_down": false
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 6
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "feijoada_pot_inside",
+          "render_method": "alpha_test"
+        },
+        "inside": {
+          "texture": "feijoada_pot_inside",
+          "render_method": "alpha_test"
+        },
+        "side": {
+          "texture": "cooking_pot_side",
+          "render_method": "alpha_test"
+        },
+        "top": {
+          "texture": "cooking_pot_top",
+          "render_method": "alpha_test"
+        },
+        "bottom": {
+          "texture": "pudding_bottom",
+          "render_method": "alpha_test"
+        },
+        "hollow": {
+          "texture": "cooking_pot_hollow",
+          "render_method": "alpha_test"
+        },
+        "parts": {
+          "texture": "cooking_pot_parts",
+          "render_method": "alpha_test"
+        }
+      }
+    }
+  }
+}

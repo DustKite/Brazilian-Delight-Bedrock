@@ -26,8 +26,8 @@
         "description": {
             "identifier": "braziliandelight:cassava_root",
             "menu_category": {
-                "category": "equipment",
-                "group": "farmersdelight:itemGroup.name.miscFood"
+                "category": "nature",
+                "group": "farmersdelight:itemGroup.name.seed"
             }
         }
     }

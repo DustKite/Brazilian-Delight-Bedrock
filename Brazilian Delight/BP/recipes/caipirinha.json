@@ -16,7 +16,7 @@
         "item": "minecraft:sugar_cane"
       },
       {
-        "item": "braziliandelight:lemon_slice"
+        "tag": "farmersdelight:is_lemon_slice"
       },
       {
         "item": "minecraft:sugar"

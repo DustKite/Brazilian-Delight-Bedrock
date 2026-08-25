@@ -1,4 +1,10 @@
 import { FoodRegister } from "./register/Foodregister";
 import { RecipeRegister } from "./register/RecipeRegister";
+import { TrayRegister } from "./block/TrayRegister";
+import { PuddingRegister } from "./block/PuddingRegister";
+import { PotFoodRegister } from "./block/PotFoodRegister";
 new FoodRegister();
 new RecipeRegister();
+new TrayRegister();
+new PuddingRegister();
+new PotFoodRegister();
