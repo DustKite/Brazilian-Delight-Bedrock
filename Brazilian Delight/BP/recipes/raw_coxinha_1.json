@@ -16,10 +16,10 @@
         "tag": "farmersdelight:is_dough"
       },
       {
-        "tag": "farmersdelight:cheese_slices"
+        "tag": "brewinandchewin:cheese_wedges"
       },
       {
-        "tag": "braziliandelight:coxinha_fillings"
+        "item": "minecraft:rabbit"
       },
       {
         "item": "braziliandelight:cassava_flour"

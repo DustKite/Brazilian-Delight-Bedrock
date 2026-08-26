@@ -1,0 +1,22 @@
+{
+    "format_version": "1.20.20",
+    "minecraft:single_block_feature": {
+        "description": {
+            "identifier": "braziliandelight:short_grass_feature"
+        },
+        "places_block": "minecraft:short_grass",
+        "enforce_survivability_rules": true,
+        "enforce_placement_rules": false,
+        "may_attach_to": {
+            "bottom": [
+                {
+                    "tags": "q.any_tag('dirt')"
+                }
+            ]
+        },
+        "may_replace": [
+            "minecraft:air",
+            "minecraft:leaf_litter"
+        ]
+    }
+}

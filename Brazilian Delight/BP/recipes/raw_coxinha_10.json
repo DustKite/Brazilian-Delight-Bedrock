@@ -1,0 +1,29 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "braziliandelight:raw_coxinha_10"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:raw_coxinha",
+      "count": 1
+    },
+    "ingredients": [
+      {
+        "tag": "farmersdelight:is_dough"
+      },
+      {
+        "tag": "farmersdelight:cheese_slices"
+      },
+      {
+        "item": "minecraft:brown_mushroom"
+      },
+      {
+        "item": "braziliandelight:cassava_flour"
+      }
+    ]
+  }
+}

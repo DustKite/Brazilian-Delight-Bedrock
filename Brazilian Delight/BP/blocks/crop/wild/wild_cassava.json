@@ -21,7 +21,7 @@
         "geometry": "geometry.cross_crop_pot",
         "material_instances": {
           "*": {
-            "texture": "wild_cassava",
+            "texture": "braziliandelight:wild_cassava",
             "render_method": "alpha_test",
             "ambient_occlusion": false,
             "face_dimming": false
@@ -34,7 +34,7 @@
       "minecraft:geometry": "minecraft:geometry.cross",
       "minecraft:material_instances": {
         "*": {
-          "texture": "wild_cassava",
+          "texture": "braziliandelight:wild_cassava",
           "render_method": "alpha_test_single_sided",
           "ambient_occlusion": false,
           "face_dimming": false

@@ -11,13 +11,13 @@
     "components": {
       "minecraft:material_instances": {
         "*": {
-          "texture": "collard_greens_crate_side"
+          "texture": "braziliandelight:collard_greens_crate_side"
         },
         "up": {
-          "texture": "collard_greens_crate_top"
+          "texture": "braziliandelight:collard_greens_crate_top"
         },
         "down": {
-          "texture": "crate_bottom"
+          "texture": "braziliandelight:crate_bottom"
         }
       },
       "minecraft:destructible_by_mining": {

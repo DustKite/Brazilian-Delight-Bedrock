@@ -1,0 +1,183 @@
+{
+    "format_version": "1.26.0",
+    "minecraft:block": {
+        "description": {
+            "identifier": "braziliandelight:coconut_palm_leaves",
+            "menu_category": {
+                "category": "nature",
+                "group": "minecraft:itemGroup.name.leaves"
+            },
+            "states": {
+                "farmersdelight:growth": [
+                    0,
+                    1
+                ],
+                "braziliandelight:player_placed": [
+                    false,
+                    true
+                ]
+            }
+        },
+        "permutations": [
+            {
+                "condition": "query.block_state('farmersdelight:growth') == 0",
+                "components": {
+                    "minecraft:loot": "loot_tables/braziliandelight/leaves/coconut/break_coconut_palm_leaves.json",
+                    "minecraft:material_instances": {
+                        "*": {
+                            "texture": "braziliandelight:coconut_palm_leaves",
+                            "render_method": "alpha_test_to_opaque",
+                            "tint_method": "default_foliage",
+                            "face_dimming": true,
+                            "ambient_occlusion": true
+                        },
+                        "up": {
+                            "texture": "braziliandelight:coconut_palm_leaves",
+                            "render_method": "alpha_test_to_opaque",
+                            "tint_method": "default_foliage",
+                            "face_dimming": true,
+                            "ambient_occlusion": true,
+                            "isotropic": true
+                        },
+                        "down": {
+                            "texture": "braziliandelight:coconut_palm_leaves",
+                            "render_method": "alpha_test_to_opaque",
+                            "tint_method": "default_foliage",
+                            "face_dimming": true,
+                            "ambient_occlusion": true,
+                            "isotropic": true
+                        }
+                    },
+                    "braziliandelight:leaf_decay": {
+                        "radius": 5,
+                        "loot": "loot_tables/braziliandelight/leaves/coconut/coconut_palm_leaves_decay.json"
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('farmersdelight:growth') == 1",
+                "components": {
+                    "minecraft:loot": "loot_tables/braziliandelight/leaves/coconut/break_budding_coconut_palm_leaves.json",
+                    "braziliandelight:leaves_growth": {},
+                    "minecraft:material_instances": {
+                        "*": {
+                            "texture": "braziliandelight:budding_coconut_palm_leaves",
+                            "render_method": "alpha_test_to_opaque",
+                            "tint_method": "default_foliage",
+                            "face_dimming": true,
+                            "ambient_occlusion": true
+                        },
+                        "up": {
+                            "texture": "braziliandelight:budding_coconut_palm_leaves",
+                            "render_method": "alpha_test_to_opaque",
+                            "tint_method": "default_foliage",
+                            "face_dimming": true,
+                            "ambient_occlusion": true,
+                            "isotropic": true
+                        },
+                        "down": {
+                            "texture": "braziliandelight:budding_coconut_palm_leaves",
+                            "render_method": "alpha_test_to_opaque",
+                            "tint_method": "default_foliage",
+                            "face_dimming": true,
+                            "ambient_occlusion": true,
+                            "isotropic": true
+                        }
+                    },
+                    "braziliandelight:leaf_decay": {
+                        "radius": 3,
+                        "loot": "loot_tables/braziliandelight/leaves/coconut/budding_coconut_palm_leaves_decay.json"
+                    }
+                }
+            }
+        ],
+        "components": {
+            "tag:minecraft:leaves": {},
+            "tag:minecraft:is_shears_item_destructible": {},
+            "tag:minecraft:is_hoe_item_destructible": {},
+            "tag:minecraft:is_sword_item_destructible": {},
+            "minecraft:geometry": {
+                "identifier": "geometry.leaves_block",
+                "culling": "braziliandelight:culling.leaves",
+                "culling_layer": "minecraft:culling_layer.leaves"
+            },
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "braziliandelight:coconut_palm_leaves",
+                    "render_method": "alpha_test_to_opaque",
+                    "tint_method": "default_foliage",
+                    "face_dimming": true,
+                    "ambient_occlusion": true
+                },
+                "up": {
+                    "texture": "braziliandelight:coconut_palm_leaves",
+                    "render_method": "alpha_test_to_opaque",
+                    "tint_method": "default_foliage",
+                    "face_dimming": true,
+                    "ambient_occlusion": true,
+                    "isotropic": true
+                },
+                "down": {
+                    "texture": "braziliandelight:coconut_palm_leaves",
+                    "render_method": "alpha_test_to_opaque",
+                    "tint_method": "default_foliage",
+                    "face_dimming": true,
+                    "ambient_occlusion": true,
+                    "isotropic": true
+                }
+            },
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 0.2,
+                "item_specific_speeds": [
+                    {
+                        "item": {
+                            "tags": "q.all_tags('minecraft:is_shears')"
+                        },
+                        "destroy_speed": 0.0333
+                    }
+                ]
+            },
+            "minecraft:flammable": {
+                "catch_chance_modifier": 30,
+                "destroy_chance_modifier": 60
+            },
+            "minecraft:liquid_detection": {
+                "detection_rules": [
+                    {
+                        "can_contain_liquid": true,
+                        "liquid_type": "water",
+                        "on_liquid_touches": "no_reaction"
+                    }
+                ]
+            },
+            "minecraft:light_dampening": 2,
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 0.2
+            },
+            "minecraft:collision_box": {
+                "origin": [
+                    -8,
+                    0,
+                    -8
+                ],
+                "size": [
+                    16,
+                    16,
+                    16
+                ]
+            },
+            "minecraft:selection_box": {
+                "origin": [
+                    -8,
+                    0,
+                    -8
+                ],
+                "size": [
+                    16,
+                    16,
+                    16
+                ]
+            }
+        }
+    }
+}

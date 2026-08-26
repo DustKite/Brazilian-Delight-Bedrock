@@ -1,0 +1,23 @@
+{
+    "format_version": "1.26.0",
+    "minecraft:item": {
+        "components": {
+            "minecraft:max_stack_size": 64,
+            "minecraft:block_placer": {
+                "block": "braziliandelight:peanut_crop"
+            },
+            "minecraft:icon": {
+                "textures": {
+                    "default": "braziliandelight:peanut_seeds"
+                }
+            }
+        },
+        "description": {
+            "identifier": "braziliandelight:peanut_seeds",
+            "menu_category": {
+                "category": "nature",
+                "group": "farmersdelight:itemGroup.name.seed"
+            }
+        }
+    }
+}

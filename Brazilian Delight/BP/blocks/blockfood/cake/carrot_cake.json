@@ -308,19 +308,19 @@
       },
       "minecraft:material_instances": {
         "*": {
-          "texture": "carrot_cake_top"
+          "texture": "braziliandelight:carrot_cake_top"
         },
         "inner": {
-          "texture": "carrot_cake_inside"
+          "texture": "braziliandelight:carrot_cake_inside"
         },
         "side": {
-          "texture": "carrot_cake_side"
+          "texture": "braziliandelight:carrot_cake_side"
         },
         "top": {
-          "texture": "carrot_cake_top"
+          "texture": "braziliandelight:carrot_cake_top"
         },
         "bottom": {
-          "texture": "carrot_cake_bottom"
+          "texture": "braziliandelight:carrot_cake_bottom"
         }
       },
       "minecraft:connection_rule": {

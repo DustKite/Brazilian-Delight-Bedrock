@@ -14,6 +14,7 @@ export class FoodRegister {
     eat(args) {
         const itemStack = args.itemStack;
         const player = args.source;
+        const effects = player.getEffects();
         const useDuration = args.useDuration;
         if (itemStack && useDuration == 0) {
             switch (itemStack.typeId) {
@@ -65,6 +66,13 @@ export class FoodRegister {
                 case "braziliandelight:guarana_juice":
                     player.addEffect('speed', 600, { amplifier: 0 });
                     player.addEffect('haste', 600, { amplifier: 0 });
+                    break;
+                case "braziliandelight:coconut_milk":
+                    if (effects.length > 0) {
+                        const randomIndex = Math.floor(Math.random() * effects.length);
+                        const effectToRemove = effects[randomIndex];
+                        player.removeEffect(effectToRemove.typeId);
+                    }
                     break;
             }
         }

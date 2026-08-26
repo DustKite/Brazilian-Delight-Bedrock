@@ -1,0 +1,15 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "braziliandelight:leaf_litter_furnace_coconut_palm_leaves"
+    },
+    "tags": [
+      "campfire",
+      "furnace",
+      "smoker"
+    ],
+    "input": "braziliandelight:coconut_palm_leaves",
+    "output": "minecraft:leaf_litter"
+  }
+}

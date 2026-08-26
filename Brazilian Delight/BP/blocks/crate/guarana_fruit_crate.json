@@ -11,13 +11,13 @@
     "components": {
       "minecraft:material_instances": {
         "*": {
-          "texture": "guarana_fruit_crate_side"
+          "texture": "braziliandelight:guarana_fruit_crate_side"
         },
         "up": {
-          "texture": "guarana_fruit_crate_top"
+          "texture": "braziliandelight:guarana_fruit_crate_top"
         },
         "down": {
-          "texture": "crate_bottom"
+          "texture": "braziliandelight:crate_bottom"
         }
       },
       "minecraft:destructible_by_mining": {

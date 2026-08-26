@@ -38,19 +38,19 @@
           },
           "minecraft:material_instances": {
             "*": {
-              "texture": "chicken_pot_pie_top"
+              "texture": "braziliandelight:chicken_pot_pie_top"
             },
             "inner": {
-              "texture": "chicken_pot_pie_inner"
+              "texture": "braziliandelight:chicken_pot_pie_inner"
             },
             "side": {
-              "texture": "chicken_pot_pie_side"
+              "texture": "braziliandelight:chicken_pot_pie_side"
             },
             "top": {
-              "texture": "chicken_pot_pie_top"
+              "texture": "braziliandelight:chicken_pot_pie_top"
             },
             "bottom": {
-              "texture": "chicken_pot_pie_bottom"
+              "texture": "braziliandelight:chicken_pot_pie_bottom"
             }
           },
           "minecraft:geometry": "geometry.pie"
@@ -99,19 +99,19 @@
           ],
           "minecraft:material_instances": {
             "*": {
-              "texture": "chicken_pot_pie_top"
+              "texture": "braziliandelight:chicken_pot_pie_top"
             },
             "inner": {
-              "texture": "chicken_pot_pie_inner"
+              "texture": "braziliandelight:chicken_pot_pie_inner"
             },
             "side": {
-              "texture": "chicken_pot_pie_side"
+              "texture": "braziliandelight:chicken_pot_pie_side"
             },
             "top": {
-              "texture": "chicken_pot_pie_top"
+              "texture": "braziliandelight:chicken_pot_pie_top"
             },
             "bottom": {
-              "texture": "chicken_pot_pie_bottom"
+              "texture": "braziliandelight:chicken_pot_pie_bottom"
             }
           },
           "minecraft:loot": "loot_tables/farmersdelight/empty.json",
@@ -149,19 +149,19 @@
           ],
           "minecraft:material_instances": {
             "*": {
-              "texture": "chicken_pot_pie_top"
+              "texture": "braziliandelight:chicken_pot_pie_top"
             },
             "inner": {
-              "texture": "chicken_pot_pie_inner"
+              "texture": "braziliandelight:chicken_pot_pie_inner"
             },
             "side": {
-              "texture": "chicken_pot_pie_side"
+              "texture": "braziliandelight:chicken_pot_pie_side"
             },
             "top": {
-              "texture": "chicken_pot_pie_top"
+              "texture": "braziliandelight:chicken_pot_pie_top"
             },
             "bottom": {
-              "texture": "chicken_pot_pie_bottom"
+              "texture": "braziliandelight:chicken_pot_pie_bottom"
             }
           },
           "minecraft:loot": "loot_tables/farmersdelight/empty.json",
@@ -199,19 +199,19 @@
           ],
           "minecraft:material_instances": {
             "*": {
-              "texture": "chicken_pot_pie_top"
+              "texture": "braziliandelight:chicken_pot_pie_top"
             },
             "inner": {
-              "texture": "chicken_pot_pie_inner"
+              "texture": "braziliandelight:chicken_pot_pie_inner"
             },
             "side": {
-              "texture": "chicken_pot_pie_side"
+              "texture": "braziliandelight:chicken_pot_pie_side"
             },
             "top": {
-              "texture": "chicken_pot_pie_top"
+              "texture": "braziliandelight:chicken_pot_pie_top"
             },
             "bottom": {
-              "texture": "chicken_pot_pie_bottom"
+              "texture": "braziliandelight:chicken_pot_pie_bottom"
             }
           },
           "minecraft:loot": "loot_tables/farmersdelight/empty.json",
@@ -302,19 +302,19 @@
       },
       "minecraft:material_instances": {
         "*": {
-          "texture": "chicken_pot_pie_top"
+          "texture": "braziliandelight:chicken_pot_pie_top"
         },
         "inner": {
-          "texture": "chicken_pot_pie_inner"
+          "texture": "braziliandelight:chicken_pot_pie_inner"
         },
         "side": {
-          "texture": "chicken_pot_pie_side"
+          "texture": "braziliandelight:chicken_pot_pie_side"
         },
         "top": {
-          "texture": "chicken_pot_pie_top"
+          "texture": "braziliandelight:chicken_pot_pie_top"
         },
         "bottom": {
-          "texture": "chicken_pot_pie_bottom"
+          "texture": "braziliandelight:chicken_pot_pie_bottom"
         }
       },
       "tag:farmersdelight:pie": {}

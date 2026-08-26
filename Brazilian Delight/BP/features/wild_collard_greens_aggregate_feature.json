@@ -1,0 +1,13 @@
+{
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+        "description": {
+            "identifier": "braziliandelight:wild_collard_greens_aggregate_feature"
+        },
+        "features": [
+            "braziliandelight:scatter_coarse_dirt_feature",
+            "braziliandelight:scatter_wild_collard_greens_feature",
+            "braziliandelight:scatter_short_grass_feature"
+        ]
+    }
+}

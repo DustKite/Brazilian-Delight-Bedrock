@@ -65,7 +65,7 @@
     "components": {
       "minecraft:material_instances": {
         "*": {
-          "texture": "coconut_drink",
+          "texture": "braziliandelight:coconut_drink",
           "render_method": "alpha_test_single_sided"
         }
       },

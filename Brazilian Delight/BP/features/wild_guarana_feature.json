@@ -1,0 +1,20 @@
+{
+    "format_version": "1.20.20",
+    "minecraft:structure_template_feature": {
+        "description": {
+            "identifier": "braziliandelight:wild_guarana_feature"
+        },
+        "structure_name": "mystructure:wild_guarana",
+        "adjustment_radius": 0,
+        "facing_direction": "random",
+        "constraints": {
+            "unburied": {},
+            "grounded": {},
+            "block_intersection": {
+                "block_whitelist": [
+                    "minecraft:air"
+                ]
+            }
+        }
+    }
+}

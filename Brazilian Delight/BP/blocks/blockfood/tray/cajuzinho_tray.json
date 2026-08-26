@@ -187,16 +187,16 @@
       },
       "minecraft:material_instances": {
         "*": {
-          "texture": "cajuzinho_tray_parts"
+          "texture": "braziliandelight:cajuzinho_tray_parts"
         },
         "parts": {
-          "texture": "cajuzinho_tray_parts"
+          "texture": "braziliandelight:cajuzinho_tray_parts"
         },
         "tray_bottom": {
-          "texture": "tray_bottom"
+          "texture": "braziliandelight:tray_bottom"
         },
         "tray_top": {
-          "texture": "tray_top"
+          "texture": "braziliandelight:tray_top"
         }
       }
     }

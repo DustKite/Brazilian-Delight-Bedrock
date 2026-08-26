@@ -1,0 +1,41 @@
+{
+    "format_version": "1.26.0",
+    "minecraft:item": {
+        "components": {
+            "minecraft:use_modifiers": {
+                "use_duration": 1.6,
+                "movement_modifier": 0.4
+            },
+            "minecraft:max_stack_size": 64,
+            "minecraft:food": {
+                "nutrition": 1,
+                "saturation_modifier": 0.2,
+                "can_always_eat": false
+            },
+            "minecraft:compostable": {
+                "composting_chance": 18
+            },
+            "minecraft:block_placer": {
+                "block": "braziliandelight:garlic_crop"
+            },
+            "minecraft:tags": {
+                "tags": [
+                    "farmersdelight:is_garlic_clove"
+                ]
+            },
+            "minecraft:use_animation": "eat",
+            "minecraft:icon": {
+                "textures": {
+                    "default": "braziliandelight:garlic_clove"
+                }
+            }
+        },
+        "description": {
+            "identifier": "braziliandelight:garlic_clove",
+            "menu_category": {
+                "category": "nature",
+                "group": "farmersdelight:itemGroup.name.seed"
+            }
+        }
+    }
+}

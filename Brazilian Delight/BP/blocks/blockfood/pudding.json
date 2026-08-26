@@ -171,31 +171,31 @@
       },
       "minecraft:material_instances": {
         "*": {
-          "texture": "pudding_top",
+          "texture": "braziliandelight:pudding_top",
           "render_method": "alpha_test"
         },
         "pudding_inner": {
-          "texture": "pudding_inner",
+          "texture": "braziliandelight:pudding_inner",
           "render_method": "alpha_test"
         },
         "pudding_side": {
-          "texture": "pudding_side",
+          "texture": "braziliandelight:pudding_side",
           "render_method": "alpha_test"
         },
         "pudding_top": {
-          "texture": "pudding_top",
+          "texture": "braziliandelight:pudding_top",
           "render_method": "alpha_test"
         },
         "pudding_bottom": {
-          "texture": "pudding_bottom",
+          "texture": "braziliandelight:pudding_bottom",
           "render_method": "alpha_test"
         },
         "tray_top": {
-          "texture": "tray_top",
+          "texture": "braziliandelight:tray_top",
           "render_method": "alpha_test"
         },
         "tray_bottom": {
-          "texture": "tray_bottom",
+          "texture": "braziliandelight:tray_bottom",
           "render_method": "alpha_test"
         }
       }

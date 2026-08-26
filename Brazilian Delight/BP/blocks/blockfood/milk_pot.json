@@ -1,0 +1,210 @@
+{
+    "format_version": "1.26.0",
+    "minecraft:block": {
+        "description": {
+            "identifier": "braziliandelight:milk_pot",
+            "states": {
+                "braziliandelight:direction": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            "traits": {
+                "minecraft:placement_direction": {
+                    "enabled_states": [
+                        "minecraft:cardinal_direction"
+                    ],
+                    "y_rotation_offset": 0.0
+                }
+            }
+        },
+        "permutations": [
+            {
+                "condition": "query.block_state('braziliandelight:direction') == 0",
+                "components": {
+                    "minecraft:geometry": "geometry.braziliandelight_heavy_pot_east"
+                }
+            },
+            {
+                "condition": "query.block_state('braziliandelight:direction') == 1",
+                "components": {
+                    "minecraft:loot": "loot_tables/braziliandelight/blockfood/pot.json",
+                    "minecraft:geometry": "geometry.braziliandelight_heavy_pot_south"
+                }
+            },
+            {
+                "condition": "query.block_state('braziliandelight:direction') == 2",
+                "components": {
+                    "minecraft:loot": "loot_tables/braziliandelight/blockfood/pot.json",
+                    "minecraft:geometry": "geometry.braziliandelight_heavy_pot"
+                }
+            },
+            {
+                "condition": "query.block_state('braziliandelight:direction') == 3",
+                "components": {
+                    "minecraft:loot": "loot_tables/braziliandelight/blockfood/pot.json",
+                    "minecraft:geometry": "geometry.braziliandelight_heavy_pot_north"
+                }
+            },
+            {
+                "condition": "query.block_state('braziliandelight:direction') == 4",
+                "components": {
+                    "minecraft:loot": "loot_tables/braziliandelight/blockfood/pot.json",
+                    "minecraft:material_instances": {
+                        "*": {
+                            "texture": "braziliandelight:heavy_cream_still",
+                            "render_method": "alpha_test"
+                        },
+                        "inside": {
+                            "texture": "braziliandelight:heavy_cream_still",
+                            "render_method": "alpha_test"
+                        },
+                        "side": {
+                            "texture": "braziliandelight:cooking_pot_side",
+                            "render_method": "alpha_test"
+                        },
+                        "top": {
+                            "texture": "braziliandelight:cooking_pot_top",
+                            "render_method": "alpha_test"
+                        },
+                        "bottom": {
+                            "texture": "braziliandelight:cooking_pot_bottom",
+                            "render_method": "alpha_test"
+                        },
+                        "hollow": {
+                            "texture": "braziliandelight:cooking_pot_hollow",
+                            "render_method": "alpha_test"
+                        },
+                        "parts": {
+                            "texture": "braziliandelight:cooking_pot_parts",
+                            "render_method": "alpha_test"
+                        }
+                    },
+                    "minecraft:geometry": "geometry.braziliandelight_heavy_pot_east"
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:cardinal_direction') == 'north'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            180,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:cardinal_direction') == 'south'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:cardinal_direction') == 'west'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            270,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:cardinal_direction') == 'east'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            90,
+                            0
+                        ]
+                    }
+                }
+            }
+        ],
+        "components": {
+            "minecraft:connection_rule": {
+                "accepts_connections_from": "none"
+            },
+            "minecraft:loot": "loot_tables/braziliandelight/blockfood/pot.json",
+            "braziliandelight:cooking_pot": {},
+            "minecraft:collision_box": {
+                "origin": [
+                    -6.0,
+                    0.0,
+                    -6.0
+                ],
+                "size": [
+                    12.0,
+                    10.0,
+                    12.0
+                ]
+            },
+            "minecraft:selection_box": {
+                "origin": [
+                    -6.0,
+                    0.0,
+                    -6.0
+                ],
+                "size": [
+                    12.0,
+                    10.0,
+                    12.0
+                ]
+            },
+            "minecraft:geometry": "geometry.braziliandelight_heavy_pot_east",
+            "minecraft:redstone_conductivity": {
+                "allows_wire_to_step_down": false
+            },
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 1
+            },
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 6
+            },
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "braziliandelight:milk_still",
+                    "render_method": "alpha_test"
+                },
+                "inside": {
+                    "texture": "braziliandelight:milk_still",
+                    "render_method": "alpha_test"
+                },
+                "side": {
+                    "texture": "braziliandelight:cooking_pot_side",
+                    "render_method": "alpha_test"
+                },
+                "top": {
+                    "texture": "braziliandelight:cooking_pot_top",
+                    "render_method": "alpha_test"
+                },
+                "bottom": {
+                    "texture": "braziliandelight:cooking_pot_bottom",
+                    "render_method": "alpha_test"
+                },
+                "hollow": {
+                    "texture": "braziliandelight:cooking_pot_hollow",
+                    "render_method": "alpha_test"
+                },
+                "parts": {
+                    "texture": "braziliandelight:cooking_pot_parts",
+                    "render_method": "alpha_test"
+                }
+            }
+        }
+    }
+}

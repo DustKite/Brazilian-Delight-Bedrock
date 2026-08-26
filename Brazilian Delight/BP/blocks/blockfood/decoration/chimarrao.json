@@ -65,7 +65,7 @@
     "components": {
       "minecraft:material_instances": {
         "*": {
-          "texture": "chimarrao",
+          "texture": "braziliandelight:chimarrao",
           "render_method": "alpha_test"
         }
       },

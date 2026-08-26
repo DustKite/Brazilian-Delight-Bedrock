@@ -6,6 +6,7 @@
     },
     "components": {
       "tag:farmersdelight:wild_crop": {},
+      "braziliandelight:yerba_mate_bush": {},
       "minecraft:destructible_by_mining": {
         "seconds_to_destroy": 0.0
       },
@@ -21,7 +22,7 @@
         "geometry": "geometry.cross_crop_pot",
         "material_instances": {
           "*": {
-            "texture": "yerba_mate_bush",
+            "texture": "braziliandelight:yerba_mate_bush",
             "render_method": "alpha_test",
             "ambient_occlusion": false,
             "face_dimming": false
@@ -34,7 +35,7 @@
       "minecraft:geometry": "minecraft:geometry.cross",
       "minecraft:material_instances": {
         "*": {
-          "texture": "yerba_mate_bush",
+          "texture": "braziliandelight:yerba_mate_bush",
           "render_method": "alpha_test_single_sided",
           "ambient_occlusion": false,
           "face_dimming": false

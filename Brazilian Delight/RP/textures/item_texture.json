@@ -32,9 +32,6 @@
     "braziliandelight:black_beans": {
       "textures": "textures/items/braziliandelight/black_beans"
     },
-    "braziliandelight:brazilian_breakfast": {
-      "textures": "textures/items/braziliandelight/brazilian_breakfast"
-    },
     "braziliandelight:brazilian_dinner": {
       "textures": "textures/items/braziliandelight/brazilian_dinner"
     },
@@ -298,12 +295,6 @@
     },
     "braziliandelight:minas_cheese_slice": {
       "textures": "textures/items/braziliandelight/minas_cheese_slice"
-    },
-    "braziliandelight:pastel": {
-      "textures": "textures/items/braziliandelight/pastel"
-    },
-    "braziliandelight:pastel_dough": {
-      "textures": "textures/items/braziliandelight/pastel_dough"
     },
     "braziliandelight:peanut": {
       "textures": "textures/items/braziliandelight/peanut"

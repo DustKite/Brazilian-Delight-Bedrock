@@ -11,13 +11,13 @@
     "components": {
       "minecraft:material_instances": {
         "*": {
-          "texture": "garlic_bulb_crate_side"
+          "texture": "braziliandelight:garlic_bulb_crate_side"
         },
         "up": {
-          "texture": "garlic_bulb_crate_top"
+          "texture": "braziliandelight:garlic_bulb_crate_top"
         },
         "down": {
-          "texture": "crate_bottom"
+          "texture": "braziliandelight:crate_bottom"
         }
       },
       "minecraft:destructible_by_mining": {

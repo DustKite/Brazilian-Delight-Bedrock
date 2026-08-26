@@ -11,13 +11,13 @@
     "components": {
       "minecraft:material_instances": {
         "*": {
-          "texture": "golden_coconut_crate_side"
+          "texture": "braziliandelight:golden_coconut_crate_side"
         },
         "up": {
-          "texture": "golden_coconut_crate_top"
+          "texture": "braziliandelight:golden_coconut_crate_top"
         },
         "down": {
-          "texture": "crate_bottom"
+          "texture": "braziliandelight:crate_bottom"
         }
       },
       "minecraft:destructible_by_mining": {

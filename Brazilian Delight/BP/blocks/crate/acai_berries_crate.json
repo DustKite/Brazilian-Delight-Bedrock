@@ -11,13 +11,13 @@
     "components": {
       "minecraft:material_instances": {
         "*": {
-          "texture": "acai_berries_crate_side"
+          "texture": "braziliandelight:acai_berries_crate_side"
         },
         "up": {
-          "texture": "acai_berries_crate_top"
+          "texture": "braziliandelight:acai_berries_crate_top"
         },
         "down": {
-          "texture": "crate_bottom"
+          "texture": "braziliandelight:crate_bottom"
         }
       },
       "minecraft:destructible_by_mining": {

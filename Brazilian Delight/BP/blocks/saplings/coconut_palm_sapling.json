@@ -1,0 +1,167 @@
+{
+	"format_version": "1.26.0",
+	"minecraft:block": {
+		"description": {
+			"identifier": "braziliandelight:coconut_palm_sapling",
+			"states": {
+				"farmersdelight:growth": [
+					0,
+					1
+				]
+			}
+		},
+		"components": {
+			"minecraft:support": {
+				"shape": "stair"
+			},
+			"minecraft:precipitation_interactions": {
+				"precipitation_behavior": "none"
+			},
+			"minecraft:connection_rule": {
+				"accepts_connections_from": "none"
+			},
+			"minecraft:flower_pottable": {},
+			"minecraft:tick": {
+				"looping": true,
+				"interval_range": [
+					1100,
+					1600
+				]
+			},
+			"minecraft:movable": {
+				"movement_type": "popped"
+			},
+			"minecraft:collision_box": false,
+			"minecraft:selection_box": {
+				"origin": [
+					-6,
+					0,
+					-6
+				],
+				"size": [
+					12,
+					12,
+					12
+				]
+			},
+			"minecraft:geometry": "minecraft:geometry.cross",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "braziliandelight:coconut_palm_sapling",
+					"render_method": "alpha_test_single_sided",
+					"face_dimming": false,
+					"ambient_occlusion": true
+				}
+			},
+			"minecraft:light_dampening": 0,
+			"minecraft:placement_filter": {
+				"conditions": [
+					{
+						"block_filter": [
+							{
+								"tags": "q.any_tag('dirt', 'sand')"
+							}
+						],
+						"allowed_faces": [
+							"up"
+						]
+					}
+				]
+			},
+			"minecraft:destructible_by_explosion": {
+				"explosion_resistance": 0
+			},
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0
+			},
+			"braziliandelight:sapling": {
+				"structures": [
+					"braziliandelight:coconut_palm_1_feature",
+					"braziliandelight:coconut_palm_2_feature",
+					"braziliandelight:coconut_palm_3_feature",
+					"braziliandelight:coconut_palm_4_feature",
+					"braziliandelight:coconut_palm_5_feature",
+					"braziliandelight:coconut_palm_6_feature",
+					"braziliandelight:coconut_palm_7_feature",
+					"braziliandelight:coconut_palm_8_feature",
+					"braziliandelight:coconut_palm_9_feature",
+					"braziliandelight:coconut_palm_10_feature"
+				],
+				"structure_offsets": [
+					[
+						3,
+						0,
+						7
+					],
+					[
+						3,
+						0,
+						7
+					],
+					[
+						3,
+						0,
+						8
+					],
+					[
+						1,
+						0,
+						3
+					],
+					[
+						3,
+						0,
+						1
+					],
+					[
+						4,
+						0,
+						3
+					],
+					[
+						3,
+						0,
+						1
+					],
+					[
+						1,
+						0,
+						3
+					],
+					[
+						3,
+						0,
+						3
+					],
+					[
+						7,
+						0,
+						3
+					]
+				],
+				"structure_weights": [
+					1,
+					5,
+					5,
+					5,
+					5,
+					5,
+					5,
+					5,
+					5,
+					5
+				]
+			},
+			"minecraft:liquid_detection": {
+				"detection_rules": [
+					{
+						"can_contain_liquid": true,
+						"liquid_type": "water",
+						"on_liquid_touches": "popped"
+					}
+				]
+			},
+			"tag:plant": {}
+		}
+	}
+}

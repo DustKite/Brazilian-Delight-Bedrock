@@ -11,16 +11,16 @@
     "components": {
       "minecraft:material_instances": {
         "*": {
-          "texture": "bag_side"
+          "texture": "braziliandelight:bag_side"
         },
         "west": {
-          "texture": "bag_side_tied"
+          "texture": "braziliandelight:bag_side_tied"
         },
         "up": {
-          "texture": "peanut_bag_top"
+          "texture": "braziliandelight:peanut_bag_top"
         },
         "down": {
-          "texture": "bag_bottom"
+          "texture": "braziliandelight:bag_bottom"
         }
       },
       "minecraft:destructible_by_mining": {

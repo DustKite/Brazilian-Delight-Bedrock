@@ -5,7 +5,16 @@
             "entries": [
                 {
                     "type": "item",
-                    "name": "braziliandelight:peanut"
+                    "name": "braziliandelight:peanut",
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 2,
+                                "max": 4
+                            }
+                        }
+                    ]
                 }
             ]
         }

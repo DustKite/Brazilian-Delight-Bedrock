@@ -65,7 +65,7 @@
     "components": {
       "minecraft:material_instances": {
         "*": {
-          "texture": "caipirinha",
+          "texture": "braziliandelight:caipirinha",
           "render_method": "alpha_test"
         }
       },

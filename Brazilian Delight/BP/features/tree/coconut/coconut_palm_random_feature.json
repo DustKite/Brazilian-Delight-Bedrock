@@ -1,0 +1,50 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:weighted_random_feature": {
+    "description": {
+      "identifier": "braziliandelight:coconut_palm_random_feature"
+    },
+    "features": [
+      [
+        "braziliandelight:coconut_palm_1_feature",
+        1
+      ],
+      [
+        "braziliandelight:coconut_palm_2_feature",
+        2
+      ],
+      [
+        "braziliandelight:coconut_palm_3_feature",
+        2
+      ],
+      [
+        "braziliandelight:coconut_palm_4_feature",
+        2
+      ],
+      [
+        "braziliandelight:coconut_palm_5_feature",
+        2
+      ],
+      [
+        "braziliandelight:coconut_palm_6_feature",
+        2
+      ],
+      [
+        "braziliandelight:coconut_palm_7_feature",
+        2
+      ],
+      [
+        "braziliandelight:coconut_palm_8_feature",
+        2
+      ],
+      [
+        "braziliandelight:coconut_palm_9_feature",
+        2
+      ],
+      [
+        "braziliandelight:coconut_palm_10_feature",
+        2
+      ]
+    ]
+  }
+}

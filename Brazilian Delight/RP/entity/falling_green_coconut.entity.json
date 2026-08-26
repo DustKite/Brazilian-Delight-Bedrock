@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "braziliandelight:falling_green_coconut",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/blocks/braziliandelight/green_coconut"
+      },
+      "geometry": {
+        "default": "geometry.braziliandelight_coconut_block"
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ]
+    }
+  }
+}

@@ -65,19 +65,19 @@
     "components": {
       "minecraft:material_instances": {
         "*": {
-          "texture": "fried_fish_with_acai",
+          "texture": "braziliandelight:fried_fish_with_acai",
           "render_method": "alpha_test_single_sided"
         },
         "0": {
-          "texture": "fried_fish_with_acai",
+          "texture": "braziliandelight:fried_fish_with_acai",
           "render_method": "alpha_test_single_sided"
         },
         "1": {
-          "texture": "tray_bottom",
+          "texture": "braziliandelight:tray_bottom",
           "render_method": "alpha_test_single_sided"
         },
         "2": {
-          "texture": "tray_top",
+          "texture": "braziliandelight:tray_top",
           "render_method": "alpha_test_single_sided"
         }
       },

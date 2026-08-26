@@ -2,7 +2,8 @@
     "format_version": "1.26.0",
     "minecraft:item": {
         "components": {
-            "minecraft:max_stack_size": 16,
+            "minecraft:max_stack_size": 64,
+            "minecraft:allow_off_hand": true,
             "minecraft:icon": {
                 "textures": {
                     "default": "braziliandelight:brazil_flag"
@@ -12,7 +13,7 @@
         "description": {
             "identifier": "braziliandelight:brazil_flag",
             "menu_category": {
-                "category": "equipment"
+                "category": "items"
             }
         }
     }

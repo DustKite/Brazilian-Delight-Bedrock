@@ -1,0 +1,16 @@
+{
+    "format_version": "1.20.20",
+    "minecraft:single_block_feature": {
+        "description": {
+            "identifier": "braziliandelight:coarse_dirt_feature"
+        },
+        "places_block": "minecraft:coarse_dirt",
+        "enforce_survivability_rules": false,
+        "enforce_placement_rules": false,
+        "may_replace": [
+            {
+                "tags": "q.any_tag('dirt','sand')"
+            }
+        ]
+    }
+}

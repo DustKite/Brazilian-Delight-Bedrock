@@ -65,15 +65,15 @@
     "components": {
       "minecraft:material_instances": {
         "*": {
-          "texture": "quindim",
+          "texture": "braziliandelight:quindim",
           "render_method": "alpha_test"
         },
         "0": {
-          "texture": "quindim",
+          "texture": "braziliandelight:quindim",
           "render_method": "alpha_test"
         },
         "1": {
-          "texture": "small_tray",
+          "texture": "braziliandelight:small_tray",
           "render_method": "alpha_test"
         }
       },

@@ -1,0 +1,30 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:weighted_random_feature": {
+    "description": {
+      "identifier": "braziliandelight:lemon_tree_random_feature"
+    },
+    "features": [
+      [
+        "braziliandelight:lemon_tree_1_feature",
+        1
+      ],
+      [
+        "braziliandelight:lemon_tree_2_feature",
+        1
+      ],
+      [
+        "braziliandelight:lemon_tree_3_feature",
+        1
+      ],
+      [
+        "braziliandelight:lemon_tree_4_feature",
+        1
+      ],
+      [
+        "braziliandelight:lemon_tree_5_feature",
+        1
+      ]
+    ]
+  }
+}

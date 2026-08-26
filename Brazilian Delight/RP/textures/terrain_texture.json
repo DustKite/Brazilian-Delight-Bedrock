@@ -1,826 +1,826 @@
 {
   "texture_data": {
-    "acai_berries_crate_side": {
-      "textures": "textures/items/braziliandelight/acai_berries_crate_side"
+    "braziliandelight:acai_berries_crate_side": {
+      "textures": "textures/blocks/braziliandelight/acai_berries_crate_side"
     },
-    "acai_berries_crate_top": {
-      "textures": "textures/items/braziliandelight/acai_berries_crate_top"
+    "braziliandelight:acai_berries_crate_top": {
+      "textures": "textures/blocks/braziliandelight/acai_berries_crate_top"
     },
-    "acai_palm_leaves": {
-      "textures": "textures/items/braziliandelight/acai_palm_leaves"
+    "braziliandelight:acai_palm_leaves": {
+      "textures": "textures/blocks/braziliandelight/acai_palm_leaves"
     },
-    "acai_palm_sapling": {
-      "textures": "textures/items/braziliandelight/acai_palm_sapling"
+    "braziliandelight:acai_palm_sapling": {
+      "textures": "textures/blocks/braziliandelight/acai_palm_sapling"
     },
-    "bag_bottom": {
-      "textures": "textures/items/braziliandelight/bag_bottom"
+    "braziliandelight:bag_bottom": {
+      "textures": "textures/blocks/braziliandelight/bag_bottom"
     },
-    "bag_side": {
-      "textures": "textures/items/braziliandelight/bag_side"
+    "braziliandelight:bag_side": {
+      "textures": "textures/blocks/braziliandelight/bag_side"
     },
-    "bag_side_tied": {
-      "textures": "textures/items/braziliandelight/bag_side_tied"
+    "braziliandelight:bag_side_tied": {
+      "textures": "textures/blocks/braziliandelight/bag_side_tied"
     },
-    "bean_pod_crate_side": {
-      "textures": "textures/items/braziliandelight/bean_pod_crate_side"
+    "braziliandelight:bean_pod_crate_side": {
+      "textures": "textures/blocks/braziliandelight/bean_pod_crate_side"
     },
-    "bean_pod_crate_top": {
-      "textures": "textures/items/braziliandelight/bean_pod_crate_top"
+    "braziliandelight:bean_pod_crate_top": {
+      "textures": "textures/blocks/braziliandelight/bean_pod_crate_top"
     },
-    "beijinho_tray_parts": {
-      "textures": "textures/items/braziliandelight/beijinho_tray_parts"
+    "braziliandelight:beijinho_tray_parts": {
+      "textures": "textures/blocks/braziliandelight/beijinho_tray_parts"
     },
-    "black_beans_bag_top": {
-      "textures": "textures/items/braziliandelight/black_beans_bag_top"
+    "braziliandelight:black_beans_bag_top": {
+      "textures": "textures/blocks/braziliandelight/black_beans_bag_top"
     },
-    "brigadeiro_balls_tray_parts": {
-      "textures": "textures/items/braziliandelight/brigadeiro_balls_tray_parts"
+    "braziliandelight:brigadeiro_balls_tray_parts": {
+      "textures": "textures/blocks/braziliandelight/brigadeiro_balls_tray_parts"
     },
-    "budding_acai_palm_leaves": {
-      "textures": "textures/items/braziliandelight/budding_acai_palm_leaves"
+    "braziliandelight:budding_acai_palm_leaves": {
+      "textures": "textures/blocks/braziliandelight/budding_acai_palm_leaves"
     },
-    "budding_coconut_palm_leaves": {
-      "textures": "textures/items/braziliandelight/budding_coconut_palm_leaves"
+    "braziliandelight:budding_coconut_palm_leaves": {
+      "textures": "textures/blocks/braziliandelight/budding_coconut_palm_leaves"
     },
-    "budding_lemon_leaves": {
-      "textures": "textures/items/braziliandelight/budding_lemon_leaves"
+    "braziliandelight:budding_lemon_leaves": {
+      "textures": "textures/blocks/braziliandelight/budding_lemon_leaves"
     },
-    "budding_lemon_leaves_stage1": {
-      "textures": "textures/items/braziliandelight/budding_lemon_leaves_stage1"
+    "braziliandelight:budding_lemon_leaves_stage1": {
+      "textures": "textures/blocks/braziliandelight/budding_lemon_leaves_stage1"
     },
-    "budding_lemon_leaves_stage2": {
-      "textures": "textures/items/braziliandelight/budding_lemon_leaves_stage2"
+    "braziliandelight:budding_lemon_leaves_stage2": {
+      "textures": "textures/blocks/braziliandelight/budding_lemon_leaves_stage2"
     },
-    "budding_lemon_leaves_stage3": {
-      "textures": "textures/items/braziliandelight/budding_lemon_leaves_stage3"
+    "braziliandelight:budding_lemon_leaves_stage3": {
+      "textures": "textures/blocks/braziliandelight/budding_lemon_leaves_stage3"
     },
-    "caipirinha": {
-      "textures": "textures/items/braziliandelight/caipirinha"
+    "braziliandelight:caipirinha": {
+      "textures": "textures/blocks/braziliandelight/caipirinha"
     },
-    "cajuzinho_tray_parts": {
-      "textures": "textures/items/braziliandelight/cajuzinho_tray_parts"
+    "braziliandelight:cajuzinho_tray_parts": {
+      "textures": "textures/blocks/braziliandelight/cajuzinho_tray_parts"
     },
-    "canjica_pot_inside": {
-      "textures": "textures/items/braziliandelight/canjica_pot_inside"
+    "braziliandelight:canjica_pot_inside": {
+      "textures": "textures/blocks/braziliandelight/canjica_pot_inside"
     },
-    "carioca_beans_bag_top": {
-      "textures": "textures/items/braziliandelight/carioca_beans_bag_top"
+    "braziliandelight:carioca_beans_bag_top": {
+      "textures": "textures/blocks/braziliandelight/carioca_beans_bag_top"
     },
-    "carrot_cake_bottom": {
-      "textures": "textures/items/braziliandelight/carrot_cake_bottom"
+    "braziliandelight:carrot_cake_bottom": {
+      "textures": "textures/blocks/braziliandelight/carrot_cake_bottom"
     },
-    "carrot_cake_inside": {
-      "textures": "textures/items/braziliandelight/carrot_cake_inside"
+    "braziliandelight:carrot_cake_inside": {
+      "textures": "textures/blocks/braziliandelight/carrot_cake_inside"
     },
-    "carrot_cake_side": {
-      "textures": "textures/items/braziliandelight/carrot_cake_side"
+    "braziliandelight:carrot_cake_side": {
+      "textures": "textures/blocks/braziliandelight/carrot_cake_side"
     },
-    "carrot_cake_top": {
-      "textures": "textures/items/braziliandelight/carrot_cake_top"
+    "braziliandelight:carrot_cake_top": {
+      "textures": "textures/blocks/braziliandelight/carrot_cake_top"
     },
-    "carrot_cake_with_chocolate_bottom": {
-      "textures": "textures/items/braziliandelight/carrot_cake_with_chocolate_bottom"
+    "braziliandelight:carrot_cake_with_chocolate_bottom": {
+      "textures": "textures/blocks/braziliandelight/carrot_cake_with_chocolate_bottom"
     },
-    "carrot_cake_with_chocolate_inside": {
-      "textures": "textures/items/braziliandelight/carrot_cake_with_chocolate_inside"
+    "braziliandelight:carrot_cake_with_chocolate_inside": {
+      "textures": "textures/blocks/braziliandelight/carrot_cake_with_chocolate_inside"
     },
-    "carrot_cake_with_chocolate_side": {
-      "textures": "textures/items/braziliandelight/carrot_cake_with_chocolate_side"
+    "braziliandelight:carrot_cake_with_chocolate_side": {
+      "textures": "textures/blocks/braziliandelight/carrot_cake_with_chocolate_side"
     },
-    "carrot_cake_with_chocolate_top": {
-      "textures": "textures/items/braziliandelight/carrot_cake_with_chocolate_top"
+    "braziliandelight:carrot_cake_with_chocolate_top": {
+      "textures": "textures/blocks/braziliandelight/carrot_cake_with_chocolate_top"
     },
-    "cassava_crate_side": {
-      "textures": "textures/items/braziliandelight/cassava_crate_side"
+    "braziliandelight:cassava_crate_side": {
+      "textures": "textures/blocks/braziliandelight/cassava_crate_side"
     },
-    "cassava_crate_top": {
-      "textures": "textures/items/braziliandelight/cassava_crate_top"
+    "braziliandelight:cassava_crate_top": {
+      "textures": "textures/blocks/braziliandelight/cassava_crate_top"
     },
-    "chicken_pot_pie_bottom": {
-      "textures": "textures/items/braziliandelight/chicken_pot_pie_bottom"
+    "braziliandelight:chicken_pot_pie_bottom": {
+      "textures": "textures/blocks/braziliandelight/chicken_pot_pie_bottom"
     },
-    "chicken_pot_pie_inner": {
-      "textures": "textures/items/braziliandelight/chicken_pot_pie_inner"
+    "braziliandelight:chicken_pot_pie_inner": {
+      "textures": "textures/blocks/braziliandelight/chicken_pot_pie_inner"
     },
-    "chicken_pot_pie_side": {
-      "textures": "textures/items/braziliandelight/chicken_pot_pie_side"
+    "braziliandelight:chicken_pot_pie_side": {
+      "textures": "textures/blocks/braziliandelight/chicken_pot_pie_side"
     },
-    "chicken_pot_pie_top": {
-      "textures": "textures/items/braziliandelight/chicken_pot_pie_top"
+    "braziliandelight:chicken_pot_pie_top": {
+      "textures": "textures/blocks/braziliandelight/chicken_pot_pie_top"
     },
-    "chimarrao": {
-      "textures": "textures/items/braziliandelight/chimarrao"
+    "braziliandelight:chimarrao": {
+      "textures": "textures/blocks/braziliandelight/chimarrao"
     },
-    "chocolate_love_apple_tray_parts": {
-      "textures": "textures/items/braziliandelight/chocolate_love_apple_tray_parts"
+    "braziliandelight:chocolate_love_apple_tray_parts": {
+      "textures": "textures/blocks/braziliandelight/chocolate_love_apple_tray_parts"
     },
-    "coconut": {
-      "textures": "textures/items/braziliandelight/coconut"
+    "braziliandelight:coconut": {
+      "textures": "textures/blocks/braziliandelight/coconut"
     },
-    "coconut_crate_side": {
-      "textures": "textures/items/braziliandelight/coconut_crate_side"
+    "braziliandelight:coconut_crate_side": {
+      "textures": "textures/blocks/braziliandelight/coconut_crate_side"
     },
-    "coconut_crate_top": {
-      "textures": "textures/items/braziliandelight/coconut_crate_top"
+    "braziliandelight:coconut_crate_top": {
+      "textures": "textures/blocks/braziliandelight/coconut_crate_top"
     },
-    "coconut_drink": {
-      "textures": "textures/items/braziliandelight/coconut_drink"
+    "braziliandelight:coconut_drink": {
+      "textures": "textures/blocks/braziliandelight/coconut_drink"
     },
-    "coconut_palm_leaves": {
-      "textures": "textures/items/braziliandelight/coconut_palm_leaves"
+    "braziliandelight:coconut_palm_leaves": {
+      "textures": "textures/blocks/braziliandelight/coconut_palm_leaves"
     },
-    "coconut_palm_sapling": {
-      "textures": "textures/items/braziliandelight/coconut_palm_sapling"
+    "braziliandelight:coconut_palm_sapling": {
+      "textures": "textures/blocks/braziliandelight/coconut_palm_sapling"
     },
-    "coffee_beans_bag_top": {
-      "textures": "textures/items/braziliandelight/coffee_beans_bag_top"
+    "braziliandelight:coffee_beans_bag_top": {
+      "textures": "textures/blocks/braziliandelight/coffee_beans_bag_top"
     },
-    "coffee_berries_crate_side": {
-      "textures": "textures/items/braziliandelight/coffee_berries_crate_side"
+    "braziliandelight:coffee_berries_crate_side": {
+      "textures": "textures/blocks/braziliandelight/coffee_berries_crate_side"
     },
-    "coffee_berries_crate_top": {
-      "textures": "textures/items/braziliandelight/coffee_berries_crate_top"
+    "braziliandelight:coffee_berries_crate_top": {
+      "textures": "textures/blocks/braziliandelight/coffee_berries_crate_top"
     },
-    "collard_greens_crate_side": {
-      "textures": "textures/items/braziliandelight/collard_greens_crate_side"
+    "braziliandelight:collard_greens_crate_side": {
+      "textures": "textures/blocks/braziliandelight/collard_greens_crate_side"
     },
-    "collard_greens_crate_top": {
-      "textures": "textures/items/braziliandelight/collard_greens_crate_top"
+    "braziliandelight:collard_greens_crate_top": {
+      "textures": "textures/blocks/braziliandelight/collard_greens_crate_top"
     },
-    "cooking_pot_bottom": {
-      "textures": "textures/items/braziliandelight/cooking_pot_bottom"
+    "braziliandelight:cooking_pot_bottom": {
+      "textures": "textures/blocks/braziliandelight/cooking_pot_bottom"
     },
-    "cooking_pot_hollow": {
-      "textures": "textures/items/braziliandelight/cooking_pot_hollow"
+    "braziliandelight:cooking_pot_hollow": {
+      "textures": "textures/blocks/braziliandelight/cooking_pot_hollow"
     },
-    "cooking_pot_parts": {
-      "textures": "textures/items/braziliandelight/cooking_pot_parts"
+    "braziliandelight:cooking_pot_parts": {
+      "textures": "textures/blocks/braziliandelight/cooking_pot_parts"
     },
-    "cooking_pot_side": {
-      "textures": "textures/items/braziliandelight/cooking_pot_side"
+    "braziliandelight:cooking_pot_side": {
+      "textures": "textures/blocks/braziliandelight/cooking_pot_side"
     },
-    "cooking_pot_top": {
-      "textures": "textures/items/braziliandelight/cooking_pot_top"
+    "braziliandelight:cooking_pot_top": {
+      "textures": "textures/blocks/braziliandelight/cooking_pot_top"
     },
-    "corn_crate_side": {
-      "textures": "textures/items/braziliandelight/corn_crate_side"
+    "braziliandelight:corn_crate_side": {
+      "textures": "textures/blocks/braziliandelight/corn_crate_side"
     },
-    "corn_crate_top": {
-      "textures": "textures/items/braziliandelight/corn_crate_top"
+    "braziliandelight:corn_crate_top": {
+      "textures": "textures/blocks/braziliandelight/corn_crate_top"
     },
-    "crate_bottom": {
-      "textures": "textures/items/braziliandelight/crate_bottom"
+    "braziliandelight:crate_bottom": {
+      "textures": "textures/blocks/braziliandelight/crate_bottom"
     },
-    "cuzcuz_paulista_bottom": {
-      "textures": "textures/items/braziliandelight/cuzcuz_paulista_bottom"
+    "braziliandelight:cuzcuz_paulista_bottom": {
+      "textures": "textures/blocks/braziliandelight/cuzcuz_paulista_bottom"
     },
-    "cuzcuz_paulista_inner": {
-      "textures": "textures/items/braziliandelight/cuzcuz_paulista_inner"
+    "braziliandelight:cuzcuz_paulista_inner": {
+      "textures": "textures/blocks/braziliandelight/cuzcuz_paulista_inner"
     },
-    "cuzcuz_paulista_side": {
-      "textures": "textures/items/braziliandelight/cuzcuz_paulista_side"
+    "braziliandelight:cuzcuz_paulista_side": {
+      "textures": "textures/blocks/braziliandelight/cuzcuz_paulista_side"
     },
-    "cuzcuz_paulista_top": {
-      "textures": "textures/items/braziliandelight/cuzcuz_paulista_top"
+    "braziliandelight:cuzcuz_paulista_top": {
+      "textures": "textures/blocks/braziliandelight/cuzcuz_paulista_top"
     },
-    "feijoada_pot_inside": {
-      "textures": "textures/items/braziliandelight/feijoada_pot_inside"
+    "braziliandelight:feijoada_pot_inside": {
+      "textures": "textures/blocks/braziliandelight/feijoada_pot_inside"
     },
-    "fish_moqueca_pot_inside": {
-      "textures": "textures/items/braziliandelight/fish_moqueca_pot_inside"
+    "braziliandelight:fish_moqueca_pot_inside": {
+      "textures": "textures/blocks/braziliandelight/fish_moqueca_pot_inside"
     },
-    "fried_fish_with_acai": {
-      "textures": "textures/items/braziliandelight/fried_fish_with_acai"
+    "braziliandelight:fried_fish_with_acai": {
+      "textures": "textures/blocks/braziliandelight/fried_fish_with_acai"
     },
-    "garlic_bulb_crate_side": {
-      "textures": "textures/items/braziliandelight/garlic_bulb_crate_side"
+    "braziliandelight:garlic_bulb_crate_side": {
+      "textures": "textures/blocks/braziliandelight/garlic_bulb_crate_side"
     },
-    "garlic_bulb_crate_top": {
-      "textures": "textures/items/braziliandelight/garlic_bulb_crate_top"
+    "braziliandelight:garlic_bulb_crate_top": {
+      "textures": "textures/blocks/braziliandelight/garlic_bulb_crate_top"
     },
-    "golden_coconut": {
-      "textures": "textures/items/braziliandelight/golden_coconut"
+    "braziliandelight:golden_coconut": {
+      "textures": "textures/blocks/braziliandelight/golden_coconut"
     },
-    "golden_coconut_crate_side": {
-      "textures": "textures/items/braziliandelight/golden_coconut_crate_side"
+    "braziliandelight:golden_coconut_crate_side": {
+      "textures": "textures/blocks/braziliandelight/golden_coconut_crate_side"
     },
-    "golden_coconut_crate_top": {
-      "textures": "textures/items/braziliandelight/golden_coconut_crate_top"
+    "braziliandelight:golden_coconut_crate_top": {
+      "textures": "textures/blocks/braziliandelight/golden_coconut_crate_top"
     },
-    "green_coconut": {
-      "textures": "textures/items/braziliandelight/green_coconut"
+    "braziliandelight:green_coconut": {
+      "textures": "textures/blocks/braziliandelight/green_coconut"
     },
-    "green_coconut_crate_side": {
-      "textures": "textures/items/braziliandelight/green_coconut_crate_side"
+    "braziliandelight:green_coconut_crate_side": {
+      "textures": "textures/blocks/braziliandelight/green_coconut_crate_side"
     },
-    "green_coconut_crate_top": {
-      "textures": "textures/items/braziliandelight/green_coconut_crate_top"
+    "braziliandelight:green_coconut_crate_top": {
+      "textures": "textures/blocks/braziliandelight/green_coconut_crate_top"
     },
-    "green_soup_pot_inside": {
-      "textures": "textures/items/braziliandelight/green_soup_pot_inside"
+    "braziliandelight:green_soup_pot_inside": {
+      "textures": "textures/blocks/braziliandelight/green_soup_pot_inside"
     },
-    "guarana_fruit_crate_side": {
-      "textures": "textures/items/braziliandelight/guarana_fruit_crate_side"
+    "braziliandelight:guarana_fruit_crate_side": {
+      "textures": "textures/blocks/braziliandelight/guarana_fruit_crate_side"
     },
-    "guarana_fruit_crate_top": {
-      "textures": "textures/items/braziliandelight/guarana_fruit_crate_top"
+    "braziliandelight:guarana_fruit_crate_top": {
+      "textures": "textures/blocks/braziliandelight/guarana_fruit_crate_top"
     },
-    "heavy_cream_still": {
-      "textures": "textures/items/braziliandelight/heavy_cream_still"
+    "braziliandelight:heavy_cream_still": {
+      "textures": "textures/blocks/braziliandelight/heavy_cream_still"
     },
-    "lemon_crate_side": {
-      "textures": "textures/items/braziliandelight/lemon_crate_side"
+    "braziliandelight:lemon_crate_side": {
+      "textures": "textures/blocks/braziliandelight/lemon_crate_side"
     },
-    "lemon_crate_top": {
-      "textures": "textures/items/braziliandelight/lemon_crate_top"
+    "braziliandelight:lemon_crate_top": {
+      "textures": "textures/blocks/braziliandelight/lemon_crate_top"
     },
-    "lemon_leaves": {
-      "textures": "textures/items/braziliandelight/lemon_leaves"
+    "braziliandelight:lemon_leaves": {
+      "textures": "textures/blocks/braziliandelight/lemon_leaves"
     },
-    "lemon_sapling": {
-      "textures": "textures/items/braziliandelight/lemon_sapling"
+    "braziliandelight:lemon_sapling": {
+      "textures": "textures/blocks/braziliandelight/lemon_sapling"
     },
-    "milk_still": {
-      "textures": "textures/items/braziliandelight/milk_still"
+    "braziliandelight:milk_still": {
+      "textures": "textures/blocks/braziliandelight/milk_still"
     },
-    "minas_cheese_bottom": {
-      "textures": "textures/items/braziliandelight/minas_cheese_bottom"
+    "braziliandelight:minas_cheese_bottom": {
+      "textures": "textures/blocks/braziliandelight/minas_cheese_bottom"
     },
-    "minas_cheese_inner": {
-      "textures": "textures/items/braziliandelight/minas_cheese_inner"
+    "braziliandelight:minas_cheese_inner": {
+      "textures": "textures/blocks/braziliandelight/minas_cheese_inner"
     },
-    "minas_cheese_side": {
-      "textures": "textures/items/braziliandelight/minas_cheese_side"
+    "braziliandelight:minas_cheese_side": {
+      "textures": "textures/blocks/braziliandelight/minas_cheese_side"
     },
-    "minas_cheese_still": {
-      "textures": "textures/items/braziliandelight/minas_cheese_still"
+    "braziliandelight:minas_cheese_still": {
+      "textures": "textures/blocks/braziliandelight/minas_cheese_still"
     },
-    "minas_cheese_top": {
-      "textures": "textures/items/braziliandelight/minas_cheese_top"
+    "braziliandelight:minas_cheese_top": {
+      "textures": "textures/blocks/braziliandelight/minas_cheese_top"
     },
-    "peanut_bag_top": {
-      "textures": "textures/items/braziliandelight/peanut_bag_top"
+    "braziliandelight:peanut_bag_top": {
+      "textures": "textures/blocks/braziliandelight/peanut_bag_top"
     },
-    "pudding_bottom": {
-      "textures": "textures/items/braziliandelight/pudding_bottom"
+    "braziliandelight:pudding_bottom": {
+      "textures": "textures/blocks/braziliandelight/pudding_bottom"
     },
-    "pudding_inner": {
-      "textures": "textures/items/braziliandelight/pudding_inner"
+    "braziliandelight:pudding_inner": {
+      "textures": "textures/blocks/braziliandelight/pudding_inner"
     },
-    "pudding_side": {
-      "textures": "textures/items/braziliandelight/pudding_side"
+    "braziliandelight:pudding_side": {
+      "textures": "textures/blocks/braziliandelight/pudding_side"
     },
-    "pudding_top": {
-      "textures": "textures/items/braziliandelight/pudding_top"
+    "braziliandelight:pudding_top": {
+      "textures": "textures/blocks/braziliandelight/pudding_top"
     },
-    "quindim": {
-      "textures": "textures/items/braziliandelight/quindim"
+    "braziliandelight:quindim": {
+      "textures": "textures/blocks/braziliandelight/quindim"
     },
-    "rope_top": {
-      "textures": "textures/items/braziliandelight/rope_top"
+    "braziliandelight:rope_top": {
+      "textures": "textures/blocks/braziliandelight/rope_top"
     },
-    "salpicao_bottom": {
-      "textures": "textures/items/braziliandelight/salpicao_bottom"
+    "braziliandelight:salpicao_bottom": {
+      "textures": "textures/blocks/braziliandelight/salpicao_bottom"
     },
-    "salpicao_inner": {
-      "textures": "textures/items/braziliandelight/salpicao_inner"
+    "braziliandelight:salpicao_inner": {
+      "textures": "textures/blocks/braziliandelight/salpicao_inner"
     },
-    "salpicao_side": {
-      "textures": "textures/items/braziliandelight/salpicao_side"
+    "braziliandelight:salpicao_side": {
+      "textures": "textures/blocks/braziliandelight/salpicao_side"
     },
-    "salpicao_top": {
-      "textures": "textures/items/braziliandelight/salpicao_top"
+    "braziliandelight:salpicao_top": {
+      "textures": "textures/blocks/braziliandelight/salpicao_top"
     },
-    "small_tray": {
-      "textures": "textures/items/braziliandelight/small_tray"
+    "braziliandelight:small_tray": {
+      "textures": "textures/blocks/braziliandelight/small_tray"
     },
-    "sparse_dry_grass": {
-      "textures": "textures/items/braziliandelight/sparse_dry_grass"
+    "braziliandelight:sparse_dry_grass": {
+      "textures": "textures/blocks/braziliandelight/sparse_dry_grass"
     },
-    "sparse_dry_grass_bottom": {
-      "textures": "textures/items/braziliandelight/sparse_dry_grass_bottom"
+    "braziliandelight:sparse_dry_grass_bottom": {
+      "textures": "textures/blocks/braziliandelight/sparse_dry_grass_bottom"
     },
-    "sparse_dry_grass_top": {
-      "textures": "textures/items/braziliandelight/sparse_dry_grass_top"
+    "braziliandelight:sparse_dry_grass_top": {
+      "textures": "textures/blocks/braziliandelight/sparse_dry_grass_top"
     },
-    "stroganoff_pot_inside": {
-      "textures": "textures/items/braziliandelight/stroganoff_pot_inside"
+    "braziliandelight:stroganoff_pot_inside": {
+      "textures": "textures/blocks/braziliandelight/stroganoff_pot_inside"
     },
-    "sweet_love_apple_tray_parts": {
-      "textures": "textures/items/braziliandelight/sweet_love_apple_tray_parts"
+    "braziliandelight:sweet_love_apple_tray_parts": {
+      "textures": "textures/blocks/braziliandelight/sweet_love_apple_tray_parts"
     },
-    "tray_bottom": {
-      "textures": "textures/items/braziliandelight/tray_bottom"
+    "braziliandelight:tray_bottom": {
+      "textures": "textures/blocks/braziliandelight/tray_bottom"
     },
-    "tray_top": {
-      "textures": "textures/items/braziliandelight/tray_top"
+    "braziliandelight:tray_top": {
+      "textures": "textures/blocks/braziliandelight/tray_top"
     },
-    "wild_beans": {
-      "textures": "textures/items/braziliandelight/wild_beans"
+    "braziliandelight:wild_beans": {
+      "textures": "textures/blocks/braziliandelight/wild_beans"
     },
-    "wild_bean_vine": {
-      "textures": "textures/items/braziliandelight/wild_bean_vine"
+    "braziliandelight:wild_bean_vine": {
+      "textures": "textures/blocks/braziliandelight/wild_bean_vine"
     },
-    "wild_cassava": {
-      "textures": "textures/items/braziliandelight/wild_cassava"
+    "braziliandelight:wild_cassava": {
+      "textures": "textures/blocks/braziliandelight/wild_cassava"
     },
-    "wild_coffee_bush": {
-      "textures": "textures/items/braziliandelight/wild_coffee_bush"
+    "braziliandelight:wild_coffee_bush": {
+      "textures": "textures/blocks/braziliandelight/wild_coffee_bush"
     },
-    "wild_collard_greens": {
-      "textures": "textures/items/braziliandelight/wild_collard_greens"
+    "braziliandelight:wild_collard_greens": {
+      "textures": "textures/blocks/braziliandelight/wild_collard_greens"
     },
-    "wild_corn_bottom": {
-      "textures": "textures/items/braziliandelight/wild_corn_bottom"
+    "braziliandelight:wild_corn_bottom": {
+      "textures": "textures/blocks/braziliandelight/wild_corn_bottom"
     },
-    "wild_corn_top": {
-      "textures": "textures/items/braziliandelight/wild_corn_top"
+    "braziliandelight:wild_corn_top": {
+      "textures": "textures/blocks/braziliandelight/wild_corn_top"
     },
-    "wild_garlic": {
-      "textures": "textures/items/braziliandelight/wild_garlic"
+    "braziliandelight:wild_garlic": {
+      "textures": "textures/blocks/braziliandelight/wild_garlic"
     },
-    "wild_guarana_bottom": {
-      "textures": "textures/items/braziliandelight/wild_guarana_bottom"
+    "braziliandelight:wild_guarana_bottom": {
+      "textures": "textures/blocks/braziliandelight/wild_guarana_bottom"
     },
-    "wild_guarana_top": {
-      "textures": "textures/items/braziliandelight/wild_guarana_top"
+    "braziliandelight:wild_guarana_top": {
+      "textures": "textures/blocks/braziliandelight/wild_guarana_top"
     },
-    "wild_peanuts": {
-      "textures": "textures/items/braziliandelight/wild_peanuts"
+    "braziliandelight:wild_peanuts": {
+      "textures": "textures/blocks/braziliandelight/wild_peanuts"
     },
-    "yerba_mate_bush": {
-      "textures": "textures/items/braziliandelight/yerba_mate_bush"
+    "braziliandelight:yerba_mate_bush": {
+      "textures": "textures/blocks/braziliandelight/yerba_mate_bush"
     },
-    "acai_bottom_stage0": {
-      "textures": "textures/items/braziliandelight/acai/acai_bottom_stage0"
+    "braziliandelight:acai_bottom_stage0": {
+      "textures": "textures/blocks/braziliandelight/acai/acai_bottom_stage0"
     },
-    "acai_bottom_stage1": {
-      "textures": "textures/items/braziliandelight/acai/acai_bottom_stage1"
+    "braziliandelight:acai_bottom_stage1": {
+      "textures": "textures/blocks/braziliandelight/acai/acai_bottom_stage1"
     },
-    "acai_bottom_stage2": {
-      "textures": "textures/items/braziliandelight/acai/acai_bottom_stage2"
+    "braziliandelight:acai_bottom_stage2": {
+      "textures": "textures/blocks/braziliandelight/acai/acai_bottom_stage2"
     },
-    "acai_bottom_stage3": {
-      "textures": "textures/items/braziliandelight/acai/acai_bottom_stage3"
+    "braziliandelight:acai_bottom_stage3": {
+      "textures": "textures/blocks/braziliandelight/acai/acai_bottom_stage3"
     },
-    "acai_bottom_stage4": {
-      "textures": "textures/items/braziliandelight/acai/acai_bottom_stage4"
+    "braziliandelight:acai_bottom_stage4": {
+      "textures": "textures/blocks/braziliandelight/acai/acai_bottom_stage4"
     },
-    "acai_bottom_stage5": {
-      "textures": "textures/items/braziliandelight/acai/acai_bottom_stage5"
+    "braziliandelight:acai_bottom_stage5": {
+      "textures": "textures/blocks/braziliandelight/acai/acai_bottom_stage5"
     },
-    "acai_bottom_stage6": {
-      "textures": "textures/items/braziliandelight/acai/acai_bottom_stage6"
+    "braziliandelight:acai_bottom_stage6": {
+      "textures": "textures/blocks/braziliandelight/acai/acai_bottom_stage6"
     },
-    "acai_bottom_stage7": {
-      "textures": "textures/items/braziliandelight/acai/acai_bottom_stage7"
+    "braziliandelight:acai_bottom_stage7": {
+      "textures": "textures/blocks/braziliandelight/acai/acai_bottom_stage7"
     },
-    "acai_budding_stage0": {
-      "textures": "textures/items/braziliandelight/acai/acai_budding_stage0"
+    "braziliandelight:acai_budding_stage0": {
+      "textures": "textures/blocks/braziliandelight/acai/acai_budding_stage0"
     },
-    "acai_budding_stage1": {
-      "textures": "textures/items/braziliandelight/acai/acai_budding_stage1"
+    "braziliandelight:acai_budding_stage1": {
+      "textures": "textures/blocks/braziliandelight/acai/acai_budding_stage1"
     },
-    "acai_budding_stage2": {
-      "textures": "textures/items/braziliandelight/acai/acai_budding_stage2"
+    "braziliandelight:acai_budding_stage2": {
+      "textures": "textures/blocks/braziliandelight/acai/acai_budding_stage2"
     },
-    "acai_budding_stage3": {
-      "textures": "textures/items/braziliandelight/acai/acai_budding_stage3"
+    "braziliandelight:acai_budding_stage3": {
+      "textures": "textures/blocks/braziliandelight/acai/acai_budding_stage3"
     },
-    "acai_budding_stage4": {
-      "textures": "textures/items/braziliandelight/acai/acai_budding_stage4"
+    "braziliandelight:acai_budding_stage4": {
+      "textures": "textures/blocks/braziliandelight/acai/acai_budding_stage4"
     },
-    "acai_budding_stage5": {
-      "textures": "textures/items/braziliandelight/acai/acai_budding_stage5"
+    "braziliandelight:acai_budding_stage5": {
+      "textures": "textures/blocks/braziliandelight/acai/acai_budding_stage5"
     },
-    "acai_budding_stage6": {
-      "textures": "textures/items/braziliandelight/acai/acai_budding_stage6"
+    "braziliandelight:acai_budding_stage6": {
+      "textures": "textures/blocks/braziliandelight/acai/acai_budding_stage6"
     },
-    "acai_budding_stage7": {
-      "textures": "textures/items/braziliandelight/acai/acai_budding_stage7"
+    "braziliandelight:acai_budding_stage7": {
+      "textures": "textures/blocks/braziliandelight/acai/acai_budding_stage7"
     },
-    "acai_top_stage0": {
-      "textures": "textures/items/braziliandelight/acai/acai_top_stage0"
+    "braziliandelight:acai_top_stage0": {
+      "textures": "textures/blocks/braziliandelight/acai/acai_top_stage0"
     },
-    "acai_top_stage1": {
-      "textures": "textures/items/braziliandelight/acai/acai_top_stage1"
+    "braziliandelight:acai_top_stage1": {
+      "textures": "textures/blocks/braziliandelight/acai/acai_top_stage1"
     },
-    "acai_top_stage2": {
-      "textures": "textures/items/braziliandelight/acai/acai_top_stage2"
+    "braziliandelight:acai_top_stage2": {
+      "textures": "textures/blocks/braziliandelight/acai/acai_top_stage2"
     },
-    "acai_top_stage3": {
-      "textures": "textures/items/braziliandelight/acai/acai_top_stage3"
+    "braziliandelight:acai_top_stage3": {
+      "textures": "textures/blocks/braziliandelight/acai/acai_top_stage3"
     },
-    "acai_top_stage4": {
-      "textures": "textures/items/braziliandelight/acai/acai_top_stage4"
+    "braziliandelight:acai_top_stage4": {
+      "textures": "textures/blocks/braziliandelight/acai/acai_top_stage4"
     },
-    "acai_top_stage5": {
-      "textures": "textures/items/braziliandelight/acai/acai_top_stage5"
+    "braziliandelight:acai_top_stage5": {
+      "textures": "textures/blocks/braziliandelight/acai/acai_top_stage5"
     },
-    "acai_top_stage6": {
-      "textures": "textures/items/braziliandelight/acai/acai_top_stage6"
+    "braziliandelight:acai_top_stage6": {
+      "textures": "textures/blocks/braziliandelight/acai/acai_top_stage6"
     },
-    "acai_top_stage7": {
-      "textures": "textures/items/braziliandelight/acai/acai_top_stage7"
+    "braziliandelight:acai_top_stage7": {
+      "textures": "textures/blocks/braziliandelight/acai/acai_top_stage7"
     },
-    "bean_coiled_rope": {
-      "textures": "textures/items/braziliandelight/bean/bean_coiled_rope"
+    "braziliandelight:bean_coiled_rope": {
+      "textures": "textures/blocks/braziliandelight/bean/bean_coiled_rope"
     },
-    "bean_stage0": {
-      "textures": "textures/items/braziliandelight/bean/bean_stage0"
+    "braziliandelight:bean_stage0": {
+      "textures": "textures/blocks/braziliandelight/bean/bean_stage0"
     },
-    "bean_stage1": {
-      "textures": "textures/items/braziliandelight/bean/bean_stage1"
+    "braziliandelight:bean_stage1": {
+      "textures": "textures/blocks/braziliandelight/bean/bean_stage1"
     },
-    "bean_stage2": {
-      "textures": "textures/items/braziliandelight/bean/bean_stage2"
+    "braziliandelight:bean_stage2": {
+      "textures": "textures/blocks/braziliandelight/bean/bean_stage2"
     },
-    "bean_stage3": {
-      "textures": "textures/items/braziliandelight/bean/bean_stage3"
+    "braziliandelight:bean_stage3": {
+      "textures": "textures/blocks/braziliandelight/bean/bean_stage3"
     },
-    "bean_stage4": {
-      "textures": "textures/items/braziliandelight/bean/bean_stage4"
+    "braziliandelight:bean_stage4": {
+      "textures": "textures/blocks/braziliandelight/bean/bean_stage4"
     },
-    "bean_stage5": {
-      "textures": "textures/items/braziliandelight/bean/bean_stage5"
+    "braziliandelight:bean_stage5": {
+      "textures": "textures/blocks/braziliandelight/bean/bean_stage5"
     },
-    "bean_stage6": {
-      "textures": "textures/items/braziliandelight/bean/bean_stage6"
+    "braziliandelight:bean_stage6": {
+      "textures": "textures/blocks/braziliandelight/bean/bean_stage6"
     },
-    "bean_stage7": {
-      "textures": "textures/items/braziliandelight/bean/bean_stage7"
+    "braziliandelight:bean_stage7": {
+      "textures": "textures/blocks/braziliandelight/bean/bean_stage7"
     },
-    "bean_vine_stage0": {
-      "textures": "textures/items/braziliandelight/bean/bean_vine_stage0"
+    "braziliandelight:bean_vine_stage0": {
+      "textures": "textures/blocks/braziliandelight/bean/bean_vine_stage0"
     },
-    "bean_vine_stage1": {
-      "textures": "textures/items/braziliandelight/bean/bean_vine_stage1"
+    "braziliandelight:bean_vine_stage1": {
+      "textures": "textures/blocks/braziliandelight/bean/bean_vine_stage1"
     },
-    "bean_vine_stage2": {
-      "textures": "textures/items/braziliandelight/bean/bean_vine_stage2"
+    "braziliandelight:bean_vine_stage2": {
+      "textures": "textures/blocks/braziliandelight/bean/bean_vine_stage2"
     },
-    "bean_vine_stage3": {
-      "textures": "textures/items/braziliandelight/bean/bean_vine_stage3"
+    "braziliandelight:bean_vine_stage3": {
+      "textures": "textures/blocks/braziliandelight/bean/bean_vine_stage3"
     },
-    "cassava_bottom_stage0": {
-      "textures": "textures/items/braziliandelight/cassava/cassava_bottom_stage0"
+    "braziliandelight:cassava_bottom_stage0": {
+      "textures": "textures/blocks/braziliandelight/cassava/cassava_bottom_stage0"
     },
-    "cassava_bottom_stage1": {
-      "textures": "textures/items/braziliandelight/cassava/cassava_bottom_stage1"
+    "braziliandelight:cassava_bottom_stage1": {
+      "textures": "textures/blocks/braziliandelight/cassava/cassava_bottom_stage1"
     },
-    "cassava_bottom_stage2": {
-      "textures": "textures/items/braziliandelight/cassava/cassava_bottom_stage2"
+    "braziliandelight:cassava_bottom_stage2": {
+      "textures": "textures/blocks/braziliandelight/cassava/cassava_bottom_stage2"
     },
-    "cassava_bottom_stage3": {
-      "textures": "textures/items/braziliandelight/cassava/cassava_bottom_stage3"
+    "braziliandelight:cassava_bottom_stage3": {
+      "textures": "textures/blocks/braziliandelight/cassava/cassava_bottom_stage3"
     },
-    "cassava_bottom_stage4": {
-      "textures": "textures/items/braziliandelight/cassava/cassava_bottom_stage4"
+    "braziliandelight:cassava_bottom_stage4": {
+      "textures": "textures/blocks/braziliandelight/cassava/cassava_bottom_stage4"
     },
-    "cassava_bottom_stage5": {
-      "textures": "textures/items/braziliandelight/cassava/cassava_bottom_stage5"
+    "braziliandelight:cassava_bottom_stage5": {
+      "textures": "textures/blocks/braziliandelight/cassava/cassava_bottom_stage5"
     },
-    "cassava_bottom_stage6": {
-      "textures": "textures/items/braziliandelight/cassava/cassava_bottom_stage6"
+    "braziliandelight:cassava_bottom_stage6": {
+      "textures": "textures/blocks/braziliandelight/cassava/cassava_bottom_stage6"
     },
-    "cassava_bottom_stage7": {
-      "textures": "textures/items/braziliandelight/cassava/cassava_bottom_stage7"
+    "braziliandelight:cassava_bottom_stage7": {
+      "textures": "textures/blocks/braziliandelight/cassava/cassava_bottom_stage7"
     },
-    "cassava_budding_stage0": {
-      "textures": "textures/items/braziliandelight/cassava/cassava_budding_stage0"
+    "braziliandelight:cassava_budding_stage0": {
+      "textures": "textures/blocks/braziliandelight/cassava/cassava_budding_stage0"
     },
-    "cassava_budding_stage1": {
-      "textures": "textures/items/braziliandelight/cassava/cassava_budding_stage1"
+    "braziliandelight:cassava_budding_stage1": {
+      "textures": "textures/blocks/braziliandelight/cassava/cassava_budding_stage1"
     },
-    "cassava_budding_stage2": {
-      "textures": "textures/items/braziliandelight/cassava/cassava_budding_stage2"
+    "braziliandelight:cassava_budding_stage2": {
+      "textures": "textures/blocks/braziliandelight/cassava/cassava_budding_stage2"
     },
-    "cassava_budding_stage3": {
-      "textures": "textures/items/braziliandelight/cassava/cassava_budding_stage3"
+    "braziliandelight:cassava_budding_stage3": {
+      "textures": "textures/blocks/braziliandelight/cassava/cassava_budding_stage3"
     },
-    "cassava_budding_stage4": {
-      "textures": "textures/items/braziliandelight/cassava/cassava_budding_stage4"
+    "braziliandelight:cassava_budding_stage4": {
+      "textures": "textures/blocks/braziliandelight/cassava/cassava_budding_stage4"
     },
-    "cassava_budding_stage5": {
-      "textures": "textures/items/braziliandelight/cassava/cassava_budding_stage5"
+    "braziliandelight:cassava_budding_stage5": {
+      "textures": "textures/blocks/braziliandelight/cassava/cassava_budding_stage5"
     },
-    "cassava_budding_stage6": {
-      "textures": "textures/items/braziliandelight/cassava/cassava_budding_stage6"
+    "braziliandelight:cassava_budding_stage6": {
+      "textures": "textures/blocks/braziliandelight/cassava/cassava_budding_stage6"
     },
-    "cassava_budding_stage7": {
-      "textures": "textures/items/braziliandelight/cassava/cassava_budding_stage7"
+    "braziliandelight:cassava_budding_stage7": {
+      "textures": "textures/blocks/braziliandelight/cassava/cassava_budding_stage7"
     },
-    "cassava_top_stage0": {
-      "textures": "textures/items/braziliandelight/cassava/cassava_top_stage0"
+    "braziliandelight:cassava_top_stage0": {
+      "textures": "textures/blocks/braziliandelight/cassava/cassava_top_stage0"
     },
-    "cassava_top_stage1": {
-      "textures": "textures/items/braziliandelight/cassava/cassava_top_stage1"
+    "braziliandelight:cassava_top_stage1": {
+      "textures": "textures/blocks/braziliandelight/cassava/cassava_top_stage1"
     },
-    "cassava_top_stage2": {
-      "textures": "textures/items/braziliandelight/cassava/cassava_top_stage2"
+    "braziliandelight:cassava_top_stage2": {
+      "textures": "textures/blocks/braziliandelight/cassava/cassava_top_stage2"
     },
-    "cassava_top_stage3": {
-      "textures": "textures/items/braziliandelight/cassava/cassava_top_stage3"
+    "braziliandelight:cassava_top_stage3": {
+      "textures": "textures/blocks/braziliandelight/cassava/cassava_top_stage3"
     },
-    "cassava_top_stage4": {
-      "textures": "textures/items/braziliandelight/cassava/cassava_top_stage4"
+    "braziliandelight:cassava_top_stage4": {
+      "textures": "textures/blocks/braziliandelight/cassava/cassava_top_stage4"
     },
-    "cassava_top_stage5": {
-      "textures": "textures/items/braziliandelight/cassava/cassava_top_stage5"
+    "braziliandelight:cassava_top_stage5": {
+      "textures": "textures/blocks/braziliandelight/cassava/cassava_top_stage5"
     },
-    "cassava_top_stage6": {
-      "textures": "textures/items/braziliandelight/cassava/cassava_top_stage6"
+    "braziliandelight:cassava_top_stage6": {
+      "textures": "textures/blocks/braziliandelight/cassava/cassava_top_stage6"
     },
-    "cassava_top_stage7": {
-      "textures": "textures/items/braziliandelight/cassava/cassava_top_stage7"
+    "braziliandelight:cassava_top_stage7": {
+      "textures": "textures/blocks/braziliandelight/cassava/cassava_top_stage7"
     },
-    "coffee_bottom_stage0": {
-      "textures": "textures/items/braziliandelight/coffee/coffee_bottom_stage0"
+    "braziliandelight:coffee_bottom_stage0": {
+      "textures": "textures/blocks/braziliandelight/coffee/coffee_bottom_stage0"
     },
-    "coffee_bottom_stage1": {
-      "textures": "textures/items/braziliandelight/coffee/coffee_bottom_stage1"
+    "braziliandelight:coffee_bottom_stage1": {
+      "textures": "textures/blocks/braziliandelight/coffee/coffee_bottom_stage1"
     },
-    "coffee_bottom_stage2": {
-      "textures": "textures/items/braziliandelight/coffee/coffee_bottom_stage2"
+    "braziliandelight:coffee_bottom_stage2": {
+      "textures": "textures/blocks/braziliandelight/coffee/coffee_bottom_stage2"
     },
-    "coffee_bottom_stage3": {
-      "textures": "textures/items/braziliandelight/coffee/coffee_bottom_stage3"
+    "braziliandelight:coffee_bottom_stage3": {
+      "textures": "textures/blocks/braziliandelight/coffee/coffee_bottom_stage3"
     },
-    "coffee_bottom_stage4": {
-      "textures": "textures/items/braziliandelight/coffee/coffee_bottom_stage4"
+    "braziliandelight:coffee_bottom_stage4": {
+      "textures": "textures/blocks/braziliandelight/coffee/coffee_bottom_stage4"
     },
-    "coffee_bottom_stage5": {
-      "textures": "textures/items/braziliandelight/coffee/coffee_bottom_stage5"
+    "braziliandelight:coffee_bottom_stage5": {
+      "textures": "textures/blocks/braziliandelight/coffee/coffee_bottom_stage5"
     },
-    "coffee_bottom_stage6": {
-      "textures": "textures/items/braziliandelight/coffee/coffee_bottom_stage6"
+    "braziliandelight:coffee_bottom_stage6": {
+      "textures": "textures/blocks/braziliandelight/coffee/coffee_bottom_stage6"
     },
-    "coffee_bottom_stage7": {
-      "textures": "textures/items/braziliandelight/coffee/coffee_bottom_stage7"
+    "braziliandelight:coffee_bottom_stage7": {
+      "textures": "textures/blocks/braziliandelight/coffee/coffee_bottom_stage7"
     },
-    "coffee_budding_stage0": {
-      "textures": "textures/items/braziliandelight/coffee/coffee_budding_stage0"
+    "braziliandelight:coffee_budding_stage0": {
+      "textures": "textures/blocks/braziliandelight/coffee/coffee_budding_stage0"
     },
-    "coffee_budding_stage1": {
-      "textures": "textures/items/braziliandelight/coffee/coffee_budding_stage1"
+    "braziliandelight:coffee_budding_stage1": {
+      "textures": "textures/blocks/braziliandelight/coffee/coffee_budding_stage1"
     },
-    "coffee_budding_stage2": {
-      "textures": "textures/items/braziliandelight/coffee/coffee_budding_stage2"
+    "braziliandelight:coffee_budding_stage2": {
+      "textures": "textures/blocks/braziliandelight/coffee/coffee_budding_stage2"
     },
-    "coffee_budding_stage3": {
-      "textures": "textures/items/braziliandelight/coffee/coffee_budding_stage3"
+    "braziliandelight:coffee_budding_stage3": {
+      "textures": "textures/blocks/braziliandelight/coffee/coffee_budding_stage3"
     },
-    "coffee_budding_stage4": {
-      "textures": "textures/items/braziliandelight/coffee/coffee_budding_stage4"
+    "braziliandelight:coffee_budding_stage4": {
+      "textures": "textures/blocks/braziliandelight/coffee/coffee_budding_stage4"
     },
-    "coffee_budding_stage5": {
-      "textures": "textures/items/braziliandelight/coffee/coffee_budding_stage5"
+    "braziliandelight:coffee_budding_stage5": {
+      "textures": "textures/blocks/braziliandelight/coffee/coffee_budding_stage5"
     },
-    "coffee_budding_stage6": {
-      "textures": "textures/items/braziliandelight/coffee/coffee_budding_stage6"
+    "braziliandelight:coffee_budding_stage6": {
+      "textures": "textures/blocks/braziliandelight/coffee/coffee_budding_stage6"
     },
-    "coffee_budding_stage7": {
-      "textures": "textures/items/braziliandelight/coffee/coffee_budding_stage7"
+    "braziliandelight:coffee_budding_stage7": {
+      "textures": "textures/blocks/braziliandelight/coffee/coffee_budding_stage7"
     },
-    "coffee_top_stage0": {
-      "textures": "textures/items/braziliandelight/coffee/coffee_top_stage0"
+    "braziliandelight:coffee_top_stage0": {
+      "textures": "textures/blocks/braziliandelight/coffee/coffee_top_stage0"
     },
-    "coffee_top_stage1": {
-      "textures": "textures/items/braziliandelight/coffee/coffee_top_stage1"
+    "braziliandelight:coffee_top_stage1": {
+      "textures": "textures/blocks/braziliandelight/coffee/coffee_top_stage1"
     },
-    "coffee_top_stage2": {
-      "textures": "textures/items/braziliandelight/coffee/coffee_top_stage2"
+    "braziliandelight:coffee_top_stage2": {
+      "textures": "textures/blocks/braziliandelight/coffee/coffee_top_stage2"
     },
-    "coffee_top_stage3": {
-      "textures": "textures/items/braziliandelight/coffee/coffee_top_stage3"
+    "braziliandelight:coffee_top_stage3": {
+      "textures": "textures/blocks/braziliandelight/coffee/coffee_top_stage3"
     },
-    "coffee_top_stage4": {
-      "textures": "textures/items/braziliandelight/coffee/coffee_top_stage4"
+    "braziliandelight:coffee_top_stage4": {
+      "textures": "textures/blocks/braziliandelight/coffee/coffee_top_stage4"
     },
-    "coffee_top_stage5": {
-      "textures": "textures/items/braziliandelight/coffee/coffee_top_stage5"
+    "braziliandelight:coffee_top_stage5": {
+      "textures": "textures/blocks/braziliandelight/coffee/coffee_top_stage5"
     },
-    "coffee_top_stage6": {
-      "textures": "textures/items/braziliandelight/coffee/coffee_top_stage6"
+    "braziliandelight:coffee_top_stage6": {
+      "textures": "textures/blocks/braziliandelight/coffee/coffee_top_stage6"
     },
-    "coffee_top_stage7": {
-      "textures": "textures/items/braziliandelight/coffee/coffee_top_stage7"
+    "braziliandelight:coffee_top_stage7": {
+      "textures": "textures/blocks/braziliandelight/coffee/coffee_top_stage7"
     },
-    "collard_greens_stage0": {
-      "textures": "textures/items/braziliandelight/collard_greens/collard_greens_stage0"
+    "braziliandelight:collard_greens_stage0": {
+      "textures": "textures/blocks/braziliandelight/collard_greens/collard_greens_stage0"
     },
-    "collard_greens_stage1": {
-      "textures": "textures/items/braziliandelight/collard_greens/collard_greens_stage1"
+    "braziliandelight:collard_greens_stage1": {
+      "textures": "textures/blocks/braziliandelight/collard_greens/collard_greens_stage1"
     },
-    "collard_greens_stage2": {
-      "textures": "textures/items/braziliandelight/collard_greens/collard_greens_stage2"
+    "braziliandelight:collard_greens_stage2": {
+      "textures": "textures/blocks/braziliandelight/collard_greens/collard_greens_stage2"
     },
-    "collard_greens_stage3": {
-      "textures": "textures/items/braziliandelight/collard_greens/collard_greens_stage3"
+    "braziliandelight:collard_greens_stage3": {
+      "textures": "textures/blocks/braziliandelight/collard_greens/collard_greens_stage3"
     },
-    "collard_greens_stage4": {
-      "textures": "textures/items/braziliandelight/collard_greens/collard_greens_stage4"
+    "braziliandelight:collard_greens_stage4": {
+      "textures": "textures/blocks/braziliandelight/collard_greens/collard_greens_stage4"
     },
-    "collard_greens_stage5": {
-      "textures": "textures/items/braziliandelight/collard_greens/collard_greens_stage5"
+    "braziliandelight:collard_greens_stage5": {
+      "textures": "textures/blocks/braziliandelight/collard_greens/collard_greens_stage5"
     },
-    "collard_greens_stage6": {
-      "textures": "textures/items/braziliandelight/collard_greens/collard_greens_stage6"
+    "braziliandelight:collard_greens_stage6": {
+      "textures": "textures/blocks/braziliandelight/collard_greens/collard_greens_stage6"
     },
-    "collard_greens_stage7": {
-      "textures": "textures/items/braziliandelight/collard_greens/collard_greens_stage7"
+    "braziliandelight:collard_greens_stage7": {
+      "textures": "textures/blocks/braziliandelight/collard_greens/collard_greens_stage7"
     },
-    "corn_bottom_stage0": {
-      "textures": "textures/items/braziliandelight/corn/corn_bottom_stage0"
+    "braziliandelight:corn_bottom_stage0": {
+      "textures": "textures/blocks/braziliandelight/corn/corn_bottom_stage0"
     },
-    "corn_bottom_stage1": {
-      "textures": "textures/items/braziliandelight/corn/corn_bottom_stage1"
+    "braziliandelight:corn_bottom_stage1": {
+      "textures": "textures/blocks/braziliandelight/corn/corn_bottom_stage1"
     },
-    "corn_bottom_stage2": {
-      "textures": "textures/items/braziliandelight/corn/corn_bottom_stage2"
+    "braziliandelight:corn_bottom_stage2": {
+      "textures": "textures/blocks/braziliandelight/corn/corn_bottom_stage2"
     },
-    "corn_bottom_stage3": {
-      "textures": "textures/items/braziliandelight/corn/corn_bottom_stage3"
+    "braziliandelight:corn_bottom_stage3": {
+      "textures": "textures/blocks/braziliandelight/corn/corn_bottom_stage3"
     },
-    "corn_bottom_stage4": {
-      "textures": "textures/items/braziliandelight/corn/corn_bottom_stage4"
+    "braziliandelight:corn_bottom_stage4": {
+      "textures": "textures/blocks/braziliandelight/corn/corn_bottom_stage4"
     },
-    "corn_bottom_stage5": {
-      "textures": "textures/items/braziliandelight/corn/corn_bottom_stage5"
+    "braziliandelight:corn_bottom_stage5": {
+      "textures": "textures/blocks/braziliandelight/corn/corn_bottom_stage5"
     },
-    "corn_bottom_stage6": {
-      "textures": "textures/items/braziliandelight/corn/corn_bottom_stage6"
+    "braziliandelight:corn_bottom_stage6": {
+      "textures": "textures/blocks/braziliandelight/corn/corn_bottom_stage6"
     },
-    "corn_bottom_stage7": {
-      "textures": "textures/items/braziliandelight/corn/corn_bottom_stage7"
+    "braziliandelight:corn_bottom_stage7": {
+      "textures": "textures/blocks/braziliandelight/corn/corn_bottom_stage7"
     },
-    "corn_budding_stage0": {
-      "textures": "textures/items/braziliandelight/corn/corn_budding_stage0"
+    "braziliandelight:corn_budding_stage0": {
+      "textures": "textures/blocks/braziliandelight/corn/corn_budding_stage0"
     },
-    "corn_budding_stage1": {
-      "textures": "textures/items/braziliandelight/corn/corn_budding_stage1"
+    "braziliandelight:corn_budding_stage1": {
+      "textures": "textures/blocks/braziliandelight/corn/corn_budding_stage1"
     },
-    "corn_budding_stage2": {
-      "textures": "textures/items/braziliandelight/corn/corn_budding_stage2"
+    "braziliandelight:corn_budding_stage2": {
+      "textures": "textures/blocks/braziliandelight/corn/corn_budding_stage2"
     },
-    "corn_budding_stage3": {
-      "textures": "textures/items/braziliandelight/corn/corn_budding_stage3"
+    "braziliandelight:corn_budding_stage3": {
+      "textures": "textures/blocks/braziliandelight/corn/corn_budding_stage3"
     },
-    "corn_budding_stage4": {
-      "textures": "textures/items/braziliandelight/corn/corn_budding_stage4"
+    "braziliandelight:corn_budding_stage4": {
+      "textures": "textures/blocks/braziliandelight/corn/corn_budding_stage4"
     },
-    "corn_budding_stage5": {
-      "textures": "textures/items/braziliandelight/corn/corn_budding_stage5"
+    "braziliandelight:corn_budding_stage5": {
+      "textures": "textures/blocks/braziliandelight/corn/corn_budding_stage5"
     },
-    "corn_budding_stage6": {
-      "textures": "textures/items/braziliandelight/corn/corn_budding_stage6"
+    "braziliandelight:corn_budding_stage6": {
+      "textures": "textures/blocks/braziliandelight/corn/corn_budding_stage6"
     },
-    "corn_budding_stage7": {
-      "textures": "textures/items/braziliandelight/corn/corn_budding_stage7"
+    "braziliandelight:corn_budding_stage7": {
+      "textures": "textures/blocks/braziliandelight/corn/corn_budding_stage7"
     },
-    "corn_top_stage0": {
-      "textures": "textures/items/braziliandelight/corn/corn_top_stage0"
+    "braziliandelight:corn_top_stage0": {
+      "textures": "textures/blocks/braziliandelight/corn/corn_top_stage0"
     },
-    "corn_top_stage1": {
-      "textures": "textures/items/braziliandelight/corn/corn_top_stage1"
+    "braziliandelight:corn_top_stage1": {
+      "textures": "textures/blocks/braziliandelight/corn/corn_top_stage1"
     },
-    "corn_top_stage2": {
-      "textures": "textures/items/braziliandelight/corn/corn_top_stage2"
+    "braziliandelight:corn_top_stage2": {
+      "textures": "textures/blocks/braziliandelight/corn/corn_top_stage2"
     },
-    "corn_top_stage3": {
-      "textures": "textures/items/braziliandelight/corn/corn_top_stage3"
+    "braziliandelight:corn_top_stage3": {
+      "textures": "textures/blocks/braziliandelight/corn/corn_top_stage3"
     },
-    "corn_top_stage4": {
-      "textures": "textures/items/braziliandelight/corn/corn_top_stage4"
+    "braziliandelight:corn_top_stage4": {
+      "textures": "textures/blocks/braziliandelight/corn/corn_top_stage4"
     },
-    "corn_top_stage5": {
-      "textures": "textures/items/braziliandelight/corn/corn_top_stage5"
+    "braziliandelight:corn_top_stage5": {
+      "textures": "textures/blocks/braziliandelight/corn/corn_top_stage5"
     },
-    "corn_top_stage6": {
-      "textures": "textures/items/braziliandelight/corn/corn_top_stage6"
+    "braziliandelight:corn_top_stage6": {
+      "textures": "textures/blocks/braziliandelight/corn/corn_top_stage6"
     },
-    "corn_top_stage7": {
-      "textures": "textures/items/braziliandelight/corn/corn_top_stage7"
+    "braziliandelight:corn_top_stage7": {
+      "textures": "textures/blocks/braziliandelight/corn/corn_top_stage7"
     },
-    "garlic_stage0": {
-      "textures": "textures/items/braziliandelight/garlic/garlic_stage0"
+    "braziliandelight:garlic_stage0": {
+      "textures": "textures/blocks/braziliandelight/garlic/garlic_stage0"
     },
-    "garlic_stage1": {
-      "textures": "textures/items/braziliandelight/garlic/garlic_stage1"
+    "braziliandelight:garlic_stage1": {
+      "textures": "textures/blocks/braziliandelight/garlic/garlic_stage1"
     },
-    "garlic_stage2": {
-      "textures": "textures/items/braziliandelight/garlic/garlic_stage2"
+    "braziliandelight:garlic_stage2": {
+      "textures": "textures/blocks/braziliandelight/garlic/garlic_stage2"
     },
-    "garlic_stage3": {
-      "textures": "textures/items/braziliandelight/garlic/garlic_stage3"
+    "braziliandelight:garlic_stage3": {
+      "textures": "textures/blocks/braziliandelight/garlic/garlic_stage3"
     },
-    "garlic_stage4": {
-      "textures": "textures/items/braziliandelight/garlic/garlic_stage4"
+    "braziliandelight:garlic_stage4": {
+      "textures": "textures/blocks/braziliandelight/garlic/garlic_stage4"
     },
-    "garlic_stage5": {
-      "textures": "textures/items/braziliandelight/garlic/garlic_stage5"
+    "braziliandelight:garlic_stage5": {
+      "textures": "textures/blocks/braziliandelight/garlic/garlic_stage5"
     },
-    "garlic_stage6": {
-      "textures": "textures/items/braziliandelight/garlic/garlic_stage6"
+    "braziliandelight:garlic_stage6": {
+      "textures": "textures/blocks/braziliandelight/garlic/garlic_stage6"
     },
-    "garlic_stage7": {
-      "textures": "textures/items/braziliandelight/garlic/garlic_stage7"
+    "braziliandelight:garlic_stage7": {
+      "textures": "textures/blocks/braziliandelight/garlic/garlic_stage7"
     },
-    "guarana_bottom_stage0": {
-      "textures": "textures/items/braziliandelight/guarana/guarana_bottom_stage0"
+    "braziliandelight:guarana_bottom_stage0": {
+      "textures": "textures/blocks/braziliandelight/guarana/guarana_bottom_stage0"
     },
-    "guarana_bottom_stage1": {
-      "textures": "textures/items/braziliandelight/guarana/guarana_bottom_stage1"
+    "braziliandelight:guarana_bottom_stage1": {
+      "textures": "textures/blocks/braziliandelight/guarana/guarana_bottom_stage1"
     },
-    "guarana_bottom_stage2": {
-      "textures": "textures/items/braziliandelight/guarana/guarana_bottom_stage2"
+    "braziliandelight:guarana_bottom_stage2": {
+      "textures": "textures/blocks/braziliandelight/guarana/guarana_bottom_stage2"
     },
-    "guarana_bottom_stage3": {
-      "textures": "textures/items/braziliandelight/guarana/guarana_bottom_stage3"
+    "braziliandelight:guarana_bottom_stage3": {
+      "textures": "textures/blocks/braziliandelight/guarana/guarana_bottom_stage3"
     },
-    "guarana_bottom_stage4": {
-      "textures": "textures/items/braziliandelight/guarana/guarana_bottom_stage4"
+    "braziliandelight:guarana_bottom_stage4": {
+      "textures": "textures/blocks/braziliandelight/guarana/guarana_bottom_stage4"
     },
-    "guarana_bottom_stage5": {
-      "textures": "textures/items/braziliandelight/guarana/guarana_bottom_stage5"
+    "braziliandelight:guarana_bottom_stage5": {
+      "textures": "textures/blocks/braziliandelight/guarana/guarana_bottom_stage5"
     },
-    "guarana_bottom_stage6": {
-      "textures": "textures/items/braziliandelight/guarana/guarana_bottom_stage6"
+    "braziliandelight:guarana_bottom_stage6": {
+      "textures": "textures/blocks/braziliandelight/guarana/guarana_bottom_stage6"
     },
-    "guarana_bottom_stage7": {
-      "textures": "textures/items/braziliandelight/guarana/guarana_bottom_stage7"
+    "braziliandelight:guarana_bottom_stage7": {
+      "textures": "textures/blocks/braziliandelight/guarana/guarana_bottom_stage7"
     },
-    "guarana_budding_stage0": {
-      "textures": "textures/items/braziliandelight/guarana/guarana_budding_stage0"
+    "braziliandelight:guarana_budding_stage0": {
+      "textures": "textures/blocks/braziliandelight/guarana/guarana_budding_stage0"
     },
-    "guarana_budding_stage1": {
-      "textures": "textures/items/braziliandelight/guarana/guarana_budding_stage1"
+    "braziliandelight:guarana_budding_stage1": {
+      "textures": "textures/blocks/braziliandelight/guarana/guarana_budding_stage1"
     },
-    "guarana_budding_stage2": {
-      "textures": "textures/items/braziliandelight/guarana/guarana_budding_stage2"
+    "braziliandelight:guarana_budding_stage2": {
+      "textures": "textures/blocks/braziliandelight/guarana/guarana_budding_stage2"
     },
-    "guarana_budding_stage3": {
-      "textures": "textures/items/braziliandelight/guarana/guarana_budding_stage3"
+    "braziliandelight:guarana_budding_stage3": {
+      "textures": "textures/blocks/braziliandelight/guarana/guarana_budding_stage3"
     },
-    "guarana_budding_stage4": {
-      "textures": "textures/items/braziliandelight/guarana/guarana_budding_stage4"
+    "braziliandelight:guarana_budding_stage4": {
+      "textures": "textures/blocks/braziliandelight/guarana/guarana_budding_stage4"
     },
-    "guarana_budding_stage5": {
-      "textures": "textures/items/braziliandelight/guarana/guarana_budding_stage5"
+    "braziliandelight:guarana_budding_stage5": {
+      "textures": "textures/blocks/braziliandelight/guarana/guarana_budding_stage5"
     },
-    "guarana_budding_stage6": {
-      "textures": "textures/items/braziliandelight/guarana/guarana_budding_stage6"
+    "braziliandelight:guarana_budding_stage6": {
+      "textures": "textures/blocks/braziliandelight/guarana/guarana_budding_stage6"
     },
-    "guarana_budding_stage7": {
-      "textures": "textures/items/braziliandelight/guarana/guarana_budding_stage7"
+    "braziliandelight:guarana_budding_stage7": {
+      "textures": "textures/blocks/braziliandelight/guarana/guarana_budding_stage7"
     },
-    "guarana_top_stage0": {
-      "textures": "textures/items/braziliandelight/guarana/guarana_top_stage0"
+    "braziliandelight:guarana_top_stage0": {
+      "textures": "textures/blocks/braziliandelight/guarana/guarana_top_stage0"
     },
-    "guarana_top_stage1": {
-      "textures": "textures/items/braziliandelight/guarana/guarana_top_stage1"
+    "braziliandelight:guarana_top_stage1": {
+      "textures": "textures/blocks/braziliandelight/guarana/guarana_top_stage1"
     },
-    "guarana_top_stage2": {
-      "textures": "textures/items/braziliandelight/guarana/guarana_top_stage2"
+    "braziliandelight:guarana_top_stage2": {
+      "textures": "textures/blocks/braziliandelight/guarana/guarana_top_stage2"
     },
-    "guarana_top_stage3": {
-      "textures": "textures/items/braziliandelight/guarana/guarana_top_stage3"
+    "braziliandelight:guarana_top_stage3": {
+      "textures": "textures/blocks/braziliandelight/guarana/guarana_top_stage3"
     },
-    "guarana_top_stage4": {
-      "textures": "textures/items/braziliandelight/guarana/guarana_top_stage4"
+    "braziliandelight:guarana_top_stage4": {
+      "textures": "textures/blocks/braziliandelight/guarana/guarana_top_stage4"
     },
-    "guarana_top_stage5": {
-      "textures": "textures/items/braziliandelight/guarana/guarana_top_stage5"
+    "braziliandelight:guarana_top_stage5": {
+      "textures": "textures/blocks/braziliandelight/guarana/guarana_top_stage5"
     },
-    "guarana_top_stage6": {
-      "textures": "textures/items/braziliandelight/guarana/guarana_top_stage6"
+    "braziliandelight:guarana_top_stage6": {
+      "textures": "textures/blocks/braziliandelight/guarana/guarana_top_stage6"
     },
-    "guarana_top_stage7": {
-      "textures": "textures/items/braziliandelight/guarana/guarana_top_stage7"
+    "braziliandelight:guarana_top_stage7": {
+      "textures": "textures/blocks/braziliandelight/guarana/guarana_top_stage7"
     },
-    "peanut_stage0": {
-      "textures": "textures/items/braziliandelight/peanut/peanut_stage0"
+    "braziliandelight:peanut_stage0": {
+      "textures": "textures/blocks/braziliandelight/peanut/peanut_stage0"
     },
-    "peanut_stage1": {
-      "textures": "textures/items/braziliandelight/peanut/peanut_stage1"
+    "braziliandelight:peanut_stage1": {
+      "textures": "textures/blocks/braziliandelight/peanut/peanut_stage1"
     },
-    "peanut_stage2": {
-      "textures": "textures/items/braziliandelight/peanut/peanut_stage2"
+    "braziliandelight:peanut_stage2": {
+      "textures": "textures/blocks/braziliandelight/peanut/peanut_stage2"
     },
-    "peanut_stage3": {
-      "textures": "textures/items/braziliandelight/peanut/peanut_stage3"
+    "braziliandelight:peanut_stage3": {
+      "textures": "textures/blocks/braziliandelight/peanut/peanut_stage3"
     },
-    "peanut_stage4": {
-      "textures": "textures/items/braziliandelight/peanut/peanut_stage4"
+    "braziliandelight:peanut_stage4": {
+      "textures": "textures/blocks/braziliandelight/peanut/peanut_stage4"
     },
-    "peanut_stage5": {
-      "textures": "textures/items/braziliandelight/peanut/peanut_stage5"
+    "braziliandelight:peanut_stage5": {
+      "textures": "textures/blocks/braziliandelight/peanut/peanut_stage5"
     },
-    "peanut_stage6": {
-      "textures": "textures/items/braziliandelight/peanut/peanut_stage6"
+    "braziliandelight:peanut_stage6": {
+      "textures": "textures/blocks/braziliandelight/peanut/peanut_stage6"
     },
-    "peanut_stage7": {
-      "textures": "textures/items/braziliandelight/peanut/peanut_stage7"
+    "braziliandelight:peanut_stage7": {
+      "textures": "textures/blocks/braziliandelight/peanut/peanut_stage7"
     }
   }
 }

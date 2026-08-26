@@ -1,0 +1,28 @@
+{
+    "format_version": "1.26.0",
+    "minecraft:item": {
+        "components": {
+            "minecraft:tags": {
+                "tags": [
+                    "farmersdelight:is_green_coconut"
+                ]
+            },
+            "minecraft:block_placer": {
+                "block": "braziliandelight:green_coconut",
+                "replace_block_item": true
+            },
+            "minecraft:icon": {
+                "textures": {
+                    "default": "braziliandelight:green_coconut"
+                }
+            }
+        },
+        "description": {
+            "identifier": "braziliandelight:green_coconut",
+            "menu_category": {
+                "category": "nature",
+                "group": "farmersdelight:itemGroup.name.crop"
+            }
+        }
+    }
+}

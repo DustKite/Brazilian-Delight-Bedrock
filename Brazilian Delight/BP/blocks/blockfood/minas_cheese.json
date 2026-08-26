@@ -38,19 +38,19 @@
           },
           "minecraft:material_instances": {
             "*": {
-              "texture": "minas_cheese_top"
+              "texture": "braziliandelight:minas_cheese_top"
             },
             "inner": {
-              "texture": "minas_cheese_inner"
+              "texture": "braziliandelight:minas_cheese_inner"
             },
             "side": {
-              "texture": "minas_cheese_side"
+              "texture": "braziliandelight:minas_cheese_side"
             },
             "top": {
-              "texture": "minas_cheese_top"
+              "texture": "braziliandelight:minas_cheese_top"
             },
             "bottom": {
-              "texture": "minas_cheese_bottom"
+              "texture": "braziliandelight:minas_cheese_bottom"
             }
           },
           "minecraft:geometry": "geometry.pie"
@@ -99,19 +99,19 @@
           ],
           "minecraft:material_instances": {
             "*": {
-              "texture": "minas_cheese_top"
+              "texture": "braziliandelight:minas_cheese_top"
             },
             "inner": {
-              "texture": "minas_cheese_inner"
+              "texture": "braziliandelight:minas_cheese_inner"
             },
             "side": {
-              "texture": "minas_cheese_side"
+              "texture": "braziliandelight:minas_cheese_side"
             },
             "top": {
-              "texture": "minas_cheese_top"
+              "texture": "braziliandelight:minas_cheese_top"
             },
             "bottom": {
-              "texture": "minas_cheese_bottom"
+              "texture": "braziliandelight:minas_cheese_bottom"
             }
           },
           "minecraft:loot": "loot_tables/farmersdelight/empty.json",
@@ -149,19 +149,19 @@
           ],
           "minecraft:material_instances": {
             "*": {
-              "texture": "minas_cheese_top"
+              "texture": "braziliandelight:minas_cheese_top"
             },
             "inner": {
-              "texture": "minas_cheese_inner"
+              "texture": "braziliandelight:minas_cheese_inner"
             },
             "side": {
-              "texture": "minas_cheese_side"
+              "texture": "braziliandelight:minas_cheese_side"
             },
             "top": {
-              "texture": "minas_cheese_top"
+              "texture": "braziliandelight:minas_cheese_top"
             },
             "bottom": {
-              "texture": "minas_cheese_bottom"
+              "texture": "braziliandelight:minas_cheese_bottom"
             }
           },
           "minecraft:loot": "loot_tables/farmersdelight/empty.json",
@@ -199,19 +199,19 @@
           ],
           "minecraft:material_instances": {
             "*": {
-              "texture": "minas_cheese_top"
+              "texture": "braziliandelight:minas_cheese_top"
             },
             "inner": {
-              "texture": "minas_cheese_inner"
+              "texture": "braziliandelight:minas_cheese_inner"
             },
             "side": {
-              "texture": "minas_cheese_side"
+              "texture": "braziliandelight:minas_cheese_side"
             },
             "top": {
-              "texture": "minas_cheese_top"
+              "texture": "braziliandelight:minas_cheese_top"
             },
             "bottom": {
-              "texture": "minas_cheese_bottom"
+              "texture": "braziliandelight:minas_cheese_bottom"
             }
           },
           "minecraft:loot": "loot_tables/farmersdelight/empty.json",
@@ -302,19 +302,19 @@
       },
       "minecraft:material_instances": {
         "*": {
-          "texture": "minas_cheese_top"
+          "texture": "braziliandelight:minas_cheese_top"
         },
         "inner": {
-          "texture": "minas_cheese_inner"
+          "texture": "braziliandelight:minas_cheese_inner"
         },
         "side": {
-          "texture": "minas_cheese_side"
+          "texture": "braziliandelight:minas_cheese_side"
         },
         "top": {
-          "texture": "minas_cheese_top"
+          "texture": "braziliandelight:minas_cheese_top"
         },
         "bottom": {
-          "texture": "minas_cheese_bottom"
+          "texture": "braziliandelight:minas_cheese_bottom"
         }
       }
     }

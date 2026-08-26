@@ -146,31 +146,31 @@
       },
       "minecraft:material_instances": {
         "*": {
-          "texture": "green_soup_pot_inside",
+          "texture": "braziliandelight:green_soup_pot_inside",
           "render_method": "alpha_test"
         },
         "inside": {
-          "texture": "green_soup_pot_inside",
+          "texture": "braziliandelight:green_soup_pot_inside",
           "render_method": "alpha_test"
         },
         "side": {
-          "texture": "cooking_pot_side",
+          "texture": "braziliandelight:cooking_pot_side",
           "render_method": "alpha_test"
         },
         "top": {
-          "texture": "cooking_pot_top",
+          "texture": "braziliandelight:cooking_pot_top",
           "render_method": "alpha_test"
         },
         "bottom": {
-          "texture": "pudding_bottom",
+          "texture": "braziliandelight:cooking_pot_bottom",
           "render_method": "alpha_test"
         },
         "hollow": {
-          "texture": "cooking_pot_hollow",
+          "texture": "braziliandelight:cooking_pot_hollow",
           "render_method": "alpha_test"
         },
         "parts": {
-          "texture": "cooking_pot_parts",
+          "texture": "braziliandelight:cooking_pot_parts",
           "render_method": "alpha_test"
         }
       }
