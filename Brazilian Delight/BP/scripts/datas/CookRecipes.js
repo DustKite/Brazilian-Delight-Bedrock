@@ -9,5 +9,6 @@ export const CookRecipes = [
     { id: "braziliandelight:cheese_bread_dough", result: "braziliandelight:cheese_bread" },
     { id: "braziliandelight:coffee_berries", result: "braziliandelight:coffee_beans" },
     { id: "braziliandelight:corn_on_a_stick", result: "braziliandelight:grilled_corn_on_a_stick" },
-    { id: "braziliandelight:corn", result: "braziliandelight:cooked_corn" }
+    { id: "braziliandelight:corn", result: "braziliandelight:cooked_corn" },
+    { id: "braziliandelight:raw_pastel", result: "braziliandelight:pastel" }
 ];

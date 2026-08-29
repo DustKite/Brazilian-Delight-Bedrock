@@ -6,6 +6,7 @@
             "minecraft:block_placer": {
                 "block": "braziliandelight:peanut_crop"
             },
+            "farmersdelight:seed": "braziliandelight:peanut_crop",
             "minecraft:icon": {
                 "textures": {
                     "default": "braziliandelight:peanut_seeds"

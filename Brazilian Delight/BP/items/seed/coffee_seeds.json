@@ -6,6 +6,7 @@
             "minecraft:block_placer": {
                 "block": "braziliandelight:coffee_crop_bottom"
             },
+            "farmersdelight:seed": "braziliandelight:coffee_crop_bottom",
             "minecraft:icon": {
                 "textures": {
                     "default": "braziliandelight:coffee_seeds"

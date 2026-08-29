@@ -4,7 +4,7 @@
         "description": {
             "identifier": "braziliandelight:guarana_crop_bottom",
             "states": {
-                "braziliandelight:budding": [
+                "farmersdelight:budding": [
                     0,
                     1,
                     2,
@@ -25,7 +25,7 @@
         },
         "permutations": [
             {
-                "condition": "query.block_state('braziliandelight:budding') == 0",
+                "condition": "query.block_state('farmersdelight:budding') == 0",
                 "components": {
                     "minecraft:geometry": "geometry.crop_cross",
                     "minecraft:material_instances": {
@@ -51,7 +51,7 @@
                 }
             },
             {
-                "condition": "query.block_state('braziliandelight:budding') == 1",
+                "condition": "query.block_state('farmersdelight:budding') == 1",
                 "components": {
                     "minecraft:geometry": "geometry.crop_cross",
                     "minecraft:material_instances": {
@@ -77,7 +77,7 @@
                 }
             },
             {
-                "condition": "query.block_state('braziliandelight:budding') == 2",
+                "condition": "query.block_state('farmersdelight:budding') == 2",
                 "components": {
                     "minecraft:geometry": "geometry.crop_cross",
                     "minecraft:material_instances": {
@@ -103,7 +103,7 @@
                 }
             },
             {
-                "condition": "query.block_state('braziliandelight:budding') == 3",
+                "condition": "query.block_state('farmersdelight:budding') == 3",
                 "components": {
                     "minecraft:geometry": "geometry.crop_cross",
                     "minecraft:material_instances": {
@@ -186,6 +186,19 @@
                 }
             },
             {
+                "condition": "query.block_state('farmersdelight:budding') >= 0",
+                "components": {
+                    "farmersdelight:crop": {
+                        "loot": "loot_tables/braziliandelight/empty.json",
+                        "state": {
+                            "name": "farmersdelight:budding",
+                            "age": 3,
+                            "age_after_harvest": 3
+                        }
+                    }
+                }
+            },
+            {
                 "condition": "query.block_state('farmersdelight:growth') >= 1",
                 "components": {
                     "minecraft:selection_box": {
@@ -199,6 +212,14 @@
                             16,
                             12
                         ]
+                    },
+                    "farmersdelight:crop": {
+                        "loot": "loot_tables/braziliandelight/empty.json",
+                        "state": {
+                            "name": "farmersdelight:growth",
+                            "age": 4,
+                            "age_after_harvest": 4
+                        }
                     }
                 }
             }

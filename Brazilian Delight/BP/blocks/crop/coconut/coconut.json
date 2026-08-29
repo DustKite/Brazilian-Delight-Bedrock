@@ -110,7 +110,7 @@
         }
       },
       "braziliandelight:coconut": {},
-      "braziliandelight:cocount_growth": {},
+      "braziliandelight:coconut_growth": {},
       "minecraft:tick": {
         "interval_range": [
           1,

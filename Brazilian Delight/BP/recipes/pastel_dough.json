@@ -1,0 +1,39 @@
+{
+    "format_version": "1.12",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "braziliandelight:pastel_dough"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "result": [
+            {
+                "item": "braziliandelight:pastel_dough",
+                "count": 1
+            },
+            {
+                "item": "minecraft:glass_bottle",
+                "count": 1
+            }
+        ],
+        "pattern": [
+            "DS",
+            "AP"
+        ],
+        "key": {
+            "D": {
+                "tag": "farmersdelight:is_dough"
+            },
+            "A": {
+                "tag": "farmersdelight:is_salt"
+            },
+            "S": {
+                "item": "minecraft:sugar"
+            },
+            "P": {
+                "item": "minecraft:potion"
+            }
+        }
+    }
+}

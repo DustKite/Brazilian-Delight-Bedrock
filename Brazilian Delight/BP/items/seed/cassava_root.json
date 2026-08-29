@@ -16,6 +16,7 @@
             "minecraft:block_placer": {
                 "block": "braziliandelight:cassava_crop_bottom"
             },
+            "farmersdelight:seed": "braziliandelight:cassava_crop_bottom",
             "minecraft:icon": {
                 "textures": {
                     "default": "braziliandelight:cassava_root"

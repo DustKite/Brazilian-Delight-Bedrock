@@ -341,6 +341,12 @@
     "braziliandelight:raw_pastel": {
       "textures": "textures/items/braziliandelight/raw_pastel"
     },
+    "braziliandelight:pastel": {
+      "textures": "textures/items/braziliandelight/pastel"
+    },
+    "braziliandelight:pastel_dough": {
+      "textures": "textures/items/braziliandelight/pastel_dough"
+    },
     "braziliandelight:repugnant_arrow": {
       "textures": "textures/items/braziliandelight/repugnant_arrow"
     },

@@ -3,7 +3,7 @@
     "minecraft:feature_rules": {
         "description": {
             "identifier": "braziliandelight:lemon_tree_feature_rules",
-            "places_feature": "braziliandelight:lemon_tree_random_feature"
+            "places_feature": "braziliandelight:global_lemon_tree_random_feature"
         },
         "conditions": {
             "placement_pass": "surface_pass",

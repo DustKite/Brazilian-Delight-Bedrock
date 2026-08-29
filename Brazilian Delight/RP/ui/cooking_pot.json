@@ -65,6 +65,16 @@
         ],
         "disable_anim_fast_forward": true
     },
+    "is_cooked_porkchop": {
+        "type": "image",
+        "texture": "textures/gui/is_cooked_porkchop",
+        "uv": "@2_fps",
+        "uv_size": [
+            16,
+            16
+        ],
+        "disable_anim_fast_forward": true
+    },
     "brazilian_delight_recipe_part_0": {
         "type": "panel",
         "size": [
@@ -1869,7 +1879,7 @@
                                         }
                                     },
                                     {
-                                        "cell1@cooking_pot.is_raw_porkchop": {
+                                        "cell1@cooking_pot.is_cooked_porkchop": {
                                             "offset": [
                                                 -14.625,
                                                 -7

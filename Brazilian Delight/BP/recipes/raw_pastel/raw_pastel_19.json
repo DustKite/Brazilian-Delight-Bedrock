@@ -1,0 +1,29 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "braziliandelight:raw_pastel_19"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "result": {
+      "item": "braziliandelight:raw_pastel",
+      "count": 1
+    },
+    "ingredients": [
+      {
+        "tag": "farmersdelight:is_dough"
+      },
+      {
+        "tag": "farmersdelight:cheese_slices"
+      },
+      {
+        "tag": "farmersdelight:is_raw_chicken"
+      },
+      {
+        "tag": "farmersdelight:is_onion"
+      }
+    ]
+  }
+}

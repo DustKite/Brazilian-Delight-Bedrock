@@ -4,7 +4,7 @@
         "description": {
             "identifier": "braziliandelight:acai_crop_top",
             "states": {
-                "braziliandelight:budding": [
+                "farmersdelight:budding": [
                     0,
                     1,
                     2,
@@ -81,7 +81,7 @@
                 }
             },
             {
-                "condition": "query.block_state('braziliandelight:budding') == 0",
+                "condition": "query.block_state('farmersdelight:budding') == 0",
                 "components": {
                     "minecraft:geometry": "geometry.braziliandelight_branch_bush",
                     "minecraft:material_instances": {
@@ -107,7 +107,7 @@
                 }
             },
             {
-                "condition": "query.block_state('braziliandelight:budding') == 1",
+                "condition": "query.block_state('farmersdelight:budding') == 1",
                 "components": {
                     "minecraft:geometry": "geometry.braziliandelight_branch_bush",
                     "minecraft:material_instances": {
@@ -133,7 +133,7 @@
                 }
             },
             {
-                "condition": "query.block_state('braziliandelight:budding') == 2",
+                "condition": "query.block_state('farmersdelight:budding') == 2",
                 "components": {
                     "minecraft:geometry": "geometry.braziliandelight_branch_bush",
                     "minecraft:material_instances": {
@@ -159,7 +159,7 @@
                 }
             },
             {
-                "condition": "query.block_state('braziliandelight:budding') == 3",
+                "condition": "query.block_state('farmersdelight:budding') == 3",
                 "components": {
                     "minecraft:geometry": "geometry.braziliandelight_branch_bush",
                     "minecraft:material_instances": {

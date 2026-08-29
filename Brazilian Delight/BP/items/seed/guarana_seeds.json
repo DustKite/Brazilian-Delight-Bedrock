@@ -6,6 +6,7 @@
             "minecraft:block_placer": {
                 "block": "braziliandelight:guarana_crop_bottom"
             },
+            "farmersdelight:seed": "braziliandelight:guarana_crop_bottom",
             "minecraft:icon": {
                 "textures": {
                     "default": "braziliandelight:guarana_seeds"

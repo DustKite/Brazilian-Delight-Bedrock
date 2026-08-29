@@ -76,12 +76,21 @@
 				"seconds_to_destroy": 0
 			},
 			"braziliandelight:sapling": {
+				"beehive": true,
 				"structures": [
 					"braziliandelight:lemon_tree_1_feature",
 					"braziliandelight:lemon_tree_2_feature",
 					"braziliandelight:lemon_tree_3_feature",
 					"braziliandelight:lemon_tree_4_feature",
 					"braziliandelight:lemon_tree_5_feature"
+				],
+				"beehive_chance": 0.05,
+				"beehive_structures": [
+					"braziliandelight:lemon_tree_with_beehive_1_feature",
+					"braziliandelight:lemon_tree_with_beehive_2_feature",
+					"braziliandelight:lemon_tree_with_beehive_3_feature",
+					"braziliandelight:lemon_tree_with_beehive_4_feature",
+					"braziliandelight:lemon_tree_with_beehive_5_feature"
 				],
 				"global_structure_offset": [
 					2,

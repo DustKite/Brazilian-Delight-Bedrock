@@ -26,7 +26,7 @@ class CoconutGrowthComponent {
         const itemStack = container.getItem(player.selectedSlotIndex);
         if (itemStack?.typeId !== "minecraft:bone_meal") return;
         const typeId = block.typeId;
-        if (typeId === "braziliandelight:green_cocount" || typeId === "braziliandelight:green_coconut") {
+        if (typeId === "braziliandelight:green_coconut") {
             const direction = block.permutation.getState('minecraft:cardinal_direction');
             const under = Number(block.permutation.getState("braziliandelight:under") ?? 1);
             this.spawnGrowEffects(block, player);
@@ -56,7 +56,7 @@ class CoconutGrowthComponent {
     onRandomTick(args) {
         const block = args.block;
         const typeId = block.typeId;
-        if (typeId === "braziliandelight:green_cocount" || typeId === "braziliandelight:green_coconut") {
+        if (typeId === "braziliandelight:green_coconut") {
             if (Math.random() < 0.50) {
                 const direction = block.permutation.getState('minecraft:cardinal_direction');
                 const under = Number(block.permutation.getState("braziliandelight:under") ?? 1);
@@ -89,7 +89,7 @@ class CoconutGrowthComponent {
 }
 export class CoconutGrowthRegister {
     register(args) {
-        args.blockComponentRegistry.registerCustomComponent('braziliandelight:cocount_growth', new CoconutGrowthComponent());
+        args.blockComponentRegistry.registerCustomComponent('braziliandelight:coconut_growth', new CoconutGrowthComponent());
     }
 }
 __decorate([

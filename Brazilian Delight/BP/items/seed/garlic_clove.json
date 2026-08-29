@@ -18,6 +18,7 @@
             "minecraft:block_placer": {
                 "block": "braziliandelight:garlic_crop"
             },
+            "farmersdelight:seed": "braziliandelight:garlic_crop",
             "minecraft:tags": {
                 "tags": [
                     "farmersdelight:is_garlic_clove"

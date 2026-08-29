@@ -28,12 +28,26 @@ function isSoftPlant(block) {
 
 function isValidGroundBlock(block) {
     if (!block || block.isAir || block.isLiquid) return false;
-    if (isLeafBlock(block)) return false;
+    if (isLeafBlock(block)) return true;
     const id = block.typeId;
     if (id === "minecraft:vine" || id.includes("vine") || block.hasTag("minecraft:vine")) return false;
     if (id.includes("coconut") || block.hasTag("braziliandelight:coconut")) return false;
     if (block.hasTag("minecraft:crop") || block.hasTag("plant") || block.hasTag("farmersdelight:wild_crop") || block.hasTag("crop") || isSoftPlant(block)) return false;
     return !block.hasTag("fertilize_area") || block.hasTag("grass") || block.hasTag("dirt") || block.hasTag("minecraft:is_pickaxe_item_destructible");
+}
+
+function isValidSmashBlock(block) {
+    if (!isValidGroundBlock(block)) return false;
+    if (isLeafBlock(block)) return false;
+    return true;
+}
+
+function canCoconutFallThrough(block) {
+    if (!block) return false;
+    if (block.isAir || block.typeId === "minecraft:air") return true;
+    if (isSoftPlant(block)) return true;
+    if (block.typeId.includes("coconut") || block.hasTag("braziliandelight:coconut")) return true;
+    return false;
 }
 
 function spawnFallingCoconut(block) {
@@ -76,17 +90,6 @@ function applyCoconutDamage(target, startY, currentY, dim, blockType) {
         const helmet = equippable.getEquipment(EquipmentSlot.Head);
         if (helmet) {
             finalDamage = rawDamage * 0.75;
-            const durability = helmet.getComponent("minecraft:durability") ?? helmet.getComponent("durability");
-            if (durability) {
-                const damageToHelmet = Math.max(1, Math.floor(rawDamage));
-                if (durability.damage + damageToHelmet >= durability.maxDurability) {
-                    equippable.setEquipment(EquipmentSlot.Head, undefined);
-                    dim.playSound("random.break", target.location);
-                } else {
-                    durability.damage += damageToHelmet;
-                    equippable.setEquipment(EquipmentSlot.Head, helmet);
-                }
-            }
         }
     }
     try {
@@ -122,19 +125,35 @@ function handleCoconutCheck(block) {
     const topIsLeaf = isLeafBlock(topBlock);
     const isUnder = Number(block.permutation.getState("braziliandelight:under") ?? 0) === 1;
     const isFallingState = block.permutation.getState("braziliandelight:falling") === true;
-    if (isUnder && isFallingState) {
-        spawnFallingCoconut(block);
-        return;
+
+    if (isUnder) {
+        if (isFallingState) {
+            if (canCoconutFallThrough(bottomBlock)) {
+                spawnFallingCoconut(block);
+                return;
+            } else {
+                block.setPermutation(block.permutation.withState("braziliandelight:falling", false));
+            }
+        }
+        if (!topIsLeaf) {
+            if (canCoconutFallThrough(bottomBlock)) {
+                spawnFallingCoconut(block);
+                return;
+            }
+            if (!isValidGroundBlock(bottomBlock)) {
+                ItemAPI.spawn(block, block.typeId, 1);
+                block.setType("minecraft:air");
+                return;
+            }
+        }
+    } else {
+        if (!isValidGroundBlock(bottomBlock)) {
+            ItemAPI.spawn(block, block.typeId, 1);
+            block.setType("minecraft:air");
+            return;
+        }
     }
-    if (!topIsLeaf && (bottomBlock?.isAir || bottomBlock?.typeId === "minecraft:air")) {
-        spawnFallingCoconut(block);
-        return;
-    }
-    if (!topIsLeaf && !isValidGroundBlock(bottomBlock)) {
-        ItemAPI.spawn(block, block.typeId, 1);
-        block.setType("minecraft:air");
-        return;
-    }
+
     const targetState = topIsLeaf ? 1 : 0;
     const currentState = Number(block.permutation.getState("braziliandelight:under") ?? 0);
     if (currentState !== targetState) {
@@ -142,11 +161,63 @@ function handleCoconutCheck(block) {
     }
 }
 
+function setAttributeValue(comp, val) {
+    if (!comp) return;
+    try {
+        if (typeof comp.setCurrentValue === "function") {
+            comp.setCurrentValue(val);
+        } else {
+            comp.currentValue = val;
+        }
+    } catch (e) {
+        try {
+            comp.currentValue = val;
+        } catch (e2) { }
+    }
+}
+
+function applySmashExhaustion(player) {
+    const satComp = player.getComponent("minecraft:player.saturation") ?? player.getComponent("saturation");
+    const hungerComp = player.getComponent("minecraft:player.hunger") ?? player.getComponent("hunger");
+    const sat = satComp ? satComp.currentValue : 0;
+    const hunger = hungerComp ? hungerComp.currentValue : 0;
+    let shouldDeal100PercentDamage = false;
+
+    if (sat > 0) {
+        setAttributeValue(satComp, Math.max(0, sat - 1));
+        if (hunger > 0) {
+            setAttributeValue(hungerComp, Math.max(0, hunger - 1));
+            if (hunger - 1 <= 0) {
+                shouldDeal100PercentDamage = true;
+            }
+        } else {
+            shouldDeal100PercentDamage = true;
+        }
+    } else {
+        if (hunger >= 2) {
+            setAttributeValue(hungerComp, hunger - 2);
+            if (hunger - 2 <= 0) {
+                shouldDeal100PercentDamage = true;
+            }
+        } else if (hunger > 0) {
+            setAttributeValue(hungerComp, 0);
+            shouldDeal100PercentDamage = true;
+        } else {
+            shouldDeal100PercentDamage = true;
+        }
+    }
+
+    if (shouldDeal100PercentDamage) {
+        player.applyDamage(1);
+    } else if (Math.random() < 0.10) {
+        player.applyDamage(1);
+    }
+}
+
 class CoconutComponent {
     constructor() {
         this.beforeOnPlayerPlace = this.beforeOnPlayerPlace.bind(this);
         this.onTick = this.onTick.bind(this);
-        this.onNeighborChanged = this.onNeighborChanged.bind(this);
     }
     beforeOnPlayerPlace(args) {
         if (!args?.block || !args?.permutationToPlace) return;
@@ -165,9 +236,6 @@ class CoconutComponent {
     onTick(args) {
         if (args?.block) handleCoconutCheck(args.block);
     }
-    onNeighborChanged(args) {
-        if (args?.block) handleCoconutCheck(args.block);
-    }
 }
 
 system.runInterval(() => {
@@ -180,6 +248,8 @@ system.runInterval(() => {
         ];
         for (const entity of fallingEntities) {
             if (!entity.isValid) continue;
+            if (entity.getDynamicProperty("is_landing")) continue;
+
             const loc = entity.location;
             const startY = Number(entity.getDynamicProperty("spawn_y") ?? loc.y);
             const blockType = String(entity.getDynamicProperty("block_type") ?? "braziliandelight:coconut");
@@ -190,7 +260,7 @@ system.runInterval(() => {
             if (startY - loc.y >= 0.5) {
                 const candidates = dim.getEntities({
                     location: loc,
-                    maxDistance: 0.85,
+                    maxDistance: 2.5,
                     excludeTypes: [
                         "braziliandelight:falling_coconut",
                         "braziliandelight:falling_golden_coconut",
@@ -198,7 +268,21 @@ system.runInterval(() => {
                         "minecraft:item"
                     ]
                 });
-                const hitLivingTargets = candidates.filter(t => t.id !== entity.id && (t.getComponent("health") || t.getComponent("minecraft:health")));
+
+                const hitLivingTargets = candidates.filter(t => {
+                    if (t.id === entity.id) return false;
+                    const healthComp = t.getComponent("health") || t.getComponent("minecraft:health");
+                    if (!healthComp) return false;
+
+                    const targetLoc = t.location;
+                    const dx = Math.abs(loc.x - targetLoc.x);
+                    const dz = Math.abs(loc.z - targetLoc.z);
+                    if (dx > 0.65 || dz > 0.65) return false;
+
+                    const dy = loc.y - targetLoc.y;
+                    return dy >= -0.2 && dy <= 2.3;
+                });
+
                 if (hitLivingTargets.length > 0) {
                     for (const target of hitLivingTargets) {
                         applyCoconutDamage(target, startY, loc.y, dim, blockType);
@@ -214,7 +298,7 @@ system.runInterval(() => {
             let solidGroundY = -999;
             const blockX = Math.floor(loc.x);
             const blockZ = Math.floor(loc.z);
-            for (let testY = Math.floor(loc.y); testY >= Math.floor(loc.y - 2); testY--) {
+            for (let testY = Math.floor(loc.y); testY >= Math.floor(loc.y - 3); testY--) {
                 const checkB = dim.getBlock({ x: blockX, y: testY, z: blockZ });
                 if (checkB && !checkB.isAir && !checkB.isLiquid && !isSoftPlant(checkB)) {
                     solidGroundY = testY;
@@ -222,27 +306,43 @@ system.runInterval(() => {
                 }
             }
 
-            const distanceToSolid = solidGroundY !== -999 ? (loc.y - (solidGroundY + 1.0)) : 999;
-            if (entity.isOnGround || distanceToSolid <= 0.8) {
-                entity.remove();
-                if (solidGroundY !== -999) {
-                    const placePos = { x: blockX, y: solidGroundY + 1, z: blockZ };
-                    const landingBlock = dim.getBlock(placePos);
-                    const groundBlock = dim.getBlock({ x: blockX, y: solidGroundY, z: blockZ });
-                    if (landingBlock && (landingBlock.isAir || landingBlock.isLiquid || isSoftPlant(landingBlock)) && isValidGroundBlock(groundBlock)) {
-                        landingBlock.setPermutation(
-                            BlockPermutation.resolve(blockType, {
-                                "minecraft:cardinal_direction": direction,
-                                "braziliandelight:under": 0,
-                                "braziliandelight:falling": false
-                            })
-                        );
-                        dim.playSound(landSound, loc);
-                    } else if (landingBlock) {
-                        ItemAPI.spawn(landingBlock, blockType, 1);
-                        dim.playSound(landSound, loc);
+            const surfaceY = solidGroundY !== -999 ? (solidGroundY + 1.0) : -999;
+            const vel = typeof entity.getVelocity === "function" ? (entity.getVelocity() || { x: 0, y: -0.5, z: 0 }) : { x: 0, y: -0.5, z: 0 };
+            const nextY = loc.y + (vel.y || -0.5);
+            const willLandNextTick = surfaceY !== -999 && (nextY <= surfaceY + 0.15 || loc.y <= surfaceY + 0.3 || entity.isOnGround);
+
+            if (willLandNextTick) {
+                entity.setDynamicProperty("is_landing", true);
+                try {
+                    entity.teleport({ x: loc.x, y: surfaceY, z: loc.z });
+                    entity.clearVelocity?.();
+                } catch (e) { }
+
+                system.runTimeout(() => {
+                    try {
+                        entity.remove();
+                    } catch (e) { }
+
+                    if (solidGroundY !== -999) {
+                        const placePos = { x: blockX, y: solidGroundY + 1, z: blockZ };
+                        const landingBlock = dim.getBlock(placePos);
+                        const groundBlock = dim.getBlock({ x: blockX, y: solidGroundY, z: blockZ });
+                        if (landingBlock && (landingBlock.isAir || landingBlock.isLiquid || isSoftPlant(landingBlock)) && isValidGroundBlock(groundBlock)) {
+                            landingBlock.setPermutation(
+                                BlockPermutation.resolve(blockType, {
+                                    "minecraft:cardinal_direction": direction,
+                                    "braziliandelight:under": 0,
+                                    "braziliandelight:falling": false
+                                })
+                            );
+                            dim.playSound(landSound, placePos);
+                        } else if (landingBlock) {
+                            ItemAPI.spawn(landingBlock, blockType, 1);
+                            dim.playSound(landSound, placePos);
+                        }
                     }
-                }
+                }, 2);
+                continue;
             }
         }
     }
@@ -256,12 +356,15 @@ export class CoconutRegister {
         const { player, block, blockFace, itemStack, isFirstEvent } = event;
         if (!player || !block || isFirstEvent === false) return;
         if (itemStack?.typeId !== "braziliandelight:coconut") return;
-        if (!isValidGroundBlock(block)) return;
+        if (!isValidSmashBlock(block)) return;
         const face = blockFace?.toString().toLowerCase();
         if (!["north", "south", "east", "west"].includes(face)) return;
         event.cancel = true;
         system.run(() => {
             player.playSound("hit.iron", block.location);
+            if (hasLimitedMaterials(player)) {
+                applySmashExhaustion(player);
+            }
             if (Math.random() < 0.25) {
                 ItemAPI.spawn(block, "braziliandelight:coconut_slice", 1);
                 const container = player.getComponent("inventory")?.container;

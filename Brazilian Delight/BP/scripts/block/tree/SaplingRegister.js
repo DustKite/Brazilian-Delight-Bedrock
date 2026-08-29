@@ -10,6 +10,40 @@ var __metadata = (this && this.__metadata) || function (k, v) {
 import { StartupEvent, system, EquipmentSlot } from "@minecraft/server";
 import { EventAPI } from "../../lib/EventAPI";
 
+const FLOWER_BLOCK_IDS = new Set([
+    "minecraft:poppy", "minecraft:blue_orchid", "minecraft:allium",
+    "minecraft:azure_bluet", "minecraft:red_tulip", "minecraft:orange_tulip",
+    "minecraft:white_tulip", "minecraft:pink_tulip", "minecraft:oxeye_daisy",
+    "minecraft:cornflower", "minecraft:lily_of_the_valley", "minecraft:dandelion",
+    "minecraft:wither_rose", "minecraft:sunflower", "minecraft:lilac",
+    "minecraft:rose_bush", "minecraft:peony", "minecraft:flowering_azalea",
+    "minecraft:azalea_leaves_flowered", "minecraft:mangrove_propagule",
+    "minecraft:pitcher_plant", "minecraft:torchflower", "minecraft:cherry_leaves",
+    "minecraft:pink_petals", "minecraft:wildflowers", "minecraft:cactus_flower",
+    "minecraft:closed_eyeblossom", "minecraft:open_eyeblossom"
+]);
+
+function hasNearbyFlower(dimension, pos) {
+    for (let dx = -2; dx <= 2; dx++) {
+        for (let dy = -2; dy <= 2; dy++) {
+            for (let dz = -2; dz <= 2; dz++) {
+                const targetBlock = dimension.getBlock({ x: pos.x + dx, y: pos.y + dy, z: pos.z + dz });
+                if (!targetBlock) continue;
+                if (
+                    FLOWER_BLOCK_IDS.has(targetBlock.typeId) ||
+                    targetBlock.hasTag("flower") ||
+                    targetBlock.hasTag("minecraft:flower") ||
+                    targetBlock.hasTag("flowers") ||
+                    targetBlock.hasTag("minecraft:flowers")
+                ) {
+                    return true;
+                }
+            }
+        }
+    }
+    return false;
+}
+
 function getOffset(pos, offset) {
     const ox = Array.isArray(offset) ? (offset[0] || 0) : 0;
     const oy = Array.isArray(offset) ? (offset[1] || 0) : 0;
@@ -56,10 +90,32 @@ function generateTree(block, dimension, sapling) {
     const originalPermutation = block.permutation;
     block.dimension.setBlockType(block.location, "minecraft:air");
     let success = false;
-    if (sapling?.structures && sapling.structures.length > 0) {
-        const index = getWeightedIndex(sapling.structure_weights, sapling.structures.length);
-        const feature = sapling.structures[index];
-        const offset = sapling.structure_offsets?.[index] ?? sapling.global_structure_offset;
+
+    const isBeehiveSupported = Boolean(sapling?.beehive || (sapling?.beehive_structures && sapling.beehive_structures.length > 0));
+    let shouldGenerateBeehive = false;
+
+    if (isBeehiveSupported) {
+        const flowerFound = hasNearbyFlower(dimension, locPos);
+        const beehiveChance = typeof sapling?.beehive_chance === "number" ? sapling.beehive_chance : 0.05;
+        shouldGenerateBeehive = flowerFound && Math.random() < beehiveChance;
+    }
+
+    const structures = shouldGenerateBeehive && sapling?.beehive_structures && sapling.beehive_structures.length > 0
+        ? sapling.beehive_structures
+        : sapling?.structures;
+
+    const weights = shouldGenerateBeehive && sapling?.beehive_structure_weights
+        ? sapling.beehive_structure_weights
+        : sapling?.structure_weights;
+
+    const offsets = shouldGenerateBeehive && sapling?.beehive_structure_offsets
+        ? sapling.beehive_structure_offsets
+        : sapling?.structure_offsets;
+
+    if (structures && structures.length > 0) {
+        const index = getWeightedIndex(weights, structures.length);
+        const feature = structures[index];
+        const offset = offsets?.[index] ?? sapling?.global_structure_offset;
         const targetLoc = getOffset(locPos, offset);
         try {
             success = dimension.placeFeature(feature, targetLoc);
@@ -67,16 +123,28 @@ function generateTree(block, dimension, sapling) {
             success = false;
         }
     } else {
+        const featureName = shouldGenerateBeehive
+            ? `braziliandelight:${sapling?.name}_tree_with_beehive_feature`
+            : `braziliandelight:${sapling?.name}_tree_feature`;
         try {
-            success = dimension.placeFeature(`braziliandelight:${sapling?.name}_tree_feature`, locPos);
+            success = dimension.placeFeature(featureName, locPos);
         } catch {
-            success = false;
+            if (shouldGenerateBeehive) {
+                try {
+                    success = dimension.placeFeature(`braziliandelight:${sapling?.name}_tree_feature`, locPos);
+                } catch {
+                    success = false;
+                }
+            } else {
+                success = false;
+            }
         }
     }
     if (!success) {
         block.setPermutation(originalPermutation);
     }
 }
+
 class SaplingComponent {
     constructor() {
         this.onPlayerInteract = this.onPlayerInteract.bind(this);

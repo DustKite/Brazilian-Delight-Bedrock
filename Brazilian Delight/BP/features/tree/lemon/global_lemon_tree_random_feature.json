@@ -1,0 +1,18 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:weighted_random_feature": {
+    "description": {
+      "identifier": "braziliandelight:global_lemon_tree_random_feature"
+    },
+    "features": [
+      [
+        "braziliandelight:lemon_tree_random_feature",
+        95
+      ],
+      [
+        "braziliandelight:lemon_tree_with_beehive_random_feature",
+        5
+      ]
+    ]
+  }
+}

@@ -8,7 +8,7 @@ var __metadata = (this && this.__metadata) || function (k, v) {
     if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
 };
 
-import { BlockPermutation, StartupEvent, system } from "@minecraft/server";
+import { BlockPermutation, PlayerBreakBlockAfterEvent, StartupEvent, system, world } from "@minecraft/server";
 import { EventAPI } from "../../lib/EventAPI";
 import { hasLimitedMaterials } from "../../lib/EntityUtil";
 import { takeItem } from "../../lib/ItemUtil";
@@ -39,6 +39,7 @@ function getBlockLightLevel(block) {
 }
 
 function getCropParts(typeId) {
+    if (!typeId || !typeId.startsWith("braziliandelight:")) return null;
     if (typeId.endsWith("_crop_bottom")) {
         return { isBottom: true, isTop: false, bottomId: typeId, topId: typeId.replace("_crop_bottom", "_crop_top") };
     }
@@ -68,42 +69,37 @@ class DoubleCropComponent {
         }
     }
 
-    onTick(args, param) {
-        const block = args.block;
-        const parts = getCropParts(block.typeId);
-        if (!parts) return;
-
-        const config = getComponentParams(param);
-
-        //向下生长
+    handlePartnerIntegrity(block, parts, config) {
         if (config.isHanging) {
             if (parts.isTop) {
-                const hadBottom = block.permutation.getState("braziliandelight:had_bottom");
-                if (hadBottom) {
+                const hadBottom = Boolean(block.permutation.getState("braziliandelight:had_bottom"));
+                const growth = Number(block.permutation.getState("farmersdelight:growth") ?? 0);
+                if (hadBottom || growth >= 1) {
                     const below = block.below();
-                    if (!below || below.typeId !== parts.bottomId) {
+                    if (!below || below.isAir || below.typeId !== parts.bottomId) {
                         block.setPermutation(
                             block.permutation
                                 .withState("farmersdelight:growth", 0)
-                                .withState("braziliandelight:budding", 0)
+                                .withState("farmersdelight:budding", 0)
                                 .withState("braziliandelight:had_bottom", false)
                         );
+                        return false;
                     }
                 }
             } else if (parts.isBottom) {
                 const above = block.above();
-                if (!above || above.typeId !== parts.topId) {
+                if (!above || above.isAir || above.typeId !== parts.topId) {
                     block.dimension.setBlockType(block.location, "minecraft:air");
+                    return false;
                 }
             }
-        }
-        //向上生长
-        else {
+        } else {
             if (parts.isBottom) {
-                const hadTop = block.permutation.getState("braziliandelight:had_top");
-                if (hadTop) {
+                const hadTop = Boolean(block.permutation.getState("braziliandelight:had_top"));
+                const growth = Number(block.permutation.getState("farmersdelight:growth") ?? 0);
+                if (hadTop || growth >= 1) {
                     const above = block.above();
-                    if (!above || above.typeId !== parts.topId) {
+                    if (!above || above.isAir || above.typeId !== parts.topId) {
                         if (config.breakBottomOnTopBroken || !config.canHarvest) {
                             const { x, y, z } = block.location;
                             block.dimension.runCommand(`setblock ${x} ${y} ${z} air destroy`);
@@ -111,16 +107,76 @@ class DoubleCropComponent {
                             block.setPermutation(
                                 block.permutation
                                     .withState("farmersdelight:growth", 0)
-                                    .withState("braziliandelight:budding", 0)
+                                    .withState("farmersdelight:budding", 0)
                                     .withState("braziliandelight:had_top", false)
                             );
+                        }
+                        return false;
+                    }
+                }
+            } else if (parts.isTop) {
+                const below = block.below();
+                if (!below || below.isAir || below.typeId !== parts.bottomId) {
+                    block.dimension.setBlockType(block.location, "minecraft:air");
+                    return false;
+                }
+            }
+        }
+        return true;
+    }
+
+    onTick(args, param) {
+        const block = args.block;
+        const parts = getCropParts(block.typeId);
+        if (!parts) return;
+
+        const config = getComponentParams(param);
+        if (!this.handlePartnerIntegrity(block, parts, config)) return;
+
+        if (config.isHanging) {
+            if (parts.isTop) {
+                const hadBottom = Boolean(block.permutation.getState("braziliandelight:had_bottom"));
+                if (hadBottom) {
+                    const below = block.below();
+                    if (below && below.typeId === parts.bottomId) {
+                        const bottomGrowth = Number(below.permutation.getState("farmersdelight:growth") ?? 0);
+                        const topGrowth = Number(block.permutation.getState("farmersdelight:growth") ?? 0);
+                        if (bottomGrowth >= 1 && topGrowth !== bottomGrowth) {
+                            block.setPermutation(block.permutation.withState("farmersdelight:growth", bottomGrowth));
+                        }
+                    }
+                }
+            } else if (parts.isBottom) {
+                const above = block.above();
+                if (above && above.typeId === parts.topId) {
+                    const bottomGrowth = Number(block.permutation.getState("farmersdelight:growth") ?? 0);
+                    const topGrowth = Number(above.permutation.getState("farmersdelight:growth") ?? 0);
+                    if (bottomGrowth >= 1 && topGrowth !== bottomGrowth) {
+                        above.setPermutation(above.permutation.withState("farmersdelight:growth", bottomGrowth));
+                    }
+                }
+            }
+        } else {
+            if (parts.isBottom) {
+                const hadTop = Boolean(block.permutation.getState("braziliandelight:had_top"));
+                if (hadTop) {
+                    const above = block.above();
+                    if (above && above.typeId === parts.topId) {
+                        const bottomGrowth = Number(block.permutation.getState("farmersdelight:growth") ?? 0);
+                        const topGrowth = Number(above.permutation.getState("farmersdelight:growth") ?? 0);
+                        if (bottomGrowth >= 1 && topGrowth !== bottomGrowth) {
+                            above.setPermutation(above.permutation.withState("farmersdelight:growth", bottomGrowth));
                         }
                     }
                 }
             } else if (parts.isTop) {
                 const below = block.below();
-                if (!below || below.typeId !== parts.bottomId) {
-                    block.dimension.setBlockType(block.location, "minecraft:air");
+                if (below && below.typeId === parts.bottomId) {
+                    const bottomGrowth = Number(below.permutation.getState("farmersdelight:growth") ?? 0);
+                    const topGrowth = Number(block.permutation.getState("farmersdelight:growth") ?? 0);
+                    if (bottomGrowth >= 1 && topGrowth !== bottomGrowth) {
+                        block.setPermutation(block.permutation.withState("farmersdelight:growth", bottomGrowth));
+                    }
                 }
             }
         }
@@ -132,18 +188,18 @@ class DoubleCropComponent {
         if (!parts) return;
 
         const config = getComponentParams(param);
+        if (!this.handlePartnerIntegrity(block, parts, config)) return;
         if (config.minLightLevel > 0 && getBlockLightLevel(block) < config.minLightLevel) return;
         if (Math.random() > config.growthChance) return;
 
-        //向下生长
         if (config.isHanging) {
             if (parts.isTop) {
-                const budding = Number(block.permutation.getState("braziliandelight:budding") ?? 0);
+                const budding = Number(block.permutation.getState("farmersdelight:budding") ?? 0);
                 const hadBottom = Boolean(block.permutation.getState("braziliandelight:had_bottom"));
                 const growth = Number(block.permutation.getState("farmersdelight:growth") ?? 0);
 
                 if (!hadBottom && budding < 3) {
-                    block.setPermutation(block.permutation.withState("braziliandelight:budding", budding + 1));
+                    block.setPermutation(block.permutation.withState("farmersdelight:budding", budding + 1));
                     return;
                 }
                 if (!hadBottom && budding === 3) {
@@ -179,16 +235,14 @@ class DoubleCropComponent {
                     }
                 }
             }
-        }
-        //向上生长
-        else {
+        } else {
             if (parts.isBottom) {
-                const budding = Number(block.permutation.getState("braziliandelight:budding") ?? 0);
+                const budding = Number(block.permutation.getState("farmersdelight:budding") ?? 0);
                 const hadTop = Boolean(block.permutation.getState("braziliandelight:had_top"));
                 const growth = Number(block.permutation.getState("farmersdelight:growth") ?? 0);
 
                 if (!hadTop && budding < 3) {
-                    block.setPermutation(block.permutation.withState("braziliandelight:budding", budding + 1));
+                    block.setPermutation(block.permutation.withState("farmersdelight:budding", budding + 1));
                     return;
                 }
                 if (!hadTop && budding === 3) {
@@ -235,19 +289,20 @@ class DoubleCropComponent {
         if (!parts) return;
 
         const config = getComponentParams(param);
+        if (!this.handlePartnerIntegrity(block, parts, config)) return;
+
         const container = player.getComponent("inventory")?.container;
         const itemStack = container?.getItem(player.selectedSlotIndex);
 
         if (itemStack?.typeId === "minecraft:bone_meal") {
-            // 向下生长
             if (config.isHanging) {
                 if (parts.isTop) {
-                    const budding = Number(block.permutation.getState("braziliandelight:budding") ?? 0);
+                    const budding = Number(block.permutation.getState("farmersdelight:budding") ?? 0);
                     const hadBottom = Boolean(block.permutation.getState("braziliandelight:had_bottom"));
                     const growth = Number(block.permutation.getState("farmersdelight:growth") ?? 0);
 
                     if (!hadBottom && budding < 3) {
-                        block.setPermutation(block.permutation.withState("braziliandelight:budding", budding + 1));
+                        block.setPermutation(block.permutation.withState("farmersdelight:budding", budding + 1));
                         this.playBoneMealEffect(block, player, container);
                         return;
                     }
@@ -293,16 +348,14 @@ class DoubleCropComponent {
                         return;
                     }
                 }
-            }
-            // 向上生长
-            else {
+            } else {
                 if (parts.isBottom) {
-                    const budding = Number(block.permutation.getState("braziliandelight:budding") ?? 0);
+                    const budding = Number(block.permutation.getState("farmersdelight:budding") ?? 0);
                     const hadTop = Boolean(block.permutation.getState("braziliandelight:had_top"));
                     const growth = Number(block.permutation.getState("farmersdelight:growth") ?? 0);
 
                     if (!hadTop && budding < 3) {
-                        block.setPermutation(block.permutation.withState("braziliandelight:budding", budding + 1));
+                        block.setPermutation(block.permutation.withState("farmersdelight:budding", budding + 1));
                         this.playBoneMealEffect(block, player, container);
                         return;
                     }
@@ -399,6 +452,58 @@ export class DoubleCropRegister {
     register(args) {
         args.blockComponentRegistry.registerCustomComponent("braziliandelight:double_crop", new DoubleCropComponent());
     }
+
+    onPlayerBreakBlock(event) {
+        const { block, brokenBlockPermutation, dimension } = event;
+        if (!brokenBlockPermutation) return;
+        const brokenId = brokenBlockPermutation.type.id;
+        const parts = getCropParts(brokenId);
+        if (!parts) return;
+
+        const isCassava = brokenId.includes("cassava");
+        const isAcai = brokenId.includes("acai");
+
+        if (!isAcai) {
+            if (parts.isTop) {
+                const below = block.below(1);
+                if (below && below.typeId === parts.bottomId) {
+                    if (isCassava) {
+                        const { x, y, z } = below.location;
+                        dimension.runCommand(`setblock ${x} ${y} ${z} air destroy`);
+                    } else {
+                        below.setPermutation(
+                            below.permutation
+                                .withState("farmersdelight:growth", 0)
+                                .withState("farmersdelight:budding", 0)
+                                .withState("braziliandelight:had_top", false)
+                        );
+                    }
+                }
+            } else if (parts.isBottom) {
+                const above = block.above(1);
+                if (above && above.typeId === parts.topId) {
+                    dimension.setBlockType(above.location, "minecraft:air");
+                }
+            }
+        } else {
+            if (parts.isBottom) {
+                const above = block.above(1);
+                if (above && above.typeId === parts.topId) {
+                    above.setPermutation(
+                        above.permutation
+                            .withState("farmersdelight:growth", 0)
+                            .withState("farmersdelight:budding", 0)
+                            .withState("braziliandelight:had_bottom", false)
+                    );
+                }
+            } else if (parts.isTop) {
+                const below = block.below(1);
+                if (below && below.typeId === parts.bottomId) {
+                    dimension.setBlockType(below.location, "minecraft:air");
+                }
+            }
+        }
+    }
 }
 
 __decorate([
@@ -407,3 +512,10 @@ __decorate([
     __metadata("design:paramtypes", [StartupEvent]),
     __metadata("design:returntype", void 0)
 ], DoubleCropRegister.prototype, "register", null);
+
+__decorate([
+    EventAPI.register(world.afterEvents.playerBreakBlock),
+    __metadata("design:type", Function),
+    __metadata("design:paramtypes", [PlayerBreakBlockAfterEvent]),
+    __metadata("design:returntype", void 0)
+], DoubleCropRegister.prototype, "onPlayerBreakBlock", null);
