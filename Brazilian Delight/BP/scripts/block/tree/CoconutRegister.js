@@ -7,13 +7,15 @@ var __decorate = (this && this.__decorate) || function (decorators, target, key,
 var __metadata = (this && this.__metadata) || function (k, v) {
     if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
 };
-import { BlockPermutation, EntityDamageCause, EntityDieAfterEvent, EquipmentSlot, PlayerInteractWithBlockBeforeEvent, StartupEvent, system, world } from "@minecraft/server";
+
+import { BlockPermutation, Direction, EntityDamageCause, EntityDieAfterEvent, ItemUseBeforeEvent, PlayerInteractWithBlockBeforeEvent, ProjectileHitBlockAfterEvent, ProjectileHitEntityAfterEvent, StartupEvent, system, world } from "@minecraft/server";
 import { ItemAPI } from "../../lib/ItemAPI";
 import { EventAPI } from "../../lib/EventAPI";
 import { hasLimitedMaterials } from "../../lib/EntityUtil";
 import { takeItem } from "../../lib/ItemUtil";
 
 const coconutHitTargets = new Map();
+const coconutPlacedPlayers = new Map();
 
 function isLeafBlock(block) {
     if (!block) return false;
@@ -34,12 +36,6 @@ function isValidGroundBlock(block) {
     if (id.includes("coconut") || block.hasTag("braziliandelight:coconut")) return false;
     if (block.hasTag("minecraft:crop") || block.hasTag("plant") || block.hasTag("farmersdelight:wild_crop") || block.hasTag("crop") || isSoftPlant(block)) return false;
     return !block.hasTag("fertilize_area") || block.hasTag("grass") || block.hasTag("dirt") || block.hasTag("minecraft:is_pickaxe_item_destructible");
-}
-
-function isValidSmashBlock(block) {
-    if (!isValidGroundBlock(block)) return false;
-    if (isLeafBlock(block)) return false;
-    return true;
 }
 
 function canCoconutFallThrough(block) {
@@ -87,7 +83,7 @@ function applyCoconutDamage(target, startY, currentY, dim, blockType) {
     let finalDamage = rawDamage;
     const equippable = target.getComponent("minecraft:equippable") ?? target.getComponent("equippable");
     if (equippable) {
-        const helmet = equippable.getEquipment(EquipmentSlot.Head);
+        const helmet = equippable.getEquipment("Head");
         if (helmet) {
             finalDamage = rawDamage * 0.75;
         }
@@ -161,57 +157,54 @@ function handleCoconutCheck(block) {
     }
 }
 
-function setAttributeValue(comp, val) {
-    if (!comp) return;
-    try {
-        if (typeof comp.setCurrentValue === "function") {
-            comp.setCurrentValue(val);
-        } else {
-            comp.currentValue = val;
-        }
-    } catch (e) {
-        try {
-            comp.currentValue = val;
-        } catch (e2) { }
-    }
-}
+function tryPlaceCoconut(player, hitBlock, face) {
+    if (!player || !hitBlock) return false;
+    if (hitBlock.typeId === "farmersdelight:cutting_board") return false;
 
-function applySmashExhaustion(player) {
-    const satComp = player.getComponent("minecraft:player.saturation") ?? player.getComponent("saturation");
-    const hungerComp = player.getComponent("minecraft:player.hunger") ?? player.getComponent("hunger");
-    const sat = satComp ? satComp.currentValue : 0;
-    const hunger = hungerComp ? hungerComp.currentValue : 0;
-    let shouldDeal100PercentDamage = false;
+    let underState = 0;
+    let targetPos = null;
 
-    if (sat > 0) {
-        setAttributeValue(satComp, Math.max(0, sat - 1));
-        if (hunger > 0) {
-            setAttributeValue(hungerComp, Math.max(0, hunger - 1));
-            if (hunger - 1 <= 0) {
-                shouldDeal100PercentDamage = true;
-            }
-        } else {
-            shouldDeal100PercentDamage = true;
-        }
+    if (face === Direction.Up) {
+        if (!isValidGroundBlock(hitBlock)) return false;
+        underState = 0;
+        targetPos = hitBlock.above(1)?.location;
+    } else if (face === Direction.Down) {
+        if (!isLeafBlock(hitBlock)) return false;
+        underState = 1;
+        targetPos = hitBlock.below(1)?.location;
     } else {
-        if (hunger >= 2) {
-            setAttributeValue(hungerComp, hunger - 2);
-            if (hunger - 2 <= 0) {
-                shouldDeal100PercentDamage = true;
-            }
-        } else if (hunger > 0) {
-            setAttributeValue(hungerComp, 0);
-            shouldDeal100PercentDamage = true;
-        } else {
-            shouldDeal100PercentDamage = true;
-        }
+        return false;
     }
 
-    if (shouldDeal100PercentDamage) {
-        player.applyDamage(1);
-    } else if (Math.random() < 0.10) {
-        player.applyDamage(1);
-    }
+    if (!targetPos) return false;
+    const targetBlock = hitBlock.dimension.getBlock(targetPos);
+    if (!targetBlock || (!targetBlock.isAir && !isSoftPlant(targetBlock))) return false;
+
+    const rotation = player.getRotation();
+    const yRot = ((rotation.y % 360) + 360) % 360;
+    let cardinalDirection = "south";
+    if (yRot >= 315 || yRot < 45) cardinalDirection = "south";
+    else if (yRot >= 45 && yRot < 135) cardinalDirection = "west";
+    else if (yRot >= 135 && yRot < 225) cardinalDirection = "north";
+    else cardinalDirection = "east";
+
+    system.run(() => {
+        targetBlock.setPermutation(BlockPermutation.resolve("braziliandelight:coconut", {
+            "minecraft:cardinal_direction": cardinalDirection,
+            "braziliandelight:under": underState,
+            "braziliandelight:falling": false
+        }));
+        hitBlock.dimension.playSound("dig.wood", targetPos);
+
+        if (hasLimitedMaterials(player)) {
+            const container = player.getComponent("inventory")?.container;
+            if (container) {
+                takeItem(container, player.selectedSlotIndex, 1);
+            }
+        }
+    });
+
+    return true;
 }
 
 class CoconutComponent {
@@ -352,28 +345,56 @@ export class CoconutRegister {
     register(args) {
         args.blockComponentRegistry.registerCustomComponent("braziliandelight:coconut", new CoconutComponent());
     }
+
     onPlayerInteractWithBlock(event) {
         const { player, block, blockFace, itemStack, isFirstEvent } = event;
-        if (!player || !block || isFirstEvent === false) return;
+        if (!player || !block || !isFirstEvent) return;
         if (itemStack?.typeId !== "braziliandelight:coconut") return;
-        if (!isValidSmashBlock(block)) return;
-        const face = blockFace?.toString().toLowerCase();
-        if (!["north", "south", "east", "west"].includes(face)) return;
-        event.cancel = true;
-        system.run(() => {
-            player.playSound("hit.iron", block.location);
-            if (hasLimitedMaterials(player)) {
-                applySmashExhaustion(player);
-            }
-            if (Math.random() < 0.25) {
-                ItemAPI.spawn(block, "braziliandelight:coconut_slice", 1);
-                const container = player.getComponent("inventory")?.container;
-                if (container && hasLimitedMaterials(player)) {
-                    takeItem(container, player.selectedSlotIndex, 1);
-                }
-            }
-        });
+
+        if (tryPlaceCoconut(player, block, blockFace)) {
+            coconutPlacedPlayers.set(player.id, system.currentTick);
+            event.cancel = true;
+        }
     }
+
+    onItemUse(event) {
+        const { source: player, itemStack } = event;
+        if (!player || !itemStack || itemStack.typeId !== "braziliandelight:coconut") return;
+
+        if (coconutPlacedPlayers.get(player.id) === system.currentTick) {
+            event.cancel = true;
+            return;
+        }
+
+        const ray = player.getBlockFromViewDirection({ maxDistance: 5 });
+        if (ray && ray.block) {
+            if (tryPlaceCoconut(player, ray.block, ray.face)) {
+                coconutPlacedPlayers.set(player.id, system.currentTick);
+                event.cancel = true;
+            }
+        }
+    }
+
+    onProjectileHitBlock(event) {
+        const { projectile, location, dimension } = event;
+        if (!projectile || !projectile.typeId.includes("coconut")) return;
+        const spawnPos = { x: Math.floor(location.x), y: Math.floor(location.y) + 0.5, z: Math.floor(location.z) };
+        const targetBlock = dimension.getBlock(spawnPos);
+        if (targetBlock) {
+            ItemAPI.spawn(targetBlock, "braziliandelight:coconut_slice", 1);
+        }
+    }
+
+    onProjectileHitEntity(event) {
+        const { projectile, location, dimension } = event;
+        if (!projectile || !projectile.typeId.includes("coconut")) return;
+        const spawnPos = { x: Math.floor(location.x), y: Math.floor(location.y) + 0.5, z: Math.floor(location.z) };
+        const targetBlock = dimension.getBlock(spawnPos);
+        if (targetBlock) {
+            ItemAPI.spawn(targetBlock, "braziliandelight:coconut_slice", 1);
+        }
+    }
+
     onEntityDie(event) {
         const deadEntity = event.deadEntity;
         if (!deadEntity) return;
@@ -408,6 +429,27 @@ __decorate([
     __metadata("design:paramtypes", [PlayerInteractWithBlockBeforeEvent]),
     __metadata("design:returntype", void 0)
 ], CoconutRegister.prototype, "onPlayerInteractWithBlock", null);
+
+__decorate([
+    EventAPI.register(world.beforeEvents.itemUse),
+    __metadata("design:type", Function),
+    __metadata("design:paramtypes", [ItemUseBeforeEvent]),
+    __metadata("design:returntype", void 0)
+], CoconutRegister.prototype, "onItemUse", null);
+
+__decorate([
+    EventAPI.register(world.afterEvents.projectileHitBlock),
+    __metadata("design:type", Function),
+    __metadata("design:paramtypes", [ProjectileHitBlockAfterEvent]),
+    __metadata("design:returntype", void 0)
+], CoconutRegister.prototype, "onProjectileHitBlock", null);
+
+__decorate([
+    EventAPI.register(world.afterEvents.projectileHitEntity),
+    __metadata("design:type", Function),
+    __metadata("design:paramtypes", [ProjectileHitEntityAfterEvent]),
+    __metadata("design:returntype", void 0)
+], CoconutRegister.prototype, "onProjectileHitEntity", null);
 
 __decorate([
     EventAPI.register(world.afterEvents.entityDie),

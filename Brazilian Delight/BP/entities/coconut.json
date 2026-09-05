@@ -1,0 +1,44 @@
+{
+    "format_version": "1.12.0",
+    "minecraft:entity": {
+        "description": {
+            "identifier": "braziliandelight:coconut",
+            "is_spawnable": false,
+            "is_summonable": true,
+            "is_experimental": false,
+            "runtime_identifier": "minecraft:snowball"
+        },
+        "components": {
+            "minecraft:collision_box": {
+                "width": 0.25,
+                "height": 0.25
+            },
+            "minecraft:projectile": {
+                "on_hit": {
+                    "impact_damage": {
+                        "damage": 6,
+                        "knockback": false,
+                        "destroy_on_hit": true
+                    },
+                    "particle_on_hit": {
+                        "particle_type": "iconcrack",
+                        "num_particles": 18,
+                        "on_entity_hit": true,
+                        "on_other_hit": true
+                    },
+                    "remove_on_hit": {}
+                },
+                "power": 1.5,
+                "gravity": 0.05,
+                "particle": "iconcrack",
+                "hit_ground_sound": "wood",
+                "angle_offset": 0.0
+            },
+            "minecraft:physics": {},
+            "minecraft:pushable": {
+                "is_pushable": true,
+                "is_pushable_by_piston": true
+            }
+        }
+    }
+}
