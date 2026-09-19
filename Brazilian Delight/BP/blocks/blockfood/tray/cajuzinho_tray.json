@@ -1,204 +1,201 @@
 {
-  "format_version": "1.26.0",
-  "minecraft:block": {
-    "description": {
-      "identifier": "braziliandelight:cajuzinho_tray",
-      "states": {
-        "farmersdelight:food_block_stage": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          6
-        ]
-      },
-      "traits": {
-        "minecraft:placement_direction": {
-          "enabled_states": [
-            "minecraft:cardinal_direction"
-          ],
-          "y_rotation_offset": 0.0
-        }
-      }
-    },
-    "permutations": [
-      {
-        "condition": "query.block_state('farmersdelight:food_block_stage') == 0",
-        "components": {
-          "minecraft:geometry": "geometry.braziliandelight_balls_tray"
-        }
-      },
-      {
-        "condition": "query.block_state('farmersdelight:food_block_stage') == 1",
-        "components": {
-          "minecraft:loot": "loot_tables/braziliandelight/blockfood/bowl.json",
-          "minecraft:geometry": "geometry.braziliandelight_balls_tray_part_1"
-        }
-      },
-      {
-        "condition": "query.block_state('farmersdelight:food_block_stage') == 2",
-        "components": {
-          "minecraft:loot": "loot_tables/braziliandelight/blockfood/bowl.json",
-          "minecraft:geometry": "geometry.braziliandelight_balls_tray_part_2"
-        }
-      },
-      {
-        "condition": "query.block_state('farmersdelight:food_block_stage') == 3",
-        "components": {
-          "minecraft:loot": "loot_tables/braziliandelight/blockfood/bowl.json",
-          "minecraft:geometry": "geometry.braziliandelight_balls_tray_part_3"
-        }
-      },
-      {
-        "condition": "query.block_state('farmersdelight:food_block_stage') == 4",
-        "components": {
-          "minecraft:loot": "loot_tables/braziliandelight/blockfood/bowl.json",
-          "minecraft:geometry": "geometry.braziliandelight_balls_tray_part_4"
-        }
-      },
-      {
-        "condition": "query.block_state('farmersdelight:food_block_stage') == 5",
-        "components": {
-          "minecraft:loot": "loot_tables/braziliandelight/blockfood/bowl.json",
-          "minecraft:geometry": "geometry.braziliandelight_balls_tray_part_5"
-        }
-      },
-      {
-        "condition": "query.block_state('farmersdelight:food_block_stage') == 6",
-        "components": {
-          "minecraft:selection_box": {
-            "origin": [
-              -7.0,
-              0.0,
-              -7.0
-            ],
-            "size": [
-              14.0,
-              2.0,
-              14.0
-            ]
-          },
-          "minecraft:collision_box": {
-            "origin": [
-              -7.0,
-              0.0,
-              -7.0
-            ],
-            "size": [
-              14.0,
-              2.0,
-              14.0
-            ]
-          },
-          "minecraft:loot": "loot_tables/braziliandelight/blockfood/bowl.json",
-          "minecraft:geometry": "geometry.braziliandelight_balls_tray_part_6"
-        }
-      },
-      {
-        "condition": "query.block_state('minecraft:cardinal_direction') == 'north'",
-        "components": {
-          "minecraft:transformation": {
-            "rotation": [
-              0,
-              180,
-              0
-            ]
-          }
-        }
-      },
-      {
-        "condition": "query.block_state('minecraft:cardinal_direction') == 'south'",
-        "components": {
-          "minecraft:transformation": {
-            "rotation": [
-              0,
-              0,
-              0
-            ]
-          }
-        }
-      },
-      {
-        "condition": "query.block_state('minecraft:cardinal_direction') == 'west'",
-        "components": {
-          "minecraft:transformation": {
-            "rotation": [
-              0,
-              270,
-              0
-            ]
-          }
-        }
-      },
-      {
-        "condition": "query.block_state('minecraft:cardinal_direction') == 'east'",
-        "components": {
-          "minecraft:transformation": {
-            "rotation": [
-              0,
-              90,
-              0
-            ]
-          }
-        }
-      }
-    ],
-    "components": {
-      "minecraft:connection_rule": {
-        "accepts_connections_from": "none"
-      },
-      "braziliandelight:tray": {},
-      "minecraft:selection_box": {
-        "origin": [
-          -7.0,
-          0.0,
-          -7.0
+    "format_version": "1.21.90",
+    "minecraft:block": {
+        "description": {
+            "identifier": "braziliandelight:cajuzinho_tray",
+            "states": {
+                "farmersdelight:food_block_stage": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                ]
+            },
+            "traits": {
+                "minecraft:placement_direction": {
+                    "enabled_states": [
+                        "minecraft:cardinal_direction"
+                    ],
+                    "y_rotation_offset": 0.0
+                }
+            }
+        },
+        "permutations": [
+            {
+                "condition": "query.block_state('farmersdelight:food_block_stage') == 0",
+                "components": {
+                    "minecraft:geometry": "geometry.braziliandelight_balls_tray"
+                }
+            },
+            {
+                "condition": "query.block_state('farmersdelight:food_block_stage') == 1",
+                "components": {
+                    "minecraft:loot": "loot_tables/braziliandelight/blockfood/bowl.json",
+                    "minecraft:geometry": "geometry.braziliandelight_balls_tray_part_1"
+                }
+            },
+            {
+                "condition": "query.block_state('farmersdelight:food_block_stage') == 2",
+                "components": {
+                    "minecraft:loot": "loot_tables/braziliandelight/blockfood/bowl.json",
+                    "minecraft:geometry": "geometry.braziliandelight_balls_tray_part_2"
+                }
+            },
+            {
+                "condition": "query.block_state('farmersdelight:food_block_stage') == 3",
+                "components": {
+                    "minecraft:loot": "loot_tables/braziliandelight/blockfood/bowl.json",
+                    "minecraft:geometry": "geometry.braziliandelight_balls_tray_part_3"
+                }
+            },
+            {
+                "condition": "query.block_state('farmersdelight:food_block_stage') == 4",
+                "components": {
+                    "minecraft:loot": "loot_tables/braziliandelight/blockfood/bowl.json",
+                    "minecraft:geometry": "geometry.braziliandelight_balls_tray_part_4"
+                }
+            },
+            {
+                "condition": "query.block_state('farmersdelight:food_block_stage') == 5",
+                "components": {
+                    "minecraft:loot": "loot_tables/braziliandelight/blockfood/bowl.json",
+                    "minecraft:geometry": "geometry.braziliandelight_balls_tray_part_5"
+                }
+            },
+            {
+                "condition": "query.block_state('farmersdelight:food_block_stage') == 6",
+                "components": {
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -7.0,
+                            0.0,
+                            -7.0
+                        ],
+                        "size": [
+                            14.0,
+                            2.0,
+                            14.0
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -7.0,
+                            0.0,
+                            -7.0
+                        ],
+                        "size": [
+                            14.0,
+                            2.0,
+                            14.0
+                        ]
+                    },
+                    "minecraft:loot": "loot_tables/braziliandelight/blockfood/bowl.json",
+                    "minecraft:geometry": "geometry.braziliandelight_balls_tray_part_6"
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:cardinal_direction') == 'north'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            180,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:cardinal_direction') == 'south'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:cardinal_direction') == 'west'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            270,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:cardinal_direction') == 'east'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            90,
+                            0
+                        ]
+                    }
+                }
+            }
         ],
-        "size": [
-          14.0,
-          5.8,
-          14.0
-        ]
-      },
-      "minecraft:collision_box": {
-        "origin": [
-          -7.0,
-          0.0,
-          -7.0
-        ],
-        "size": [
-          14.0,
-          5.8,
-          14.0
-        ]
-      },
-      "minecraft:geometry": "geometry.braziliandelight_balls_tray",
-      "minecraft:redstone_conductivity": {
-        "allows_wire_to_step_down": false
-      },
-      "minecraft:destructible_by_mining": {
-        "seconds_to_destroy": 0.5
-      },
-      "minecraft:light_dampening": 0,
-      "minecraft:destructible_by_explosion": {
-        "explosion_resistance": 0.5
-      },
-      "minecraft:material_instances": {
-        "*": {
-          "texture": "braziliandelight:cajuzinho_tray_parts"
-        },
-        "parts": {
-          "texture": "braziliandelight:cajuzinho_tray_parts"
-        },
-        "tray_bottom": {
-          "texture": "braziliandelight:tray_bottom"
-        },
-        "tray_top": {
-          "texture": "braziliandelight:tray_top"
+        "components": {
+            "braziliandelight:tray": {},
+            "minecraft:selection_box": {
+                "origin": [
+                    -7.0,
+                    0.0,
+                    -7.0
+                ],
+                "size": [
+                    14.0,
+                    5.8,
+                    14.0
+                ]
+            },
+            "minecraft:collision_box": {
+                "origin": [
+                    -7.0,
+                    0.0,
+                    -7.0
+                ],
+                "size": [
+                    14.0,
+                    5.8,
+                    14.0
+                ]
+            },
+            "minecraft:geometry": "geometry.braziliandelight_balls_tray",
+            "minecraft:redstone_conductivity": {
+                "allows_wire_to_step_down": false
+            },
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 0.5
+            },
+            "minecraft:light_dampening": 0,
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 0.5
+            },
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "braziliandelight:cajuzinho_tray_parts"
+                },
+                "parts": {
+                    "texture": "braziliandelight:cajuzinho_tray_parts"
+                },
+                "tray_bottom": {
+                    "texture": "braziliandelight:tray_bottom"
+                },
+                "tray_top": {
+                    "texture": "braziliandelight:tray_top"
+                }
+            }
         }
-      }
     }
-  }
 }

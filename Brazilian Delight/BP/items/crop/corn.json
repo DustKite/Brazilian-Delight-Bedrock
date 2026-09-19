@@ -1,5 +1,5 @@
 {
-    "format_version": "1.26.0",
+    "format_version": "1.21.90",
     "minecraft:item": {
         "components": {
             "minecraft:use_modifiers": {
@@ -17,11 +17,32 @@
                     "farmersdelight:is_corn"
                 ]
             },
+            "farmersdelight:cuttable": {
+                "loot": [
+                    [
+                        "braziliandelight:kernels",
+                        1,
+                        0.5
+                    ],
+                    [
+                        "braziliandelight:white_kernels",
+                        1,
+                        0.5
+                    ]
+                ],
+                "tool": {
+                    "type": "tag",
+                    "name": "farmersdelight:is_knife"
+                }
+            },
             "minecraft:use_animation": "eat",
             "minecraft:icon": {
                 "textures": {
                     "default": "braziliandelight:corn"
                 }
+            },
+            "farmersdelight:cookable": {
+                "result": "braziliandelight:cooked_corn"
             }
         },
         "description": {

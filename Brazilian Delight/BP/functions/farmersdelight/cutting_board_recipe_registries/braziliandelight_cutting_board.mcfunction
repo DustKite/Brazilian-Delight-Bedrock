@@ -1,0 +1,3 @@
+scriptevent farmersdelight:cutting_board_recipe minecraft:stripped_dark_oak_log?BlockofAxeList
+scriptevent farmersdelight:cutting_board_recipe minecraft:stripped_dark_oak_wood?BlockofAxeList
+scoreboard objectives remove farmersdelight_braziliandelight_cutting_board

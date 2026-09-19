@@ -1,5 +1,5 @@
 {
-    "format_version": "1.26.0",
+    "format_version": "1.21.90",
     "minecraft:item": {
         "components": {
             "minecraft:use_modifiers": {
@@ -17,6 +17,9 @@
                 "textures": {
                     "default": "braziliandelight:raw_cassava_fritters"
                 }
+            },
+            "farmersdelight:cookable": {
+                "result": "braziliandelight:cassava_fritters"
             }
         },
         "description": {

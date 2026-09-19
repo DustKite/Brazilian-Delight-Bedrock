@@ -9,25 +9,13 @@ var __metadata = (this && this.__metadata) || function (k, v) {
 };
 import { WorldLoadAfterEvent, system, world } from "@minecraft/server";
 import { EventAPI } from "../lib/EventAPI";
-import { CuttingBoardRecipes } from "../datas/CuttingRecipes";
 import { CookingPotRecipes } from "../datas/CookingPotRecipes";
-import { CookRecipes } from "../datas/CookRecipes";
-import { FryRecipes } from "../datas/FryRecipes";
 export class RecipeRegister {
     register(args) {
         system.runTimeout(() => {
             for (let i = 0; i < CookingPotRecipes.length; i++) {
                 const recipe = JSON.stringify(CookingPotRecipes[i]);
                 world.getDimension("overworld").runCommand(`scriptevent farmersdelight:cooking_pot_recipe ${recipe}`);
-            }
-            for (let i = 0; i < CuttingBoardRecipes.length; i++) {
-                world.getDimension("overworld").runCommand(`scriptevent farmersdelight:cutting_board_recipe ${JSON.stringify(CuttingBoardRecipes[i])}`);
-            }
-            for (let i = 0; i < CookRecipes.length; i++) {
-                world.getDimension("overworld").runCommand(`scriptevent farmersdelight:cook ${JSON.stringify(CookRecipes[i])}`);
-            }
-            for (let i = 0; i < FryRecipes.length; i++) {
-                world.getDimension("overworld").runCommand(`scriptevent casualness_delight:fry ${JSON.stringify(FryRecipes[i])}`);
             }
         }, 1);
     }

@@ -1,189 +1,186 @@
 {
-  "format_version": "1.26.0",
-  "minecraft:block": {
-    "description": {
-      "identifier": "braziliandelight:coconut",
-      "traits": {
-        "minecraft:placement_direction": {
-          "enabled_states": [
-            "minecraft:cardinal_direction"
-          ],
-          "y_rotation_offset": 0.0
-        }
-      },
-      "states": {
-        "braziliandelight:under": [
-          0,
-          1
+    "format_version": "1.21.90",
+    "minecraft:block": {
+        "description": {
+            "identifier": "braziliandelight:coconut",
+            "traits": {
+                "minecraft:placement_direction": {
+                    "enabled_states": [
+                        "minecraft:cardinal_direction"
+                    ],
+                    "y_rotation_offset": 0.0
+                }
+            },
+            "states": {
+                "braziliandelight:under": [
+                    0,
+                    1
+                ],
+                "braziliandelight:falling": [
+                    false,
+                    true
+                ]
+            }
+        },
+        "permutations": [
+            {
+                "condition": "query.block_state('minecraft:cardinal_direction') == 'north'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            180,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:cardinal_direction') == 'south'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:cardinal_direction') == 'west'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            270,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:cardinal_direction') == 'east'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            90,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('braziliandelight:under') == 1",
+                "components": {
+                    "minecraft:geometry": "geometry.braziliandelight_coconut_block_under",
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -4,
+                            8,
+                            -4
+                        ],
+                        "size": [
+                            8,
+                            8,
+                            8
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -4,
+                            8,
+                            -4
+                        ],
+                        "size": [
+                            8,
+                            8,
+                            8
+                        ]
+                    }
+                }
+            }
         ],
-        "braziliandelight:falling": [
-          false,
-          true
-        ]
-      }
-    },
-    "permutations": [
-      {
-        "condition": "query.block_state('minecraft:cardinal_direction') == 'north'",
         "components": {
-          "minecraft:transformation": {
-            "rotation": [
-              0,
-              180,
-              0
-            ]
-          }
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "braziliandelight:coconut",
+                    "render_method": "alpha_test"
+                }
+            },
+            "braziliandelight:coconut": {},
+            "braziliandelight:coconut_growth": {},
+            "minecraft:tick": {
+                "interval_range": [
+                    1,
+                    1
+                ]
+            },
+            "minecraft:precipitation_interactions": {
+                "precipitation_behavior": "none"
+            },
+            "minecraft:liquid_detection": {
+                "detection_rules": [
+                    {
+                        "liquid_type": "water",
+                        "can_contain_liquid": true,
+                        "on_liquid_touches": "no_reaction"
+                    }
+                ]
+            },
+            "minecraft:placement_filter": {
+                "conditions": [
+                    {
+                        "allowed_faces": [
+                            "down"
+                        ]
+                    },
+                    {
+                        "allowed_faces": [
+                            "up"
+                        ],
+                        "block_filter": [
+                            {
+                                "tags": "!q.any_tag('minecraft:crop', 'braziliandelight:coconut', 'plant', 'farmersdelight:wild_crop','crop') && (!q.all_tags('fertilize_area') || q.any_tag('grass') || q.any_tag('dirt') || q.any_tag('minecraft:is_pickaxe_item_destructible'))"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "minecraft:selection_box": {
+                "origin": [
+                    -4,
+                    0,
+                    -4
+                ],
+                "size": [
+                    8,
+                    8,
+                    8
+                ]
+            },
+            "minecraft:collision_box": {
+                "origin": [
+                    -4,
+                    0,
+                    -4
+                ],
+                "size": [
+                    8,
+                    8,
+                    8
+                ]
+            },
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 0.2
+            },
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 0.2
+            },
+            "minecraft:geometry": "geometry.braziliandelight_coconut_block",
+            "tag:minecraft:is_axe_item_destructible": {},
+            "tag:braziliandelight:coconut": {}
         }
-      },
-      {
-        "condition": "query.block_state('minecraft:cardinal_direction') == 'south'",
-        "components": {
-          "minecraft:transformation": {
-            "rotation": [
-              0,
-              0,
-              0
-            ]
-          }
-        }
-      },
-      {
-        "condition": "query.block_state('minecraft:cardinal_direction') == 'west'",
-        "components": {
-          "minecraft:transformation": {
-            "rotation": [
-              0,
-              270,
-              0
-            ]
-          }
-        }
-      },
-      {
-        "condition": "query.block_state('minecraft:cardinal_direction') == 'east'",
-        "components": {
-          "minecraft:transformation": {
-            "rotation": [
-              0,
-              90,
-              0
-            ]
-          }
-        }
-      },
-      {
-        "condition": "query.block_state('braziliandelight:under') == 1",
-        "components": {
-          "minecraft:geometry": "geometry.braziliandelight_coconut_block_under",
-          "minecraft:selection_box": {
-            "origin": [
-              -4,
-              8,
-              -4
-            ],
-            "size": [
-              8,
-              8,
-              8
-            ]
-          },
-          "minecraft:collision_box": {
-            "origin": [
-              -4,
-              8,
-              -4
-            ],
-            "size": [
-              8,
-              8,
-              8
-            ]
-          }
-        }
-      }
-    ],
-    "components": {
-      "minecraft:material_instances": {
-        "*": {
-          "texture": "braziliandelight:coconut",
-          "render_method": "alpha_test"
-        }
-      },
-      "braziliandelight:coconut": {},
-      "braziliandelight:coconut_growth": {},
-      "minecraft:tick": {
-        "interval_range": [
-          1,
-          1
-        ]
-      },
-      "minecraft:precipitation_interactions": {
-        "precipitation_behavior": "none"
-      },
-      "minecraft:connection_rule": {
-        "accepts_connections_from": "none"
-      },
-      "minecraft:liquid_detection": {
-        "detection_rules": [
-          {
-            "liquid_type": "water",
-            "can_contain_liquid": true,
-            "on_liquid_touches": "no_reaction"
-          }
-        ]
-      },
-      "minecraft:placement_filter": {
-        "conditions": [
-          {
-            "allowed_faces": [
-              "down"
-            ]
-          },
-          {
-            "allowed_faces": [
-              "up"
-            ],
-            "block_filter": [
-              {
-                "tags": "!q.any_tag('minecraft:crop', 'braziliandelight:coconut', 'plant', 'farmersdelight:wild_crop','crop') && (!q.all_tags('fertilize_area') || q.any_tag('grass') || q.any_tag('dirt') || q.any_tag('minecraft:is_pickaxe_item_destructible'))"
-              }
-            ]
-          }
-        ]
-      },
-      "minecraft:selection_box": {
-        "origin": [
-          -4,
-          0,
-          -4
-        ],
-        "size": [
-          8,
-          8,
-          8
-        ]
-      },
-      "minecraft:collision_box": {
-        "origin": [
-          -4,
-          0,
-          -4
-        ],
-        "size": [
-          8,
-          8,
-          8
-        ]
-      },
-      "minecraft:destructible_by_mining": {
-        "seconds_to_destroy": 0.2
-      },
-      "minecraft:destructible_by_explosion": {
-        "explosion_resistance": 0.2
-      },
-      "minecraft:geometry": "geometry.braziliandelight_coconut_block",
-      "tag:minecraft:is_axe_item_destructible": {},
-      "tag:braziliandelight:coconut": {}
     }
-  }
 }

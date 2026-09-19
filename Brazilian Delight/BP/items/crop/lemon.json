@@ -1,5 +1,5 @@
 {
-    "format_version": "1.26.0",
+    "format_version": "1.21.90",
     "minecraft:item": {
         "components": {
             "minecraft:use_modifiers": {
@@ -16,6 +16,18 @@
                 "tags": [
                     "farmersdelight:is_lemon"
                 ]
+            },
+            "farmersdelight:cuttable": {
+                "loot": [
+                    [
+                        "braziliandelight:lemon_slice",
+                        2
+                    ]
+                ],
+                "tool": {
+                    "type": "tag",
+                    "name": "farmersdelight:is_knife"
+                }
             },
             "minecraft:use_animation": "eat",
             "minecraft:icon": {

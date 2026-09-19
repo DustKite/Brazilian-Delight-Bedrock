@@ -1,0 +1,1 @@
+scoreboard objectives add farmersdelight_braziliandelight_cutting_board dummy

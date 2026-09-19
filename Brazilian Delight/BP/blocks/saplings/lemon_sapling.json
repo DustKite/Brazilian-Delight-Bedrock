@@ -1,113 +1,110 @@
 {
-	"format_version": "1.26.0",
-	"minecraft:block": {
-		"description": {
-			"identifier": "braziliandelight:lemon_sapling",
-			"states": {
-				"farmersdelight:growth": [
-					0,
-					1
-				]
-			}
-		},
-		"components": {
-			"minecraft:support": {
-				"shape": "stair"
-			},
-			"minecraft:precipitation_interactions": {
-				"precipitation_behavior": "none"
-			},
-			"minecraft:connection_rule": {
-				"accepts_connections_from": "none"
-			},
-			"minecraft:flower_pottable": {},
-			"minecraft:tick": {
-				"looping": true,
-				"interval_range": [
-					1100,
-					1600
-				]
-			},
-			"minecraft:movable": {
-				"movement_type": "popped"
-			},
-			"minecraft:collision_box": false,
-			"minecraft:selection_box": {
-				"origin": [
-					-6,
-					0,
-					-6
-				],
-				"size": [
-					12,
-					12,
-					12
-				]
-			},
-			"minecraft:geometry": "minecraft:geometry.cross",
-			"minecraft:material_instances": {
-				"*": {
-					"texture": "braziliandelight:lemon_sapling",
-					"render_method": "alpha_test_single_sided",
-					"face_dimming": false,
-					"ambient_occlusion": true
-				}
-			},
-			"minecraft:light_dampening": 0,
-			"minecraft:placement_filter": {
-				"conditions": [
-					{
-						"block_filter": [
-							{
-								"tags": "q.any_tag('dirt')"
-							}
-						],
-						"allowed_faces": [
-							"up"
-						]
-					}
-				]
-			},
-			"minecraft:map_color": "#1e5f0f",
-			"minecraft:destructible_by_explosion": {
-				"explosion_resistance": 0
-			},
-			"minecraft:destructible_by_mining": {
-				"seconds_to_destroy": 0
-			},
-			"braziliandelight:sapling": {
-				"beehive": true,
-				"structures": [
-					"braziliandelight:lemon_tree_1_feature",
-					"braziliandelight:lemon_tree_2_feature",
-					"braziliandelight:lemon_tree_3_feature",
-					"braziliandelight:lemon_tree_4_feature",
-					"braziliandelight:lemon_tree_5_feature"
-				],
-				"beehive_chance": 0.05,
-				"beehive_structures": [
-					"braziliandelight:lemon_tree_with_beehive_1_feature",
-					"braziliandelight:lemon_tree_with_beehive_2_feature",
-					"braziliandelight:lemon_tree_with_beehive_3_feature",
-					"braziliandelight:lemon_tree_with_beehive_4_feature",
-					"braziliandelight:lemon_tree_with_beehive_5_feature"
-				],
-				"global_structure_offset": [
-					2,
-					0,
-					2
-				]
-			},
-			"minecraft:liquid_detection": {
-				"detection_rules": [
-					{
-						"can_contain_liquid": true,
-						"liquid_type": "water",
-						"on_liquid_touches": "popped"
-					}
-				]
-			},
-			"tag:plant": {}
-		}
-	}
+    "format_version": "1.21.90",
+    "minecraft:block": {
+        "description": {
+            "identifier": "braziliandelight:lemon_sapling",
+            "states": {
+                "farmersdelight:growth": [
+                    0,
+                    1
+                ]
+            }
+        },
+        "components": {
+            "minecraft:support": {
+                "shape": "stair"
+            },
+            "minecraft:precipitation_interactions": {
+                "precipitation_behavior": "none"
+            },
+            "minecraft:flower_pottable": {},
+            "minecraft:tick": {
+                "looping": true,
+                "interval_range": [
+                    1100,
+                    1600
+                ]
+            },
+            "minecraft:movable": {
+                "movement_type": "popped"
+            },
+            "minecraft:collision_box": false,
+            "minecraft:selection_box": {
+                "origin": [
+                    -6,
+                    0,
+                    -6
+                ],
+                "size": [
+                    12,
+                    12,
+                    12
+                ]
+            },
+            "minecraft:geometry": "minecraft:geometry.cross",
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "braziliandelight:lemon_sapling",
+                    "render_method": "alpha_test_single_sided",
+                    "face_dimming": false,
+                    "ambient_occlusion": true
+                }
+            },
+            "minecraft:light_dampening": 0,
+            "minecraft:placement_filter": {
+                "conditions": [
+                    {
+                        "block_filter": [
+                            {
+                                "tags": "q.any_tag('dirt')"
+                            }
+                        ],
+                        "allowed_faces": [
+                            "up"
+                        ]
+                    }
+                ]
+            },
+            "minecraft:map_color": "#1e5f0f",
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 0
+            },
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 0
+            },
+            "braziliandelight:sapling": {
+                "beehive": true,
+                "structures": [
+                    "braziliandelight:lemon_tree_1_feature",
+                    "braziliandelight:lemon_tree_2_feature",
+                    "braziliandelight:lemon_tree_3_feature",
+                    "braziliandelight:lemon_tree_4_feature",
+                    "braziliandelight:lemon_tree_5_feature"
+                ],
+                "beehive_chance": 0.05,
+                "beehive_structures": [
+                    "braziliandelight:lemon_tree_with_beehive_1_feature",
+                    "braziliandelight:lemon_tree_with_beehive_2_feature",
+                    "braziliandelight:lemon_tree_with_beehive_3_feature",
+                    "braziliandelight:lemon_tree_with_beehive_4_feature",
+                    "braziliandelight:lemon_tree_with_beehive_5_feature"
+                ],
+                "global_structure_offset": [
+                    2,
+                    0,
+                    2
+                ]
+            },
+            "minecraft:liquid_detection": {
+                "detection_rules": [
+                    {
+                        "can_contain_liquid": true,
+                        "liquid_type": "water",
+                        "on_liquid_touches": "popped"
+                    }
+                ]
+            },
+            "tag:plant": {}
+        }
+    }
 }

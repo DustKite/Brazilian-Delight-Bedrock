@@ -1,5 +1,5 @@
 {
-    "format_version": "1.26.0",
+    "format_version": "1.21.90",
     "minecraft:item": {
         "components": {
             "minecraft:use_modifiers": {
@@ -22,6 +22,9 @@
                 "textures": {
                     "default": "braziliandelight:coffee_berries"
                 }
+            },
+            "farmersdelight:cookable": {
+                "result": "braziliandelight:coffee_beans"
             }
         },
         "description": {

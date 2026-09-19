@@ -1,5 +1,5 @@
 {
-    "format_version": "1.26.0",
+    "format_version": "1.21.90",
     "minecraft:block": {
         "description": {
             "identifier": "braziliandelight:corn_crop_bottom",
@@ -228,9 +228,6 @@
             }
         ],
         "components": {
-            "minecraft:connection_rule": {
-                "accepts_connections_from": "none"
-            },
             "minecraft:material_instances": {
                 "*": {
                     "texture": "braziliandelight:corn_bottom_stage0",

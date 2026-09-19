@@ -5,14 +5,14 @@
     "description": "pack.description",
     "uuid": "24233360-6926-434b-b398-246c7dbf0c73",
     "version": [
-      5,
+      4,
       0,
-      2
+      0
     ],
     "min_engine_version": [
       1,
-      26,
-      0
+      21,
+      90
     ]
   },
   "modules": [
@@ -20,9 +20,9 @@
       "type": "data",
       "uuid": "2a9acdcf-4494-4aff-a171-e4210f3362cd",
       "version": [
-        5,
+        4,
         0,
-        2
+        0
       ]
     },
     {
@@ -31,9 +31,9 @@
       "language": "javascript",
       "uuid": "6409d9ce-8569-44b0-894e-b814dc5cc703",
       "version": [
-        5,
+        4,
         0,
-        2
+        0
       ],
       "entry": "scripts/main.js"
     }
@@ -49,9 +49,9 @@
     {
       "uuid": "4f21bc4d-d7cc-4002-aeef-d7535f907dd4",
       "version": [
-        5,
+        4,
         0,
-        2
+        0
       ]
     },
     {
