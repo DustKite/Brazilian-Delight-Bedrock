@@ -13,6 +13,11 @@
                 "using_converts_to": "minecraft:glass_bottle",
                 "can_always_eat": true
             },
+            "minecraft:tags": {
+                "tags": [
+                    "farmersdelight:is_condensed_milk"
+                ]
+            },
             "minecraft:use_animation": "drink",
             "minecraft:icon": {
                 "textures": {

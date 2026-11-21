@@ -1,6 +1,6 @@
-const CookingPotRecipes = [
+const cookingPotRecipes = [
     {
-        "identifer": "braziliandelight:acai_cream",
+        "identifier": "braziliandelight:acai_cream",
         "tags": [
             "cooking_pot"
         ],
@@ -30,7 +30,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:acai_tea_with_guarana",
+        "identifier": "braziliandelight:acai_tea_with_guarana",
         "tags": [
             "cooking_pot"
         ],
@@ -60,7 +60,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:angu",
+        "identifier": "braziliandelight:angu",
         "tags": [
             "cooking_pot"
         ],
@@ -90,7 +90,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:brigadeiro_cream",
+        "identifier": "braziliandelight:brigadeiro_cream",
         "tags": [
             "cooking_pot"
         ],
@@ -120,7 +120,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:buttered_corn",
+        "identifier": "braziliandelight:buttered_corn",
         "tags": [
             "cooking_pot"
         ],
@@ -141,7 +141,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:canjica_pot",
+        "identifier": "braziliandelight:canjica_pot",
         "tags": [
             "cooking_pot"
         ],
@@ -177,7 +177,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:coconut_cream",
+        "identifier": "braziliandelight:coconut_cream",
         "tags": [
             "cooking_pot"
         ],
@@ -207,7 +207,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:condensed_milk",
+        "identifier": "braziliandelight:condensed_milk",
         "tags": [
             "cooking_pot"
         ],
@@ -236,7 +236,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:cooked_black_beans",
+        "identifier": "braziliandelight:cooked_black_beans",
         "tags": [
             "cooking_pot"
         ],
@@ -260,7 +260,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:cooked_carioca_beans",
+        "identifier": "braziliandelight:cooked_carioca_beans",
         "tags": [
             "cooking_pot"
         ],
@@ -284,7 +284,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:corn_meal",
+        "identifier": "braziliandelight:corn_meal",
         "tags": [
             "cooking_pot"
         ],
@@ -311,7 +311,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:corn_porridge",
+        "identifier": "braziliandelight:corn_porridge",
         "tags": [
             "cooking_pot"
         ],
@@ -352,7 +352,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:couscous",
+        "identifier": "braziliandelight:couscous",
         "tags": [
             "cooking_pot"
         ],
@@ -379,7 +379,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:feijoada_pot",
+        "identifier": "braziliandelight:feijoada_pot",
         "tags": [
             "cooking_pot"
         ],
@@ -415,7 +415,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:fish_moqueca_pot",
+        "identifier": "braziliandelight:fish_moqueca_pot",
         "tags": [
             "cooking_pot"
         ],
@@ -456,7 +456,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:fried_cassava_with_butter",
+        "identifier": "braziliandelight:fried_cassava_with_butter",
         "tags": [
             "cooking_pot"
         ],
@@ -477,7 +477,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:fried_fish_with_acai",
+        "identifier": "braziliandelight:fried_fish_with_acai",
         "tags": [
             "cooking_pot"
         ],
@@ -512,7 +512,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:green_soup_pot",
+        "identifier": "braziliandelight:green_soup_pot",
         "tags": [
             "cooking_pot"
         ],
@@ -544,7 +544,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:milk_caramel",
+        "identifier": "braziliandelight:milk_caramel",
         "tags": [
             "cooking_pot"
         ],
@@ -571,7 +571,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:pudding",
+        "identifier": "braziliandelight:pudding",
         "tags": [
             "cooking_pot"
         ],
@@ -607,7 +607,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:quindim",
+        "identifier": "braziliandelight:quindim",
         "tags": [
             "cooking_pot"
         ],
@@ -637,7 +637,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:salpicao",
+        "identifier": "braziliandelight:salpicao",
         "tags": [
             "cooking_pot"
         ],
@@ -678,7 +678,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:stroganoff_pot",
+        "identifier": "braziliandelight:stroganoff_pot",
         "tags": [
             "cooking_pot"
         ],
@@ -734,7 +734,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:sweet_rice",
+        "identifier": "braziliandelight:sweet_rice",
         "tags": [
             "cooking_pot"
         ],
@@ -772,7 +772,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:tropeiro_beans",
+        "identifier": "braziliandelight:tropeiro_beans",
         "tags": [
             "cooking_pot"
         ],
@@ -808,7 +808,7 @@ const CookingPotRecipes = [
         }
     },
     {
-        "identifer": "braziliandelight:tucupi",
+        "identifier": "braziliandelight:tucupi",
         "tags": [
             "cooking_pot"
         ],
@@ -838,4 +838,4 @@ const CookingPotRecipes = [
         }
     }
 ];
-export { CookingPotRecipes };
+export { cookingPotRecipes };

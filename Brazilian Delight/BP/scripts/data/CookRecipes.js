@@ -1,4 +1,4 @@
-export const CookRecipes = [
+export const cookRecipes = [
     { id: "braziliandelight:garlic_bulb", result: "braziliandelight:roasted_garlic" },
     { id: "braziliandelight:minas_cheese_on_a_stick", result: "braziliandelight:grilled_cheese_on_a_stick" },
     { id: "braziliandelight:raw_cassava_fritters", result: "braziliandelight:cassava_fritters" },

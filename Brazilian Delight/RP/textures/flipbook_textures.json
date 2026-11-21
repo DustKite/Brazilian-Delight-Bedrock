@@ -1,0 +1,12 @@
+[
+    {
+        "flipbook_texture": "textures/blocks/braziliandelight/milk_still",
+        "atlas_tile": "braziliandelight:milk_still",
+        "ticks_per_frame": 1
+    },
+    {
+        "flipbook_texture": "textures/blocks/braziliandelight/heavy_cream_still",
+        "atlas_tile": "braziliandelight:heavy_cream_still",
+        "ticks_per_frame": 1
+    }
+]

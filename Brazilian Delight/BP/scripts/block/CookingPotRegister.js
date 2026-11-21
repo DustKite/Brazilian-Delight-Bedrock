@@ -7,7 +7,8 @@ var __decorate = (this && this.__decorate) || function (decorators, target, key,
 var __metadata = (this && this.__metadata) || function (k, v) {
     if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
 };
-import { BlockPermutation, ItemStack, PlayerInteractWithBlockBeforeEvent, StartupEvent, system, world } from "@minecraft/server";
+
+import { BlockPermutation, ItemStack, PlayerInteractWithBlockBeforeEvent, PlayerInteractWithEntityBeforeEvent, StartupEvent, system, world } from "@minecraft/server";
 import { EventAPI } from "../lib/EventAPI";
 import { ItemAPI } from "../lib/ItemAPI";
 import { hasLimitedMaterials } from "../lib/EntityUtil";
@@ -43,55 +44,67 @@ export function isHeated(block) {
     return false;
 }
 
-function getPotCountInInventory(container) {
-    if (!container) return 0;
-    let count = 0;
-    for (let i = 0; i < container.size; i++) {
-        const item = container.getItem(i);
-        if (item?.typeId === COOKING_POT_ID) {
-            count += item.amount;
-        }
-    }
-    return count;
+function getPotEntity(block) {
+    const pos = { x: block.location.x + 0.5, y: block.location.y, z: block.location.z + 0.5 };
+    return block.dimension.getEntities({ location: pos, maxDistance: 0.8, type: COOKING_POT_ID })[0];
 }
 
-function removeOnePotFromInventory(container) {
-    if (!container) return;
-    for (let i = 0; i < container.size; i++) {
-        const item = container.getItem(i);
-        if (item?.typeId === COOKING_POT_ID) {
-            if (item.amount > 1) {
-                item.amount -= 1;
-                container.setItem(i, item);
-            } else {
+function restoreCookingPot(block) {
+    const facing = block.permutation.getState("minecraft:cardinal_direction") ?? "north";
+    block.setPermutation(BlockPermutation.resolve(COOKING_POT_ID, { "minecraft:cardinal_direction": facing }));
+    system.runTimeout(() => {
+        if (!block.isValid || block.typeId !== COOKING_POT_ID || getPotEntity(block)) return;
+        const pos = { x: block.location.x + 0.5, y: block.location.y, z: block.location.z + 0.5 };
+        const entity = block.dimension.spawnEntity(COOKING_POT_ID, pos);
+        try {
+            entity.setDynamicProperty("farmersdelight:storage_version", 1);
+            entity.setDynamicProperty("farmersdelight:blockEntityDataLocation", pos);
+        } catch (e) {
+            try {
+                entity.setDynamicProperties({ "farmersdelight:storage_version": 1, "farmersdelight:blockEntityDataLocation": pos });
+            } catch (e2) { }
+        }
+        entity.nameTag = `tile.${COOKING_POT_ID}.name`;
+    }, 2);
+}
+
+function fillCookingPot(player, block, bucketId) {
+    if (block.typeId !== COOKING_POT_ID) return;
+
+    const entity = getPotEntity(block);
+    if (entity) {
+        const container = entity.getComponent("inventory")?.container;
+        if (container) {
+            for (let i = 0; i <= 8; i++) {
+                const stack = container.getItem(i);
+                if (stack) {
+                    block.dimension.spawnItem(stack, { x: block.location.x + 0.5, y: block.location.y + 0.5, z: block.location.z + 0.5 });
+                }
                 container.setItem(i, undefined);
             }
-            return;
         }
+        entity.remove();
     }
-}
 
-function clearUnwantedPotDrops(dimension, location) {
-    const clean = () => {
-        try {
-            const center = { x: location.x + 0.5, y: location.y + 0.5, z: location.z + 0.5 };
-            const items = dimension.getEntities({
-                location: center,
-                maxDistance: 3.0,
-                type: "minecraft:item"
-            });
-            for (const itemEntity of items) {
-                const itemComp = itemEntity.getComponent("minecraft:item") || itemEntity.getComponent("item");
-                const itemStack = itemComp?.itemStack;
-                if (itemStack?.typeId === COOKING_POT_ID) {
-                    itemEntity.remove();
-                }
-            }
-        } catch (err) { }
-    };
-    system.run(clean);
-    system.runTimeout(clean, 1);
-    system.runTimeout(clean, 2);
+    const facing = block.permutation.getState("minecraft:cardinal_direction") ?? "north";
+    if (bucketId === "minecraft:milk_bucket") {
+        block.setPermutation(BlockPermutation.resolve(MILK_POT_ID, {
+            "minecraft:cardinal_direction": facing,
+            "braziliandelight:direction": 0
+        }));
+    } else if (bucketId === "braziliandelight:heavy_cream_bucket") {
+        block.setPermutation(BlockPermutation.resolve(HEAVY_CREAM_POT_ID, {
+            "minecraft:cardinal_direction": facing,
+            "braziliandelight:stage": 0
+        }));
+    }
+
+    block.dimension.playSound("bucket.empty_water", { x: block.location.x + 0.5, y: block.location.y + 0.5, z: block.location.z + 0.5 });
+
+    const container = player.getComponent("inventory")?.container;
+    if (container) {
+        replaceBucketInHand(player, container, "minecraft:bucket");
+    }
 }
 
 function hasItemTag(itemStack, tagName) {
@@ -111,6 +124,7 @@ function replaceBucketInHand(player, container, targetItemId) {
     const slot = player.selectedSlotIndex;
     const item = container.getItem(slot);
     if (!item) return;
+
     if (hasLimitedMaterials(player)) {
         if (item.amount > 1) {
             item.amount -= 1;
@@ -133,16 +147,6 @@ function replaceBucketInHand(player, container, targetItemId) {
     }
 }
 
-function transformBlock(block, targetBlockId, extraStates = {}) {
-    const direction = block.permutation.getState("minecraft:cardinal_direction");
-    const states = { ...extraStates };
-    if (direction !== undefined) {
-        states["minecraft:cardinal_direction"] = direction;
-    }
-    block.setPermutation(BlockPermutation.resolve(targetBlockId, states));
-    clearUnwantedPotDrops(block.dimension, block.location);
-}
-
 class CookingPotComponent {
     constructor() {
         this.onPlayerInteract = this.onPlayerInteract.bind(this);
@@ -161,7 +165,7 @@ class CookingPotComponent {
                 if (itemStack?.typeId === "minecraft:bucket") {
                     replaceBucketInHand(player, container, "braziliandelight:heavy_cream_bucket");
                     player.playSound("bucket.fill_water", block.location);
-                    transformBlock(block, COOKING_POT_ID);
+                    restoreCookingPot(block);
                 }
                 return;
             }
@@ -183,13 +187,13 @@ class CookingPotComponent {
                 if (!itemStack) {
                     ItemAPI.spawn(block, "braziliandelight:minas_cheese", 1);
                     player.playSound("block.sweet_berry_bush.pick", block.location);
-                    transformBlock(block, COOKING_POT_ID);
+                    restoreCookingPot(block);
                 }
                 return;
             }
             if (!isHeated(block)) return;
             if (stage === 0) {
-                if (hasItemTag(itemStack, "farmersdelight:is_lemon") || itemStack?.typeId?.includes("lemon")) {
+                if (hasItemTag(itemStack, "farmersdelight:is_lemon") || hasItemTag(itemStack, "braziliandelight:is_lemon") || itemStack?.typeId?.includes("lemon")) {
                     if (hasLimitedMaterials(player)) {
                         takeItem(container, player.selectedSlotIndex, 1);
                     }
@@ -199,7 +203,7 @@ class CookingPotComponent {
                 return;
             }
             if (stage === 1) {
-                if (hasItemTag(itemStack, "farmersdelight:is_salt") || itemStack?.typeId?.includes("salt")) {
+                if (hasItemTag(itemStack, "farmersdelight:is_salt") || hasItemTag(itemStack, "braziliandelight:is_salt") || itemStack?.typeId?.includes("salt")) {
                     if (hasLimitedMaterials(player)) {
                         takeItem(container, player.selectedSlotIndex, 1);
                     }
@@ -216,54 +220,30 @@ export class CookingPotRegister {
     register(args) {
         args.blockComponentRegistry.registerCustomComponent("braziliandelight:cooking_pot", new CookingPotComponent());
     }
-    onPlayerInteractWithCookingPot(event) {
-        const { player, block, itemStack, isFirstEvent } = event;
-        if (!player || !block) return;
-        if (isFirstEvent === false) return;
-        if (block.typeId !== COOKING_POT_ID) return;
 
-        const inventory = player.getComponent("inventory");
-        const container = inventory?.container;
+    onPlayerInteractWithBlock(event) {
+        const bucket = event.itemStack?.typeId;
+        if (event.block.typeId !== COOKING_POT_ID || (bucket !== "minecraft:milk_bucket" && bucket !== "braziliandelight:heavy_cream_bucket")) return;
+        event.cancel = true;
+        if (!event.isFirstEvent) return;
 
-        if (itemStack?.typeId === "minecraft:milk_bucket") {
-            event.cancel = true;
-            const initialPotCount = getPotCountInInventory(container);
-            system.run(() => {
-                replaceBucketInHand(player, container, "minecraft:bucket");
-                transformBlock(block, MILK_POT_ID, { "braziliandelight:direction": 0 });
-                player.playSound("bucket.empty_water", block.location);
-                const checkAndRemoveSuckedPot = () => {
-                    const currentPotCount = getPotCountInInventory(container);
-                    if (currentPotCount > initialPotCount) {
-                        removeOnePotFromInventory(container);
-                    }
-                };
-                checkAndRemoveSuckedPot();
-                system.runTimeout(checkAndRemoveSuckedPot, 1);
-                system.runTimeout(checkAndRemoveSuckedPot, 2);
-            });
-            return;
-        }
+        const player = event.player;
+        const block = event.block;
+        system.run(() => fillCookingPot(player, block, bucket));
+    }
 
-        if (itemStack?.typeId === "braziliandelight:heavy_cream_bucket") {
-            event.cancel = true;
-            const initialPotCount = getPotCountInInventory(container);
-            system.run(() => {
-                replaceBucketInHand(player, container, "minecraft:bucket");
-                transformBlock(block, HEAVY_CREAM_POT_ID, { "braziliandelight:stage": 0 });
-                player.playSound("bucket.empty_water", block.location);
-                const checkAndRemoveSuckedPot = () => {
-                    const currentPotCount = getPotCountInInventory(container);
-                    if (currentPotCount > initialPotCount) {
-                        removeOnePotFromInventory(container);
-                    }
-                };
-                checkAndRemoveSuckedPot();
-                system.runTimeout(checkAndRemoveSuckedPot, 1);
-                system.runTimeout(checkAndRemoveSuckedPot, 2);
-            });
-            return;
-        }
+    onPlayerInteractWithEntity(event) {
+        const bucket = event.itemStack?.typeId;
+        if (event.target.typeId !== COOKING_POT_ID || (bucket !== "minecraft:milk_bucket" && bucket !== "braziliandelight:heavy_cream_bucket")) return;
+        event.cancel = true;
+
+        const player = event.player;
+        const location = event.target.location;
+        const dimension = event.target.dimension;
+        system.run(() => {
+            const block = dimension.getBlock(location);
+            if (block) fillCookingPot(player, block, bucket);
+        });
     }
 }
 
@@ -279,4 +259,11 @@ __decorate([
     __metadata("design:type", Function),
     __metadata("design:paramtypes", [PlayerInteractWithBlockBeforeEvent]),
     __metadata("design:returntype", void 0)
-], CookingPotRegister.prototype, "onPlayerInteractWithCookingPot", null);
+], CookingPotRegister.prototype, "onPlayerInteractWithBlock", null);
+
+__decorate([
+    EventAPI.register(world.beforeEvents.playerInteractWithEntity),
+    __metadata("design:type", Function),
+    __metadata("design:paramtypes", [PlayerInteractWithEntityBeforeEvent]),
+    __metadata("design:returntype", void 0)
+], CookingPotRegister.prototype, "onPlayerInteractWithEntity", null);

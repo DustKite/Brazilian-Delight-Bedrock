@@ -140,19 +140,19 @@
         "sound": "wood"
     },
     "braziliandelight:coconut_drink": {
-        "sound": "wood"
+        "sound": "bamboo_wood"
     },
     "braziliandelight:fried_fish_with_acai": {
         "sound": "cloth"
     },
     "braziliandelight:coconut": {
-        "sound": "wood"
+        "sound": "bamboo_wood"
     },
     "braziliandelight:green_coconut": {
-        "sound": "wood"
+        "sound": "bamboo_wood"
     },
     "braziliandelight:golden_coconut": {
-        "sound": "wood"
+        "sound": "bamboo_wood"
     },
     "braziliandelight:peanut_crop": {
         "sound": "grass"
@@ -205,25 +205,7 @@
     "braziliandelight:guarana_crop_top": {
         "sound": "grass"
     },
-    "braziliandelight:pineapple_crop": {
-        "sound": "grass"
-    },
-    "braziliandelight:pepper_crop": {
-        "sound": "grass"
-    },
-    "braziliandelight:rice_crop": {
-        "sound": "grass"
-    },
     "braziliandelight:bean_crop": {
-        "sound": "grass"
-    },
-    "braziliandelight:passion_fruit_crop": {
-        "sound": "grass"
-    },
-    "braziliandelight:cupuacu_crop": {
-        "sound": "grass"
-    },
-    "braziliandelight:palm_heart_crop": {
         "sound": "grass"
     },
     "braziliandelight:milk_pot": {
